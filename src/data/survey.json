@@ -10,7 +10,7 @@
       "title": "Start of the week",
       "intro": "Tell us how you use AI today. There are no wrong answers. It takes about 5 minutes.",
       "codeWord": true,
-      "googleFormUrl": "",
+      "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfzbxyDs2yKBagij0hbUj7e8jRpqIWcRo4QOBVVH4SJNleAaA/viewform",
       "questions": [
         {
           "id": "models",
