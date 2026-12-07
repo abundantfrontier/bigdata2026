@@ -248,3 +248,16 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
   border-radius: 999px; background: var(--navy-deep); color: var(--white); font-size: 0.85rem; font-weight: 600; text-decoration: none;
 }
 .person-links a:hover { border-color: var(--green); }
+
+/* Challenge prompts handout */
+.prompts h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
+.prompts-part { margin-top: 2.2rem; padding-top: 1rem; border-top: 2px solid var(--green); }
+.prompts h3 { margin-top: 1.6rem; color: var(--white); }
+.prompt-block { margin: 0.8rem 0; border: 1px solid var(--panel-line); border-radius: 10px; overflow: hidden; }
+.prompt-block.is-prompt { border-color: var(--green); }
+.prompt-block figcaption { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.35rem 0.5rem 0.35rem 0.8rem; background: var(--panel); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--white); }
+.prompt-block.is-prompt figcaption span:first-child { color: var(--green); }
+.prompt-block pre { margin: 0; border-radius: 0; white-space: pre-wrap; word-break: break-word; }
+.prompt-note { border-left: 3px solid var(--cyan); padding: 0.3rem 0.8rem; font-size: 0.95rem; }
+.prompt-note.discuss { border-left-color: var(--orange); }
+.prompt-note strong { color: var(--white); margin-right: 0.3rem; }

@@ -110,7 +110,9 @@
         "archive": "ZIP",
         "folder": "Dossier",
         "file": "Fichier"
-      }
+      },
+      "handoutKind": "Défis",
+      "handoutMeta": "Prompts pour l'assistant de programmation à chaque défi, avec résultats à vérifier"
     },
     "people": {
       "title": "Équipe",
@@ -170,6 +172,14 @@
       "making": "Création du code QR…",
       "backToSite": "Retour au site",
       "alt": "Code QR pour {url}"
+    },
+    "prompts": {
+      "back": "Retour aux supports",
+      "starter": "Cellule de départ",
+      "prompt": "Prompt pour votre assistant de programmation",
+      "copy": "Copier",
+      "copied": "Copié",
+      "englishNote": "Les défis sont en anglais. Vous pouvez écrire à votre assistant en français."
     }
   },
   "content": {

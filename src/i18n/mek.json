@@ -114,7 +114,9 @@
         "archive": "ZIP",
         "folder": "Folder",
         "file": "File"
-      }
+      },
+      "handoutKind": "Challenge prompt dem",
+      "handoutMeta": "Prompt fi yu coding assistant fi every challenge, wid check dem"
     },
     "people": {
       "title": "Di people dem",
@@ -174,6 +176,14 @@
       "making": "A mek di QR code…",
       "backToSite": "Back to di site",
       "alt": "QR code fi {url}"
+    },
+    "prompts": {
+      "back": "Back to di slides",
+      "starter": "Starter cell",
+      "prompt": "Prompt fi yu coding assistant",
+      "copy": "Copy",
+      "copied": "Copy done",
+      "englishNote": "Di challenge dem deh inna English."
     }
   },
   "content": {

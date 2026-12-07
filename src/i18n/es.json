@@ -110,7 +110,9 @@
         "archive": "ZIP",
         "folder": "Carpeta",
         "file": "Archivo"
-      }
+      },
+      "handoutKind": "Desafíos",
+      "handoutMeta": "Instrucciones para tu asistente de programación en cada desafío, con resultados para comprobar"
     },
     "people": {
       "title": "Personas",
@@ -170,6 +172,14 @@
       "making": "Creando el código QR…",
       "backToSite": "Volver al sitio",
       "alt": "Código QR para {url}"
+    },
+    "prompts": {
+      "back": "Volver a materiales",
+      "starter": "Celda inicial",
+      "prompt": "Instrucción para tu asistente de programación",
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "englishNote": "Los desafíos están en inglés. Puedes escribirle a tu asistente en español."
     }
   },
   "content": {
