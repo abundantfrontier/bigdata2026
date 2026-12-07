@@ -2,6 +2,7 @@
 
 Usage: python3 -I scripts/make_hero.py brand/crbds-logo.png public/hero
 Writes: logo-dark.png (logo for navy backgrounds), hero.png (site hero, 2x),
+favicons and home-screen icons (in the parent folder of OUTDIR),
 og.png (1200x630 link preview).
 """
 import math
@@ -141,3 +142,41 @@ dark_logo().save(f"{OUT}/logo-dark.png", optimize=True)
 hero()
 og()
 print("ok")
+
+
+def favicons():
+    """Database-in-ring icon from the logo, for the browser tab and home screens."""
+    logo = dark_logo()
+    px = logo.load()
+    w, h = logo.size
+    greens = [(x, y) for y in range(int(h * 0.45)) for x in range(int(w * 0.3))
+              if px[x, y][3] > 200 and px[x, y][1] > 150 and px[x, y][0] < 60]
+    # The ring is the widest green run in the top-left; the stem below it is thin.
+    rows = {}
+    for x, y in greens:
+        rows.setdefault(y, []).append(x)
+    wide = [y for y, xs in rows.items() if max(xs) - min(xs) > 60]
+    y0, y1 = min(wide), max(wide)
+    xs = [x for y in wide for x in rows[y]]
+    x0, x1 = min(xs), max(xs)
+    side = max(x1 - x0, y1 - y0) + 4
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    icon = logo.crop((int(cx - side / 2), int(cy - side / 2), int(cx + side / 2), int(cy + side / 2)))
+    # Keep only the ring and what is inside it (drop the stem leaving the ring).
+    keep = Image.new("L", icon.size, 0)
+    ImageDraw.Draw(keep).ellipse([0, 0, icon.size[0] - 1, icon.size[1] - 1], fill=255)
+    clear = Image.new("RGBA", icon.size, (0, 0, 0, 0))
+    icon = Image.composite(icon, clear, keep)
+    for size in (16, 32, 48):
+        icon.resize((size, size), Image.LANCZOS).save(f"{OUT}/../favicon-{size}.png", optimize=True)
+    icon.resize((48, 48), Image.LANCZOS).save(f"{OUT}/../favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
+    # Home-screen icons: on navy, with padding.
+    for size, name in ((180, "apple-touch-icon.png"), (192, "icon-192.png"), (512, "icon-512.png")):
+        tile = Image.new("RGBA", (size, size), NAVY + (255,))
+        inner = int(size * 0.78)
+        tile.alpha_composite(icon.resize((inner, inner), Image.LANCZOS), ((size - inner) // 2, (size - inner) // 2))
+        tile.convert("RGB").save(f"{OUT}/../{name}", optimize=True)
+
+
+favicons()
+print("favicons ok")
