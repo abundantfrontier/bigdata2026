@@ -56,8 +56,13 @@ function Question({ q, value, onChange }) {
   return (
     <>
       <label className="sr-only" htmlFor={`q-${q.id}`}>{q.text}</label>
-      <input id={`q-${q.id}`} className="text-input" type="text" autoFocus maxLength={max} value={value || ''} autoComplete="off"
-        placeholder={q.oneWord ? 'One word' : 'Your answer'} onChange={(e) => onChange(e.target.value)} />
+      {q.long ? (
+        <textarea id={`q-${q.id}`} className="text-input" rows={5} autoFocus maxLength={max} value={value || ''}
+          placeholder="Your answer" onChange={(e) => onChange(e.target.value)} />
+      ) : (
+        <input id={`q-${q.id}`} className="text-input" type="text" autoFocus maxLength={max} value={value || ''} autoComplete="off"
+          placeholder={q.oneWord ? 'One word' : 'Your answer'} onChange={(e) => onChange(e.target.value)} />
+      )}
       <div className="counter">{(value || '').length}/{max}</div>
     </>
   );

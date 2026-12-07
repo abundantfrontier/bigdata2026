@@ -331,11 +331,14 @@ function createGoogleForm_(formKey) {
   }
   def.questions.forEach(function (q) {
     if (q.type === 'single') {
-      form.addMultipleChoiceItem().setTitle(q.text).setChoiceValues(q.options);
+      form.addMultipleChoiceItem().setTitle(q.text).setChoiceValues(q.options).showOtherOption(!!q.allowOther);
     } else if (q.type === 'multi') {
-      form.addCheckboxItem().setTitle(q.text).setChoiceValues(q.options);
+      form.addCheckboxItem().setTitle(q.text).setChoiceValues(q.options).showOtherOption(!!q.allowOther);
     } else if (q.type === 'scale') {
       form.addScaleItem().setTitle(q.text).setBounds(1, 5).setLabels(survey.scaleLabels['1'], survey.scaleLabels['5']);
+    } else if (q.type === 'text' && q.long) {
+      form.addParagraphTextItem().setTitle(q.text)
+        .setValidation(FormApp.createParagraphTextValidation().requireTextLengthLessThanOrEqualTo(q.maxLength || 500).build());
     } else if (q.type === 'text') {
       form.addTextItem().setTitle(q.text)
         .setValidation(FormApp.createTextValidation().requireTextLengthLessThanOrEqualTo(q.maxLength || 140).build());

@@ -1,25 +1,105 @@
 {
-  "note": "Question types: single, multi, scale (1-5), text (max 140 characters). 'draft: true' marks questions that are not final. A form with 'googleFormUrl' set sends people to that Google Form instead of the built-in survey. Build the Google Form with createPreSurveyForm() in apps-script/Code.gs.",
+  "note": "Question types: single, multi, scale (1-5), text. text: maxLength (default 140); 'long': true makes a paragraph box. single/multi: 'allowOther': true adds an 'Other' choice with a text box (Google Form only). 'draft: true' marks questions that are not final. A form with 'googleFormUrl' set sends people to that Google Form instead of the built-in survey. Build the Google Form with createPreSurveyForm() in apps-script/Code.gs.",
   "notice": "Your answers are anonymous. We may show combined results on the screen.",
-  "scaleLabels": { "1": "Not at all", "5": "Very confident" },
+  "scaleLabels": {
+    "1": "Not at all",
+    "5": "Very confident"
+  },
   "forms": {
     "pre": {
       "title": "Start of the week",
-      "intro": "Tell us where you are starting. It takes about 3 minutes.",
+      "intro": "Tell us how you use AI today. There are no wrong answers. It takes about 5 minutes.",
       "codeWord": true,
       "googleFormUrl": "",
       "questions": [
         {
-          "id": "field", "type": "single", "draft": true,
-          "text": "Your field",
-          "options": ["CS / Engineering", "Natural sciences", "Social sciences", "Education", "Government", "Other"]
+          "id": "models",
+          "type": "multi",
+          "allowOther": true,
+          "text": "Which AI models do you use? Choose all that apply.",
+          "options": [
+            "ChatGPT",
+            "Claude",
+            "Gemini",
+            "Perplexity",
+            "Ollama",
+            "Qwen",
+            "Grok",
+            "DeepSeek",
+            "Copilot",
+            "Muse",
+            "I do not use AI models"
+          ]
         },
-        { "id": "conf_tokens", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can explain what a token is and how text becomes tokens?" },
-        { "id": "conf_compute", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can use a shared computing system (like TACC's Cyclone) through Jupyter notebooks?" },
-        { "id": "conf_python_data", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can use Python to prepare data for a model?" },
-        { "id": "conf_inference", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can explain how a language model produces its next token?" },
-        { "id": "conf_build", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can build or fine-tune a small generative model?" },
-        { "id": "hope", "type": "text", "draft": true, "maxLength": 140, "text": "What is the biggest thing you hope to learn this week?" }
+        {
+          "id": "describe_model",
+          "type": "text",
+          "long": true,
+          "maxLength": 500,
+          "text": "How would you describe an AI model?"
+        },
+        {
+          "id": "prompt_happens",
+          "type": "text",
+          "long": true,
+          "maxLength": 500,
+          "text": "What do you think happens when you send a prompt to an AI model?"
+        },
+        {
+          "id": "good_bad",
+          "type": "single",
+          "text": "Do you think using AI is good or bad?",
+          "options": [
+            "Good",
+            "Bad",
+            "Both: it depends",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "agents_use",
+          "type": "single",
+          "text": "Do you use AI agents?",
+          "options": [
+            "Yes",
+            "No",
+            "I am not sure what an AI agent is"
+          ]
+        },
+        {
+          "id": "agents_which",
+          "type": "text",
+          "maxLength": 200,
+          "text": "If you use AI agents, which ones?"
+        },
+        {
+          "id": "language",
+          "type": "single",
+          "text": "If English is not your primary language: do the AI tools you use give you good answers in your primary language?",
+          "options": [
+            "Yes, the answers are good",
+            "Sometimes",
+            "No, the answers are worse",
+            "English is my primary language"
+          ]
+        },
+        {
+          "id": "please_thanks",
+          "type": "single",
+          "text": "When you write prompts for AI, do you say “please” and “thank you”?",
+          "options": [
+            "Always",
+            "Sometimes",
+            "Never"
+          ]
+        },
+        {
+          "id": "coolest",
+          "type": "text",
+          "long": true,
+          "maxLength": 500,
+          "text": "What is the coolest thing AI has helped you do?"
+        }
       ]
     },
     "pulse": {
@@ -29,9 +109,32 @@
       "dayFromDate": true,
       "googleFormUrl": "",
       "questions": [
-        { "id": "clicked", "type": "text", "draft": true, "maxLength": 140, "oneWord": true, "text": "One word: what clicked for you today?" },
-        { "id": "unclear", "type": "text", "draft": true, "maxLength": 140, "text": "What is still unclear?" },
-        { "id": "pace", "type": "single", "draft": true, "text": "How was the pace today?", "options": ["Too slow", "Just right", "Too fast"] }
+        {
+          "id": "clicked",
+          "type": "text",
+          "draft": true,
+          "maxLength": 140,
+          "oneWord": true,
+          "text": "One word: what clicked for you today?"
+        },
+        {
+          "id": "unclear",
+          "type": "text",
+          "draft": true,
+          "maxLength": 140,
+          "text": "What is still unclear?"
+        },
+        {
+          "id": "pace",
+          "type": "single",
+          "draft": true,
+          "text": "How was the pace today?",
+          "options": [
+            "Too slow",
+            "Just right",
+            "Too fast"
+          ]
+        }
       ]
     }
   }
