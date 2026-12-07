@@ -41,7 +41,7 @@ export default function Qr() {
         <div style={{ margin: '0.6rem 0 1.2rem', display: 'flex', justifyContent: 'center' }}>
           <TokenChips words={[[{ t: 'Scan', v: 'solid' }], [{ t: 'to', v: 'slate' }], [{ t: 'answer', v: 'cyan' }]]} size="" />
         </div>
-        <h1 style={{ fontSize: 'clamp(1.6rem, 3.5vw, 3rem)', textTransform: 'capitalize' }}>{title}</h1>
+        <h1 style={{ fontSize: 'clamp(1.6rem, 3.5vw, 3rem)', textTransform: form ? 'none' : 'capitalize', margin: '0 0 0.8rem' }}>{title}</h1>
         <div className="qr-box">{img ? <img src={img} alt={`QR code for ${shown}`} /> : <p style={{ color: '#132B45' }}>Making QR code…</p>}</div>
         <div className="url">{shown}</div>
         <p style={{ marginTop: '1rem' }}><Link to="/">Back to site</Link></p>
