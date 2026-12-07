@@ -1,0 +1,31 @@
+{
+  "name": "Costa Rica Big Data School 2026",
+  "shortName": "CRBDS 2026",
+  "edition": "10th edition",
+  "courseTitle": "From Tokens to Inference",
+  "tagline": "Five days of building generative AI from the ground up.",
+  "description": "Mornings are live coding. Afternoons are hands-on work. Your team uses one real dataset all week to build, test and present a final project.",
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-11",
+  "datesLabel": "December 7–11, 2026",
+  "timezone": "America/Costa_Rica",
+  "utcOffset": "-06:00",
+  "dailyHours": "8:30–16:30",
+  "venue": {
+    "name": "Centro Nacional de Alta Tecnología (CeNAT)",
+    "building": "Edificio Dr. Franklin Chang Díaz",
+    "address": "1.3 km north of the US Embassy, Pavas, San José, Costa Rica",
+    "room": "TBD"
+  },
+  "officialUrl": "https://kabre.cenat.ac.cr/crbds/2026",
+  "siteUrl": "https://abundantfrontier.github.io/bigdata2026/",
+  "jupyterUrl": "https://jupyter.tacc.cloud",
+  "appsScriptUrl": "",
+  "driveFolderUrl": "https://drive.google.com/drive/folders/1WlQJhMg-AAdW2HFim64l_T97ecB3dejd",
+  "contact": {
+    "email": "cnca@cenat.ac.cr",
+    "phone": "+506 2519-5839",
+    "helpOnSite": "TBD"
+  },
+  "phases": ["DECONSTRUCT", "RECONSTRUCT", "APPLY"]
+}

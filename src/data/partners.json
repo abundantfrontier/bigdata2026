@@ -1,0 +1,14 @@
+{
+  "note": "Put logo files in public/logos/ with the file names below. If a file is missing, the footer shows the name as text.",
+  "hosts": [
+    { "name": "CeNAT", "fullName": "Centro Nacional de Alta Tecnología", "logo": "cenat.png", "url": "https://www.cenat.ac.cr" },
+    { "name": "CNCA · Kabré", "fullName": "Colaboratorio Nacional de Computación Avanzada", "logo": "cnca.png", "url": "https://kabre.cenat.ac.cr" },
+    { "name": "RedCONARE", "fullName": "Red Nacional Avanzada del Consejo Nacional de Rectores", "logo": "redconare.png", "url": "" }
+  ],
+  "partners": [
+    { "name": "Abundant Frontier Institute", "logo": "abundant-frontier.png", "url": "" },
+    { "name": "TACC", "fullName": "Texas Advanced Computing Center", "logo": "tacc.png", "url": "https://tacc.utexas.edu" },
+    { "name": "Omnibond", "fullName": "Omnibond Systems LLC", "logo": "omnibond.png", "url": "https://www.omnibond.com" },
+    { "name": "Elizabeth City State University", "logo": "ecsu.png", "url": "https://www.ecsu.edu" }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "note": "Phase 2. One entry per hands-on challenge: { id, day, session, title, goal, starter: { label, href }, hints: [], doneWhen: [] }.",
+  "challenges": []
+}

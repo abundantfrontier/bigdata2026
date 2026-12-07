@@ -1,0 +1,24 @@
+{
+  "instructors": [
+    {
+      "name": "Charlie Dey",
+      "role": "Instructor",
+      "affiliation": "Texas Advanced Computing Center (TACC), The University of Texas at Austin",
+      "bio": "Charlie teaches research computing at TACC. He leads training and professional development there, and he designs academic courses with several university departments. His background mixes web development and scientific computing."
+    },
+    {
+      "name": "Je'aime Powell",
+      "role": "Instructor",
+      "affiliation": "Omnibond Systems LLC · Elizabeth City State University",
+      "bio": "Je'aime works where AI, high-performance computing and science gateways meet. At Omnibond Systems, Je'aime helps build platforms such as projectEUREKA! that give universities access to computing for AI and research. Je'aime also organizes hackathons and training that bring students into HPC and AI."
+    }
+  ],
+  "organizers": [
+    {
+      "name": "Carlos Gamboa Venegas",
+      "role": "General Coordinator",
+      "affiliation": "Centro Nacional de Alta Tecnología (CeNAT)"
+    }
+  ],
+  "mentors": []
+}

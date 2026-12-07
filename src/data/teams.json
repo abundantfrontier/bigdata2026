@@ -1,0 +1,4 @@
+{
+  "note": "Teams work together all week. One entry per team: { name, members: [], dataset, project, projectType: 'chatbot' | 'prediction', repo, presentation }.",
+  "teams": []
+}

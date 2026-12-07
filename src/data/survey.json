@@ -1,0 +1,38 @@
+{
+  "note": "Question types: single, multi, scale (1-5), text (max 140 characters). 'draft: true' marks questions that are not final. A form with 'googleFormUrl' set sends people to that Google Form instead of the built-in survey. Build the Google Form with createPreSurveyForm() in apps-script/Code.gs.",
+  "notice": "Your answers are anonymous. We may show combined results on the screen.",
+  "scaleLabels": { "1": "Not at all", "5": "Very confident" },
+  "forms": {
+    "pre": {
+      "title": "Start of the week",
+      "intro": "Tell us where you are starting. It takes about 3 minutes.",
+      "codeWord": true,
+      "googleFormUrl": "",
+      "questions": [
+        {
+          "id": "field", "type": "single", "draft": true,
+          "text": "Your field",
+          "options": ["CS / Engineering", "Natural sciences", "Social sciences", "Education", "Government", "Other"]
+        },
+        { "id": "conf_tokens", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can explain what a token is and how text becomes tokens?" },
+        { "id": "conf_compute", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can use a shared computing system (like TACC's Cyclone) through Jupyter notebooks?" },
+        { "id": "conf_python_data", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can use Python to prepare data for a model?" },
+        { "id": "conf_inference", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can explain how a language model produces its next token?" },
+        { "id": "conf_build", "type": "scale", "draft": true, "group": "confidence", "text": "How confident are you that you can build or fine-tune a small generative model?" },
+        { "id": "hope", "type": "text", "draft": true, "maxLength": 140, "text": "What is the biggest thing you hope to learn this week?" }
+      ]
+    },
+    "pulse": {
+      "title": "End of the day",
+      "intro": "Three quick questions about today.",
+      "codeWord": false,
+      "dayFromDate": true,
+      "googleFormUrl": "",
+      "questions": [
+        { "id": "clicked", "type": "text", "draft": true, "maxLength": 140, "oneWord": true, "text": "One word: what clicked for you today?" },
+        { "id": "unclear", "type": "text", "draft": true, "maxLength": 140, "text": "What is still unclear?" },
+        { "id": "pace", "type": "single", "draft": true, "text": "How was the pace today?", "options": ["Too slow", "Just right", "Too fast"] }
+      ]
+    }
+  }
+}

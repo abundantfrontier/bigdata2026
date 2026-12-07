@@ -1,0 +1,92 @@
+{
+  "note": "Times are Costa Rica local time (UTC-6). Session titles follow the official agenda at kabre.cenat.ac.cr/crbds/2026 (Spanish original in titleEs). Session ids count only non-break sessions, so deck files named 'D1-S3 - ...' match session D1-S3. Presenters are TBD until confirmed.",
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "phase": "DECONSTRUCT",
+      "steps": ["Wrap", "Tokenize"],
+      "theme": "How machines read",
+      "sessions": [
+        { "id": "D1-S1", "start": "08:30", "end": "09:03", "title": "Opening", "titleEs": "Inauguración", "type": "general", "presenter": "TBD" },
+        { "id": "D1-S2", "start": "09:30", "end": "10:30", "title": "Mapping knowledge by hand", "titleEs": "Mapeo de conocimiento a mano", "type": "lecture", "presenter": "TBD" },
+        { "id": "D1-B1", "start": "10:30", "end": "11:00", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D1-S3", "start": "11:00", "end": "13:00", "title": "How machines read: building a tokenizer", "titleEs": "Cómo leen las máquinas: construcción de un tokenizador", "type": "lecture", "presenter": "TBD" },
+        { "id": "D1-B2", "start": "13:00", "end": "14:00", "title": "Lunch", "titleEs": "Almuerzo", "type": "break" },
+        { "id": "D1-S4", "start": "14:00", "end": "15:00", "title": "Hands-on: a knowledge graph with your team's data", "titleEs": "Trabajo práctico: grafo de conocimiento con los datos del equipo", "type": "handson", "presenter": "TBD" },
+        { "id": "D1-B3", "start": "15:00", "end": "15:30", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D1-S5", "start": "15:30", "end": "16:30", "title": "Hands-on: a tokenizer for your domain's texts", "titleEs": "Trabajo práctico: tokenizador sobre textos del dominio", "type": "handson", "presenter": "TBD" }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "phase": "DECONSTRUCT",
+      "steps": ["Embed"],
+      "theme": "From symbols to meaning",
+      "sessions": [
+        { "id": "D2-S1", "start": "08:30", "end": "10:30", "title": "From symbols to meaning: embeddings", "titleEs": "De símbolos a significado: embeddings", "type": "lecture", "presenter": "TBD" },
+        { "id": "D2-B1", "start": "10:30", "end": "11:00", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D2-S2", "start": "11:00", "end": "13:00", "title": "How a neural network learns", "titleEs": "Cómo aprende una red neuronal", "type": "lecture", "presenter": "TBD" },
+        { "id": "D2-B2", "start": "13:00", "end": "14:00", "title": "Lunch", "titleEs": "Almuerzo", "type": "break" },
+        { "id": "D2-S3", "start": "14:00", "end": "15:00", "title": "Hands-on: semantic search over the graph", "titleEs": "Trabajo práctico: búsqueda semántica sobre el grafo", "type": "handson", "presenter": "TBD" },
+        { "id": "D2-B3", "start": "15:00", "end": "15:30", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D2-S4", "start": "15:30", "end": "16:30", "title": "Hands-on: training a small model", "titleEs": "Trabajo práctico: entrenamiento de un modelo pequeño", "type": "handson", "presenter": "TBD" }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "phase": "DECONSTRUCT",
+      "steps": ["Layers", "Score", "Pick"],
+      "theme": "Attention and generation",
+      "sessions": [
+        { "id": "D3-S1", "start": "08:30", "end": "10:30", "title": "Attention as a graph", "titleEs": "La atención como grafo", "type": "lecture", "presenter": "TBD" },
+        { "id": "D3-B1", "start": "10:30", "end": "11:00", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D3-S2", "start": "11:00", "end": "13:00", "title": "What really happens when a model generates text", "titleEs": "Qué pasa realmente cuando un modelo genera texto", "type": "lecture", "presenter": "TBD" },
+        { "id": "D3-B2", "start": "13:00", "end": "14:00", "title": "Lunch", "titleEs": "Almuerzo", "type": "break" },
+        { "id": "D3-S3", "start": "14:00", "end": "15:00", "title": "Hands-on: extracting information with language models", "titleEs": "Trabajo práctico: extracción de información con modelos de lenguaje", "type": "handson", "presenter": "TBD" },
+        { "id": "D3-B3", "start": "15:00", "end": "15:30", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D3-S4", "start": "15:30", "end": "16:30", "title": "Hands-on: enriching the knowledge graph", "titleEs": "Trabajo práctico: enriquecimiento del grafo de conocimiento", "type": "handson", "presenter": "TBD" }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "phase": "RECONSTRUCT",
+      "steps": [],
+      "theme": "Answers from evidence",
+      "sessions": [
+        { "id": "D4-S1", "start": "08:30", "end": "10:30", "title": "Answers based on evidence (RAG)", "titleEs": "Respuestas basadas en evidencia (RAG)", "type": "lecture", "presenter": "TBD" },
+        { "id": "D4-B1", "start": "10:30", "end": "11:00", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D4-S2", "start": "11:00", "end": "13:00", "title": "Choosing the final project: chatbot or prediction engine", "titleEs": "Elección del proyecto final: chatbot o motor de predicción", "type": "team", "presenter": "TBD" },
+        { "id": "D4-B2", "start": "13:00", "end": "14:00", "title": "Lunch", "titleEs": "Almuerzo", "type": "break" },
+        { "id": "D4-S3", "start": "14:00", "end": "15:00", "title": "Hands-on: putting the full system together", "titleEs": "Trabajo práctico: integración del sistema completo", "type": "handson", "presenter": "TBD" },
+        { "id": "D4-B3", "start": "15:00", "end": "15:30", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D4-S4", "start": "15:30", "end": "16:30", "title": "Hands-on: final project work", "titleEs": "Trabajo práctico: desarrollo del proyecto final", "type": "team", "presenter": "TBD" }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "phase": "APPLY",
+      "steps": [],
+      "theme": "Build, test, present",
+      "sessions": [
+        { "id": "D5-S1", "start": "08:30", "end": "10:30", "title": "Final build and evaluation", "titleEs": "Construcción final y evaluación", "type": "team", "presenter": "TBD" },
+        { "id": "D5-B1", "start": "10:30", "end": "11:00", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D5-S2", "start": "11:00", "end": "12:00", "title": "Why generative AI fails", "titleEs": "Por qué falla la IA generativa", "type": "lecture", "presenter": "TBD" },
+        { "id": "D5-S3", "start": "12:00", "end": "13:00", "title": "Preparing presentations", "titleEs": "Preparación de presentaciones", "type": "team", "presenter": "TBD" },
+        { "id": "D5-B2", "start": "13:00", "end": "14:00", "title": "Lunch", "titleEs": "Almuerzo", "type": "break" },
+        { "id": "D5-S4", "start": "14:00", "end": "15:00", "title": "Team presentations", "titleEs": "Presentaciones de los equipos", "type": "presentation", "presenter": "Teams" },
+        { "id": "D5-B3", "start": "15:00", "end": "15:30", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D5-S5", "start": "15:30", "end": "16:30", "title": "Team presentations and closing", "titleEs": "Presentaciones de los equipos y cierre", "type": "presentation", "presenter": "Teams" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "intro": "Do these steps before Monday, December 7. They take about 15 minutes.",
+  "steps": [
+    {
+      "title": "Create your TACC account",
+      "body": "You should have received an email with a link to create your TACC account. Open that link and finish the steps. If you cannot find the email, check your spam folder.",
+      "tbd": "Who sends the email, and from which address. Whether you must set up two-factor authentication (MFA)."
+    },
+    {
+      "title": "Sign in to the notebook site",
+      "body": "Open jupyter.tacc.cloud on your laptop and choose “Sign in”.",
+      "link": { "label": "Open jupyter.tacc.cloud", "href": "https://jupyter.tacc.cloud" },
+      "tbd": "Which account to use on the sign-in screen."
+    },
+    {
+      "title": "Start a notebook",
+      "body": "After you sign in, start a new notebook.",
+      "tbd": "Which notebook type (kernel) to choose."
+    },
+    {
+      "title": "Run a test cell",
+      "body": "Type this in the first cell and press Shift + Enter. If you see your Python version, your setup works.",
+      "code": "import sys\nprint(\"Hola, CRBDS 2026!\", sys.version)"
+    }
+  ],
+  "computeNote": "The notebooks run on TACC's Cyclone, a cloud system at the Texas Advanced Computing Center. You use it from your web browser. You do not need to install anything.",
+  "checklist": [
+    { "id": "account", "label": "I created my TACC account" },
+    { "id": "signin", "label": "I can sign in to jupyter.tacc.cloud" },
+    { "id": "notebook", "label": "I can start a notebook" },
+    { "id": "testcell", "label": "My test cell printed a Python version" },
+    { "id": "laptop", "label": "I will bring my laptop and charger" }
+  ],
+  "prerequisites": [
+    "You can write Python with confidence.",
+    "You know the basics of the command line and Git.",
+    "You have used a shared computer system before.",
+    "You do not need experience with machine learning, language models or graphs."
+  ],
+  "onSite": [
+    { "label": "Wi-Fi network", "value": "TBD" },
+    { "label": "Room", "value": "TBD" },
+    { "label": "Help with accounts", "value": "TBD" }
+  ]
+}
