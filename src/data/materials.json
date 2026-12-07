@@ -65,6 +65,22 @@
       ]
     },
     {
+      "day": 1,
+      "title": "What is data science, and why does it matter?",
+      "kind": "Lecture",
+      "pages": 28,
+      "file": "materials/day1/d1-intro-to-data-science.pdf",
+      "source": "Intro to Data Science"
+    },
+    {
+      "day": 1,
+      "title": "Evolution of modern research computing",
+      "kind": "Background",
+      "pages": 29,
+      "file": "materials/day1/d1-evolution-of-computing.pdf",
+      "source": "Evolution of Computing"
+    },
+    {
       "day": 2,
       "title": "Welcome and close: Meaning and learning",
       "kind": "Opening",
