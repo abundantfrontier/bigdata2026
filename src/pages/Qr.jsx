@@ -4,6 +4,7 @@ import QRCode from 'qrcode';
 import event from '../data/event.json';
 import survey from '../data/survey.json';
 import TokenChips from '../components/TokenChips';
+import { useI18n } from '../i18n';
 
 /**
  * Projector page. Examples:
@@ -12,6 +13,7 @@ import TokenChips from '../components/TokenChips';
  *   #/qr?to=get-ready              -> QR to any page of the site
  */
 export default function Qr() {
+  const { t, tc } = useI18n();
   const [params] = useSearchParams();
   const form = params.get('form');
   const session = params.get('session');
@@ -26,7 +28,7 @@ export default function Qr() {
   }
   const url = event.siteUrl + path;
   const shown = url.replace(/^https?:\/\//, '');
-  const title = form ? survey.forms[form]?.title || 'Survey' : to ? to.replace(/-/g, ' ') : event.shortName;
+  const title = form ? (survey.forms[form] ? tc(`survey.forms.${form}.title`, survey.forms[form].title) : t('survey.title')) : to ? to.replace(/-/g, ' ') : event.shortName;
 
   useEffect(() => {
     QRCode.toDataURL(url, { margin: 1, width: 1024, errorCorrectionLevel: 'M', color: { dark: '#132B45', light: '#FFFFFF' } })
@@ -42,9 +44,9 @@ export default function Qr() {
           <TokenChips words={[[{ t: 'Scan', v: 'solid' }], [{ t: 'to', v: 'slate' }], [{ t: 'answer', v: 'cyan' }]]} size="" />
         </div>
         <h1 style={{ fontSize: 'clamp(1.6rem, 3.5vw, 3rem)', textTransform: form ? 'none' : 'capitalize', margin: '0 0 0.8rem' }}>{title}</h1>
-        <div className="qr-box">{img ? <img src={img} alt={`QR code for ${shown}`} /> : <p style={{ color: '#132B45' }}>Making QR code…</p>}</div>
+        <div className="qr-box">{img ? <img src={img} alt={t('qr.alt', { url: shown })} /> : <p style={{ color: '#132B45' }}>{t('qr.making')}</p>}</div>
         <div className="url">{shown}</div>
-        <p style={{ marginTop: '1rem' }}><Link to="/">Back to site</Link></p>
+        <p style={{ marginTop: '1rem' }}><Link to="/">{t('qr.backToSite')}</Link></p>
       </div>
     </main>
   );

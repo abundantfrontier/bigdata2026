@@ -66,6 +66,10 @@ export function currentPhase(now = getNow()) {
   return st.state === 'day' ? st.day.phase : null;
 }
 
-export function formatDayDate(date) {
-  return new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' }).format(new Date(`${date}T12:00:00Z`));
+export function formatDayDate(date, locale = 'en-US') {
+  return new Intl.DateTimeFormat(locale, { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' }).format(new Date(`${date}T12:00:00Z`));
+}
+
+export function formatWeekday(date, locale = 'en-US') {
+  return new Intl.DateTimeFormat(locale, { timeZone: 'UTC', weekday: 'long' }).format(new Date(`${date}T12:00:00Z`));
 }

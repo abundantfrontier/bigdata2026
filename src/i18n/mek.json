@@ -1,0 +1,219 @@
+{
+  "meta": { "status": "DRAFT. Written without a native speaker. Please have a Mekatelyu (Limón Creole) speaker review every line before relying on it." },
+  "ui": {
+    "nav": { "home": "Home", "schedule": "Di Schedule", "getReady": "Get Ready", "materials": "Di Slides", "survey": "Survey", "people": "Di People Dem", "about": "Bout Wi" },
+    "common": {
+      "skip": "Jump to di content",
+      "language": "Language",
+      "phases": "Di course phase dem",
+      "officialPage": "Di official event page",
+      "tbd": "Wi wi tell unu soon",
+      "notFound": "Wi cyaan find dis page",
+      "goHome": "Go back a di home page",
+      "draftNote": "Dis Mekatelyu translation a wan draft. Limón speaker dem a check it. (This translation is a draft.)"
+    },
+    "home": {
+      "today": "Tideh",
+      "todayDay": "Tideh · {weekday} · {phase}",
+      "startsOn": "Di school start {date} at {time}.",
+      "finishSetup": "Beg yu finish di setup step dem before yu come.",
+      "getReady": "Get ready",
+      "ended": "Di school done. Tank yu!",
+      "endedSub": "Di slide dem an di team project dem stay pon dis site.",
+      "nextDay": "Next school day: {date} at {time}.",
+      "dayTitle": "Day {n} · {theme}",
+      "over": "Tideh session dem done. Si yu tumaro!",
+      "now": "Now",
+      "next": "Next",
+      "fullSchedule": "Di whole schedule",
+      "pulse": "End-a-di-day survey",
+      "quickLinks": "Quick link dem",
+      "qGetReadyTitle": "Get ready",
+      "qGetReadyText": "Mek yu TACC account an test yu notebook.",
+      "qScheduleTitle": "Di schedule",
+      "qScheduleText": "Five day, 8:30–16:30, Costa Rica time.",
+      "qSlidesTitle": "Slide dem",
+      "qSlidesText": "Di slide dem fi every day.",
+      "qNotebooksTitle": "Notebook dem",
+      "qNotebooksText": "Open jupyter.tacc.cloud.",
+      "aboutEyebrow": "Bout di week",
+      "aboutHeading": "Build every piece. Den put dem togedda.",
+      "aboutBody": "Unu a go build a tokenizer, embeddings, attention, a knowledge graph an semantic search. Pon Tursday yu team pick wan final project: a chatbot or a prediction engine. Pon Friday every team present."
+    },
+    "schedule": {
+      "title": "Di schedule",
+      "caption": "All di time dem a Costa Rica time (UTC−6). Mawnin a live coding. Evenin a hands-on work.",
+      "day": "Day {n} · {date}",
+      "nowBadge": "NOW",
+      "types": { "lecture": "Live coding", "handson": "Hands-on", "team": "Team work", "presentation": "Presentation", "general": "Everybody togedda" }
+    },
+    "getready": {
+      "title": "Get ready",
+      "toConfirm": "Wi still a check:",
+      "checkEyebrow": "Check yu setup",
+      "checkHeading": "Yu ready fi Monday?",
+      "progress": "{done} outa {total} done.",
+      "ready": "{done} outa {total} done. Yu ready!",
+      "beforeEyebrow": "Before yu come",
+      "beforeHeading": "Wat yu need fi know",
+      "onSiteEyebrow": "Pon site",
+      "onSiteHeading": "At CeNAT",
+      "place": "Place",
+      "address": "Address",
+      "hours": "Time",
+      "hoursValue": "{hours}, Costa Rica time",
+      "helpEyebrow": "Help",
+      "helpHeading": "Yu need help?",
+      "helpText": "Aks wan a di helper dem inna di room. If yu have question before di school, write to {email}."
+    },
+    "materials": {
+      "title": "Di slides",
+      "caption": "Di slide dem fi every day, inna PDF. New wan dem show up yah wen wi add dem.",
+      "englishNote": "Di slide dem deh inna English.",
+      "pdfSlides": "PDF · {n} slide",
+      "folderEyebrow": "Share folder",
+      "folderHeading": "More file",
+      "folderNote": "Some more file maybe deh inna di {link}. If Google aks yu fi request access, aks wan a di helper dem.",
+      "folderLink": "share folder",
+      "loading": "Loading…",
+      "other": "Odda material",
+      "noSlides": "No slide yet. Come back afta di first session."
+    },
+    "people": { "title": "Di people dem", "caption": "Di team behind di school", "instructors": "Instructor dem", "organizers": "Organizer dem", "mentors": "Mentor dem" },
+    "about": {
+      "title": "Bout wi",
+      "body": "Di Costa Rica Big Data School a wan school every year fi student, teacher an researcher from Costa Rica public university dem. Dis year it have five day bout generative AI.",
+      "official": "Di official event page (inna Spanish)",
+      "hosts": "Host dem",
+      "partners": "Partner dem",
+      "contact": "Contact",
+      "email": "Email",
+      "phone": "Phone",
+      "place": "Place"
+    },
+    "survey": {
+      "title": "Survey",
+      "notFound": "Wi cyaan find dis survey. Check di link.",
+      "opening": "Di survey a open… If notn happen, {link}.",
+      "openingLink": "open di survey yah",
+      "notOpen": "Di survey no open yet. Try again wen di presenter tell yu.",
+      "thanks": "Tank yu!",
+      "saved": "Wi save yu answer dem.",
+      "already": "Yu done answer dis survey pon dis phone or computer.",
+      "backHome": "Go back home",
+      "day": "Day {n}",
+      "progress": "Progress",
+      "codeWordLabel": "Code word (if yu want)",
+      "codeWordHelp": "Pick wan word weh yu wi rememba pon Friday. It link yu Monday an Friday answer dem. No use yu name.",
+      "start": "Start",
+      "back": "Back",
+      "next": "Next",
+      "skip": "Skip",
+      "send": "Send",
+      "sending": "A send…",
+      "questionOf": "Question {n} outa {total}",
+      "oneWord": "Wan word",
+      "yourAnswer": "Yu answer",
+      "errDuplicate": "Yu done answer dis survey aready.",
+      "errGeneric": "Wi cyaan save yu answer dem. Check yu connection an try again."
+    },
+    "qr": { "making": "A mek di QR code…", "backToSite": "Back to di site", "alt": "QR code fi {url}" }
+  },
+  "content": {
+    "event": {
+      "tagline": "Five day fi build generative AI from di ground up.",
+      "description": "Mawnin a live coding. Evenin a hands-on work. Yu team use wan real dataset di whole week fi build, test an present wan final project."
+    },
+    "days": { "1": "How machine read", "2": "From symbol to meaning", "3": "Attention an generation", "4": "Answer from evidence", "5": "Build, test, present" },
+    "breaks": { "Snack break": "Snack break", "Lunch": "Lunch" },
+    "sessions": {
+      "D1-S1": "Opening",
+      "D1-S2": "Map knowledge by hand",
+      "D1-S3": "How machine read: build a tokenizer",
+      "D1-S4": "Hands-on: a knowledge graph wid yu team data",
+      "D1-S5": "Hands-on: a tokenizer fi di text dem from yu field",
+      "D2-S1": "From symbol to meaning: embeddings",
+      "D2-S2": "How a neural network learn",
+      "D2-S3": "Hands-on: semantic search pon di graph",
+      "D2-S4": "Hands-on: train a likkle model",
+      "D3-S1": "Attention like a graph",
+      "D3-S2": "Wat really happen wen a model mek text",
+      "D3-S3": "Hands-on: pull out information wid language model",
+      "D3-S4": "Hands-on: mek di knowledge graph richer",
+      "D4-S1": "Answer from evidence (RAG)",
+      "D4-S2": "Pick di final project: chatbot or prediction engine",
+      "D4-S3": "Hands-on: put di whole system togedda",
+      "D4-S4": "Hands-on: work pon di final project",
+      "D5-S1": "Final build an evaluation",
+      "D5-S2": "Why generative AI fail",
+      "D5-S3": "Get di presentation dem ready",
+      "D5-S4": "Team presentation dem",
+      "D5-S5": "Team presentation dem an closing"
+    },
+    "getready": {
+      "intro": "Do dese step dem before Monday, December 7. Dem tek bout 15 minute.",
+      "steps": [
+        {
+          "title": "Mek yu TACC account",
+          "body": "Yu shoulda get a email wid a link fi mek yu TACC account. Open dat link an finish di step dem. If yu cyaan find di email, check yu spam folder. If it no deh deh, mek yu account pon di TACC register page.",
+          "tbd": "Who send di email, an from wich address. If yu haffi set up two-factor authentication (MFA).",
+          "link": "Register fi a TACC account"
+        },
+        {
+          "title": "Sign in pon di notebook site",
+          "body": "Open jupyter.tacc.cloud pon yu laptop an pick “Sign in”.",
+          "tbd": "Wich account fi use pon di sign-in screen.",
+          "link": "Open jupyter.tacc.cloud"
+        },
+        {
+          "title": "Start a notebook",
+          "body": "Afta yu sign in, start a new notebook.",
+          "tbd": "Wich notebook type (kernel) fi pick."
+        },
+        {
+          "title": "Run a test cell",
+          "body": "Type dis inna di first cell an press Shift + Enter. If yu see yu Python version, yu setup a work."
+        }
+      ],
+      "computeNote": "Di notebook dem run pon TACC Cyclone, a cloud system at di Texas Advanced Computing Center. Yu use it from yu web browser. Yu no haffi install notn.",
+      "checklist": {
+        "account": "Mi mek mi TACC account",
+        "signin": "Mi can sign in pon jupyter.tacc.cloud",
+        "notebook": "Mi can start a notebook",
+        "testcell": "Mi test cell show a Python version",
+        "laptop": "Mi a go bring mi laptop an charger"
+      },
+      "prerequisites": [
+        "Yu can write Python good.",
+        "Yu know di basic dem fi di command line an Git.",
+        "Yu use a share computer system before.",
+        "Yu no need no experience wid machine learning, language model or graph."
+      ],
+      "onSite": ["Wi-Fi network", "Room", "Help wid account"]
+    },
+    "people": {
+      "roles": { "Instructor": "Instructor", "General Coordinator": "General Coordinator" },
+      "bios": {
+        "Charlie Dey": "Charlie teach research computing at TACC. Charlie lead di training an professional development deh, an design university course wid nuff department. Charlie background mix web development an scientific computing.",
+        "Je'aime Powell": "Je'aime work weh AI, high-performance computing an science gateway meet. At Omnibond Systems, Je'aime help build platform like projectEUREKA! weh give university access to computing fi AI an research. Je'aime organize hackathon an training too, weh bring student inna HPC an AI."
+      }
+    },
+    "survey": {
+      "notice": "Yu answer dem anonymous. Wi might show all di answer dem togedda pon di screen.",
+      "scaleLabels": { "1": "Not at all", "5": "Mi sure fi true" },
+      "forms": {
+        "pre": { "title": "Start a di week", "intro": "Tell wi how yu use AI now. No wrong answer no deh. It tek bout 5 minute. Di form deh inna English." },
+        "pulse": {
+          "title": "End a di day",
+          "intro": "Tree quick question bout tideh.",
+          "questions": {
+            "clicked": "Wan word: wat click fi yu tideh?",
+            "unclear": "Wat still no clear?",
+            "pace": "How di pace did stay tideh?"
+          }
+        }
+      },
+      "options": { "Too slow": "Too slow", "Just right": "Just right", "Too fast": "Too fast" }
+    }
+  }
+}

@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import survey from '../data/survey.json';
 import event from '../data/event.json';
 import { getStatus } from '../lib/time';
+import { useI18n } from '../i18n';
 
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
@@ -18,12 +19,18 @@ function deviceId() {
   return id;
 }
 
-function Question({ q, value, onChange }) {
+/**
+ * Answers are always stored with the English option values from survey.json,
+ * so results add up across languages. Only the labels are translated.
+ */
+function Question({ q, text, value, onChange }) {
+  const { t, tc } = useI18n();
+  const label = (o) => tc(`survey.options.${o}`, o);
   if (q.type === 'single') {
     return (
-      <div className="options" role="radiogroup" aria-label={q.text}>
+      <div className="options" role="radiogroup" aria-label={text}>
         {q.options.map((o) => (
-          <button type="button" key={o} className="option" role="radio" aria-checked={value === o} onClick={() => onChange(o)}>{o}</button>
+          <button type="button" key={o} className="option" role="radio" aria-checked={value === o} onClick={() => onChange(o)}>{label(o)}</button>
         ))}
       </div>
     );
@@ -31,37 +38,39 @@ function Question({ q, value, onChange }) {
   if (q.type === 'multi') {
     const set = Array.isArray(value) ? value : [];
     return (
-      <div className="options" role="group" aria-label={q.text}>
+      <div className="options" role="group" aria-label={text}>
         {q.options.map((o) => (
           <button type="button" key={o} className="option" aria-pressed={set.includes(o)}
-            onClick={() => onChange(set.includes(o) ? set.filter((x) => x !== o) : [...set, o])}>{o}</button>
+            onClick={() => onChange(set.includes(o) ? set.filter((x) => x !== o) : [...set, o])}>{label(o)}</button>
         ))}
       </div>
     );
   }
   if (q.type === 'scale') {
+    const low = tc('survey.scaleLabels.1', survey.scaleLabels['1']);
+    const high = tc('survey.scaleLabels.5', survey.scaleLabels['5']);
     return (
       <>
-        <div className="scale" role="radiogroup" aria-label={q.text}>
+        <div className="scale" role="radiogroup" aria-label={text}>
           {[1, 2, 3, 4, 5].map((n) => (
             <button type="button" key={n} className="option" role="radio" aria-checked={value === n} onClick={() => onChange(n)}
-              aria-label={`${n}${survey.scaleLabels[n] ? ` (${survey.scaleLabels[n]})` : ''}`}>{n}</button>
+              aria-label={n === 1 ? `1 (${low})` : n === 5 ? `5 (${high})` : String(n)}>{n}</button>
           ))}
         </div>
-        <div className="scale-labels" aria-hidden="true"><span>1 · {survey.scaleLabels['1']}</span><span>{survey.scaleLabels['5']} · 5</span></div>
+        <div className="scale-labels" aria-hidden="true"><span>1 · {low}</span><span>{high} · 5</span></div>
       </>
     );
   }
   const max = q.maxLength || 140;
   return (
     <>
-      <label className="sr-only" htmlFor={`q-${q.id}`}>{q.text}</label>
+      <label className="sr-only" htmlFor={`q-${q.id}`}>{text}</label>
       {q.long ? (
         <textarea id={`q-${q.id}`} className="text-input" rows={5} autoFocus maxLength={max} value={value || ''}
-          placeholder="Your answer" onChange={(e) => onChange(e.target.value)} />
+          placeholder={t('survey.yourAnswer')} onChange={(e) => onChange(e.target.value)} />
       ) : (
         <input id={`q-${q.id}`} className="text-input" type="text" autoFocus maxLength={max} value={value || ''} autoComplete="off"
-          placeholder={q.oneWord ? 'One word' : 'Your answer'} onChange={(e) => onChange(e.target.value)} />
+          placeholder={q.oneWord ? t('survey.oneWord') : t('survey.yourAnswer')} onChange={(e) => onChange(e.target.value)} />
       )}
       <div className="counter">{(value || '').length}/{max}</div>
     </>
@@ -69,14 +78,16 @@ function Question({ q, value, onChange }) {
 }
 
 function FormPicker() {
+  const { t, tc } = useI18n();
   return (
     <>
-      <h1>Survey</h1>
-      <p>{survey.notice}</p>
+      <h1>{t('survey.title')}</h1>
+      <p>{tc('survey.notice', survey.notice)}</p>
       <div className="grid">
         {Object.entries(survey.forms).map(([key, f]) => (
           <Link key={key} className="card" to={`/survey?form=${key}`} style={{ textDecoration: 'none' }}>
-            <h3>{f.title}</h3><p style={{ margin: 0 }}>{f.intro}</p>
+            <h3>{tc(`survey.forms.${key}.title`, f.title)}</h3>
+            <p style={{ margin: 0 }}>{tc(`survey.forms.${key}.intro`, f.intro)}</p>
           </Link>
         ))}
       </div>
@@ -85,6 +96,7 @@ function FormPicker() {
 }
 
 export default function Survey() {
+  const { t, tc, tx } = useI18n();
   const [params] = useSearchParams();
   const formKey = params.get('form');
   const def = formKey ? survey.forms[formKey] : null;
@@ -106,19 +118,21 @@ export default function Survey() {
   }, [def]);
 
   if (!formKey) return <FormPicker />;
-  if (!def) return (<><h1>Survey</h1><p className="error">We could not find this survey. Please check the link.</p></>);
+  if (!def) return (<><h1>{t('survey.title')}</h1><p className="error">{t('survey.notFound')}</p></>);
+
+  const title = tc(`survey.forms.${formKey}.title`, def.title);
   if (def.googleFormUrl) {
-    return (<><h1>{def.title}</h1><p>Opening the survey… If nothing happens, <a href={def.googleFormUrl}>open the survey here</a>.</p></>);
+    return (<><h1>{title}</h1><p>{tx('survey.opening', { link: <a href={def.googleFormUrl}>{t('survey.openingLink')}</a> })}</p></>);
   }
   if (!event.appsScriptUrl) {
-    return (<div className="survey"><h1>{def.title}</h1><p className="card">Survey not open yet. Please try again when the presenter asks.</p></div>);
+    return (<div className="survey"><h1>{title}</h1><p className="card">{t('survey.notOpen')}</p></div>);
   }
   if (status === 'already' || status === 'done') {
     return (
       <div className="survey">
-        <h1>Thank you!</h1>
-        <p>{status === 'done' ? 'Your answers were saved.' : 'You already answered this survey on this device.'}</p>
-        <Link className="btn" to="/">Back to home</Link>
+        <h1>{t('survey.thanks')}</h1>
+        <p>{status === 'done' ? t('survey.saved') : t('survey.already')}</p>
+        <Link className="btn" to="/">{t('survey.backHome')}</Link>
       </div>
     );
   }
@@ -126,6 +140,7 @@ export default function Survey() {
   const qs = def.questions;
   const total = qs.length;
   const q = step > 0 ? qs[step - 1] : null;
+  const qText = q ? tc(`survey.forms.${formKey}.questions.${q.id}`, q.text) : '';
   const hasAnswer = q && answers[q.id] !== undefined && answers[q.id] !== '' && !(Array.isArray(answers[q.id]) && !answers[q.id].length);
 
   async function submit() {
@@ -149,45 +164,45 @@ export default function Survey() {
       setStatus('done');
     } catch (e) {
       setStatus('idle');
-      setError(e.message === 'duplicate' ? 'You already answered this survey.' : 'We could not save your answers. Please check your connection and try again.');
+      setError(e.message === 'duplicate' ? t('survey.errDuplicate') : t('survey.errGeneric'));
     }
   }
 
   return (
     <div className="survey">
-      <span className="eyebrow">{def.title}{day ? ` · Day ${day}` : ''}</span>
-      <div className="progress" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={step} aria-label="Progress">
+      <span className="eyebrow">{title}{day ? ` · ${t('survey.day', { n: day })}` : ''}</span>
+      <div className="progress" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={step} aria-label={t('survey.progress')}>
         <div style={{ width: `${(step / total) * 100}%` }} />
       </div>
 
       {step === 0 ? (
         <>
-          <h1 style={{ fontSize: '1.8rem' }}>{def.intro}</h1>
-          <p className="notice">{survey.notice}</p>
+          <h1 style={{ fontSize: '1.8rem' }}>{tc(`survey.forms.${formKey}.intro`, def.intro)}</h1>
+          <p className="notice">{tc('survey.notice', survey.notice)}</p>
           {def.codeWord && (
             <div style={{ margin: '1.2rem 0' }}>
-              <label htmlFor="codeword" style={{ color: 'var(--white)', fontWeight: 700 }}>Code word (optional)</label>
-              <p style={{ fontSize: '0.92rem', margin: '0.2rem 0 0.5rem' }}>Choose a word you will remember on Friday. It links your answers on Monday and Friday. Do not use your name.</p>
+              <label htmlFor="codeword" style={{ color: 'var(--white)', fontWeight: 700 }}>{t('survey.codeWordLabel')}</label>
+              <p style={{ fontSize: '0.92rem', margin: '0.2rem 0 0.5rem' }}>{t('survey.codeWordHelp')}</p>
               <input id="codeword" className="text-input" type="text" maxLength={40} autoComplete="off" value={codeWord} onChange={(e) => setCodeWord(e.target.value)} />
             </div>
           )}
-          <div className="survey-nav"><span /><button type="button" className="btn primary" onClick={() => setStep(1)}>Start</button></div>
+          <div className="survey-nav"><span /><button type="button" className="btn primary" onClick={() => setStep(1)}>{t('survey.start')}</button></div>
         </>
       ) : (
         <>
-          <p className="sr-only" aria-live="polite">Question {step} of {total}</p>
-          <div className="q-text">{q.text}</div>
-          <Question key={q.id} q={q} value={answers[q.id]} onChange={(v) => setAnswers({ ...answers, [q.id]: v })} />
+          <p className="sr-only" aria-live="polite">{t('survey.questionOf', { n: step, total })}</p>
+          <div className="q-text">{qText}</div>
+          <Question key={q.id} q={q} text={qText} value={answers[q.id]} onChange={(v) => setAnswers({ ...answers, [q.id]: v })} />
           {error && <p className="error" role="alert" style={{ marginTop: '1rem' }}>{error}</p>}
           <div className="survey-nav">
-            <button type="button" className="btn" onClick={() => setStep(step - 1)}>Back</button>
+            <button type="button" className="btn" onClick={() => setStep(step - 1)}>{t('survey.back')}</button>
             {step < total ? (
-              <button type="button" className="btn primary" onClick={() => setStep(step + 1)}>{hasAnswer ? 'Next' : 'Skip'}</button>
+              <button type="button" className="btn primary" onClick={() => setStep(step + 1)}>{hasAnswer ? t('survey.next') : t('survey.skip')}</button>
             ) : (
-              <button type="button" className="btn primary" disabled={status === 'sending'} onClick={submit}>{status === 'sending' ? 'Sending…' : 'Send'}</button>
+              <button type="button" className="btn primary" disabled={status === 'sending'} onClick={submit}>{status === 'sending' ? t('survey.sending') : t('survey.send')}</button>
             )}
           </div>
-          <p style={{ fontSize: '0.85rem', marginTop: '0.8rem' }}>Question {step} of {total}</p>
+          <p style={{ fontSize: '0.85rem', marginTop: '0.8rem' }}>{t('survey.questionOf', { n: step, total })}</p>
         </>
       )}
     </div>

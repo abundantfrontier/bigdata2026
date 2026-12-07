@@ -1,0 +1,217 @@
+{
+  "ui": {
+    "nav": { "home": "Início", "schedule": "Programação", "getReady": "Prepare-se", "materials": "Materiais", "survey": "Pesquisa", "people": "Pessoas", "about": "Sobre" },
+    "common": {
+      "skip": "Pular para o conteúdo",
+      "language": "Idioma",
+      "phases": "Fases do curso",
+      "officialPage": "Página oficial do evento",
+      "tbd": "A confirmar",
+      "notFound": "Página não encontrada",
+      "goHome": "Ir para a página inicial"
+    },
+    "home": {
+      "today": "Hoje",
+      "todayDay": "Hoje · {weekday} · {phase}",
+      "startsOn": "A escola começa em {date}, às {time}.",
+      "finishSetup": "Por favor, termine os passos de preparação antes de chegar.",
+      "getReady": "Prepare-se",
+      "ended": "A escola terminou. Obrigado!",
+      "endedSub": "Os slides e os projetos das equipes continuam neste site.",
+      "nextDay": "Próximo dia de aula: {date}, às {time}.",
+      "dayTitle": "Dia {n} · {theme}",
+      "over": "As sessões de hoje terminaram. Até amanhã!",
+      "now": "Agora",
+      "next": "Próxima",
+      "fullSchedule": "Programação completa",
+      "pulse": "Pesquisa do fim do dia",
+      "quickLinks": "Links rápidos",
+      "qGetReadyTitle": "Prepare-se",
+      "qGetReadyText": "Crie sua conta do TACC e teste seu notebook Jupyter.",
+      "qScheduleTitle": "Programação",
+      "qScheduleText": "Cinco dias, 8:30–16:30, horário da Costa Rica.",
+      "qSlidesTitle": "Slides",
+      "qSlidesText": "Os slides de cada dia.",
+      "qNotebooksTitle": "Notebooks Jupyter",
+      "qNotebooksText": "Abra jupyter.tacc.cloud.",
+      "aboutEyebrow": "Sobre a semana",
+      "aboutHeading": "Construa cada parte. Depois, junte tudo.",
+      "aboutBody": "Você vai construir um tokenizador, embeddings, atenção, um grafo de conhecimento e busca semântica. Na quinta-feira, sua equipe escolhe um projeto final: um chatbot ou um mecanismo de previsão. Na sexta-feira, cada equipe apresenta."
+    },
+    "schedule": {
+      "title": "Programação",
+      "caption": "Todos os horários são da Costa Rica (UTC−6). As manhãs são de programação ao vivo. As tardes são de atividades práticas.",
+      "day": "Dia {n} · {date}",
+      "nowBadge": "AGORA",
+      "types": { "lecture": "Programação ao vivo", "handson": "Prática", "team": "Trabalho em equipe", "presentation": "Apresentações", "general": "Plenária" }
+    },
+    "getready": {
+      "title": "Prepare-se",
+      "toConfirm": "A confirmar:",
+      "checkEyebrow": "Verifique sua configuração",
+      "checkHeading": "Tudo pronto para segunda-feira?",
+      "progress": "{done} de {total} feitos.",
+      "ready": "{done} de {total} feitos. Tudo pronto!",
+      "beforeEyebrow": "Antes de vir",
+      "beforeHeading": "O que você precisa saber",
+      "onSiteEyebrow": "No local",
+      "onSiteHeading": "No CeNAT",
+      "place": "Local",
+      "address": "Endereço",
+      "hours": "Horário",
+      "hoursValue": "{hours}, horário da Costa Rica",
+      "helpEyebrow": "Ajuda",
+      "helpHeading": "Precisa de ajuda?",
+      "helpText": "Peça ajuda a alguém da equipe na sala. Para perguntas antes da escola, escreva para {email}."
+    },
+    "materials": {
+      "title": "Materiais",
+      "caption": "Os slides de cada dia, em PDF. Os novos aparecem aqui quando são adicionados.",
+      "englishNote": "Os slides estão em inglês.",
+      "pdfSlides": "PDF · {n} slides",
+      "folderEyebrow": "Pasta compartilhada",
+      "folderHeading": "Mais arquivos",
+      "folderNote": "Pode haver mais arquivos na {link}. Se o Google pedir para solicitar acesso, peça ajuda a alguém da equipe.",
+      "folderLink": "pasta compartilhada",
+      "loading": "Carregando…",
+      "other": "Outros materiais",
+      "noSlides": "Ainda não há slides. Volte depois da primeira sessão."
+    },
+    "people": { "title": "Pessoas", "caption": "A equipe por trás da escola", "instructors": "Instrutores", "organizers": "Organização", "mentors": "Mentores" },
+    "about": {
+      "title": "Sobre",
+      "body": "A Escola de Big Data da Costa Rica é uma escola anual para estudantes, professores e pesquisadores das universidades públicas da Costa Rica. Este ano, ela tem cinco dias sobre inteligência artificial generativa.",
+      "official": "Página oficial do evento (em espanhol)",
+      "hosts": "Anfitriões",
+      "partners": "Parceiros",
+      "contact": "Contato",
+      "email": "E-mail",
+      "phone": "Telefone",
+      "place": "Local"
+    },
+    "survey": {
+      "title": "Pesquisa",
+      "notFound": "Não encontramos esta pesquisa. Verifique o link.",
+      "opening": "Abrindo a pesquisa… Se nada acontecer, {link}.",
+      "openingLink": "abra a pesquisa aqui",
+      "notOpen": "A pesquisa ainda não está aberta. Tente de novo quando a pessoa que apresenta pedir.",
+      "thanks": "Obrigado!",
+      "saved": "Suas respostas foram salvas.",
+      "already": "Você já respondeu esta pesquisa neste dispositivo.",
+      "backHome": "Voltar ao início",
+      "day": "Dia {n}",
+      "progress": "Progresso",
+      "codeWordLabel": "Palavra-código (opcional)",
+      "codeWordHelp": "Escolha uma palavra de que você vai se lembrar na sexta-feira. Ela liga suas respostas de segunda e de sexta. Não use seu nome.",
+      "start": "Começar",
+      "back": "Voltar",
+      "next": "Próxima",
+      "skip": "Pular",
+      "send": "Enviar",
+      "sending": "Enviando…",
+      "questionOf": "Pergunta {n} de {total}",
+      "oneWord": "Uma palavra",
+      "yourAnswer": "Sua resposta",
+      "errDuplicate": "Você já respondeu esta pesquisa.",
+      "errGeneric": "Não foi possível salvar suas respostas. Verifique sua conexão e tente de novo."
+    },
+    "qr": { "making": "Gerando o código QR…", "backToSite": "Voltar ao site", "alt": "Código QR para {url}" }
+  },
+  "content": {
+    "event": {
+      "tagline": "Cinco dias para construir IA generativa do zero.",
+      "description": "As manhãs são de programação ao vivo. As tardes são de atividades práticas. Sua equipe usa um conjunto de dados real durante toda a semana para construir, testar e apresentar um projeto final."
+    },
+    "days": { "1": "Como as máquinas leem", "2": "De símbolos a significado", "3": "Atenção e geração", "4": "Respostas baseadas em evidências", "5": "Construir, testar, apresentar" },
+    "breaks": { "Snack break": "Lanche", "Lunch": "Almoço" },
+    "sessions": {
+      "D1-S1": "Abertura",
+      "D1-S2": "Mapear conhecimento à mão",
+      "D1-S3": "Como as máquinas leem: construir um tokenizador",
+      "D1-S4": "Prática: um grafo de conhecimento com os dados da sua equipe",
+      "D1-S5": "Prática: um tokenizador para os textos do seu domínio",
+      "D2-S1": "De símbolos a significado: embeddings",
+      "D2-S2": "Como uma rede neural aprende",
+      "D2-S3": "Prática: busca semântica no grafo",
+      "D2-S4": "Prática: treinar um modelo pequeno",
+      "D3-S1": "A atenção como grafo",
+      "D3-S2": "O que realmente acontece quando um modelo gera texto",
+      "D3-S3": "Prática: extrair informações com modelos de linguagem",
+      "D3-S4": "Prática: enriquecer o grafo de conhecimento",
+      "D4-S1": "Respostas baseadas em evidências (RAG)",
+      "D4-S2": "Escolha do projeto final: chatbot ou mecanismo de previsão",
+      "D4-S3": "Prática: juntar o sistema completo",
+      "D4-S4": "Prática: trabalho no projeto final",
+      "D5-S1": "Construção final e avaliação",
+      "D5-S2": "Por que a IA generativa falha",
+      "D5-S3": "Preparação das apresentações",
+      "D5-S4": "Apresentações das equipes",
+      "D5-S5": "Apresentações das equipes e encerramento"
+    },
+    "getready": {
+      "intro": "Faça estes passos antes de segunda-feira, 7 de dezembro. Eles levam cerca de 15 minutos.",
+      "steps": [
+        {
+          "title": "Crie sua conta do TACC",
+          "body": "Você deve ter recebido um e-mail com um link para criar sua conta do TACC. Abra esse link e conclua os passos. Se não encontrar o e-mail, verifique a pasta de spam. Se ele também não estiver lá, crie sua conta na página de cadastro do TACC.",
+          "tbd": "Quem envia o e-mail e de qual endereço. Se você precisa configurar a autenticação de dois fatores (MFA).",
+          "link": "Criar uma conta do TACC"
+        },
+        {
+          "title": "Entre no site de notebooks",
+          "body": "Abra jupyter.tacc.cloud no seu computador e escolha “Sign in”.",
+          "tbd": "Qual conta usar na tela de login.",
+          "link": "Abrir jupyter.tacc.cloud"
+        },
+        {
+          "title": "Abra um notebook",
+          "body": "Depois de entrar, abra um novo notebook Jupyter.",
+          "tbd": "Qual tipo de notebook (kernel) escolher."
+        },
+        {
+          "title": "Execute uma célula de teste",
+          "body": "Digite isto na primeira célula e pressione Shift + Enter. Se aparecer a sua versão do Python, está tudo funcionando."
+        }
+      ],
+      "computeNote": "Os notebooks rodam no Cyclone, um sistema de nuvem do Texas Advanced Computing Center (TACC). Você o usa pelo navegador. Não precisa instalar nada.",
+      "checklist": {
+        "account": "Criei minha conta do TACC",
+        "signin": "Consigo entrar no jupyter.tacc.cloud",
+        "notebook": "Consigo abrir um notebook",
+        "testcell": "Minha célula de teste mostrou uma versão do Python",
+        "laptop": "Vou trazer meu computador portátil e o carregador"
+      },
+      "prerequisites": [
+        "Você escreve em Python com segurança.",
+        "Você conhece o básico da linha de comando e do Git.",
+        "Você já usou um sistema computacional compartilhado.",
+        "Você não precisa de experiência com aprendizado de máquina, modelos de linguagem ou grafos."
+      ],
+      "onSite": ["Rede Wi-Fi", "Sala", "Ajuda com contas"]
+    },
+    "people": {
+      "roles": { "Instructor": "Instrutor", "General Coordinator": "Coordenador geral" },
+      "bios": {
+        "Charlie Dey": "Charlie ensina computação para pesquisa no TACC. Lá, lidera a área de capacitação e desenvolvimento profissional e cria cursos acadêmicos com vários departamentos da universidade. A formação de Charlie combina desenvolvimento web e computação científica.",
+        "Je'aime Powell": "Je'aime trabalha onde a IA, a computação de alto desempenho e os portais científicos se encontram. Na Omnibond Systems, Je'aime ajuda a construir plataformas como o projectEUREKA!, que dão às universidades acesso a computação para IA e pesquisa. Je'aime também organiza hackathons e capacitações que aproximam estudantes da HPC e da IA."
+      }
+    },
+    "survey": {
+      "notice": "Suas respostas são anônimas. Podemos mostrar resultados combinados na tela.",
+      "scaleLabels": { "1": "Nada", "5": "Muita confiança" },
+      "forms": {
+        "pre": { "title": "Início da semana", "intro": "Conte como você usa IA hoje. Não há respostas erradas. Leva cerca de 5 minutos. O formulário está em inglês." },
+        "pulse": {
+          "title": "Fim do dia",
+          "intro": "Três perguntas rápidas sobre hoje.",
+          "questions": {
+            "clicked": "Uma palavra: o que ficou claro para você hoje?",
+            "unclear": "O que ainda não está claro?",
+            "pace": "Como foi o ritmo hoje?"
+          }
+        }
+      },
+      "options": { "Too slow": "Lento demais", "Just right": "Na medida certa", "Too fast": "Rápido demais" }
+    }
+  }
+}

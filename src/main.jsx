@@ -12,6 +12,7 @@ import Survey from './pages/Survey';
 import People from './pages/People';
 import About from './pages/About';
 import Qr from './pages/Qr';
+import { I18nProvider, useI18n } from './i18n';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -20,11 +21,13 @@ function ScrollToTop() {
 }
 
 function NotFound() {
-  return (<><h1>Page not found</h1><p><Link to="/">Go to the home page</Link></p></>);
+  const { t } = useI18n();
+  return (<><h1>{t('common.notFound')}</h1><p><Link to="/">{t('common.goHome')}</Link></p></>);
 }
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    <I18nProvider>
     <HashRouter>
       <ScrollToTop />
       <Routes>
@@ -41,5 +44,6 @@ createRoot(document.getElementById('root')).render(
         </Route>
       </Routes>
     </HashRouter>
+    </I18nProvider>
   </StrictMode>,
 );

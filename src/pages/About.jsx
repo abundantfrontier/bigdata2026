@@ -1,6 +1,7 @@
 import event from '../data/event.json';
 import partners from '../data/partners.json';
 import { Caption } from '../components/Layout';
+import { useI18n } from '../i18n';
 
 function OrgList({ list }) {
   return (
@@ -16,25 +17,26 @@ function OrgList({ list }) {
 }
 
 export default function About() {
+  const { t } = useI18n();
   return (
     <>
-      <h1>About</h1>
+      <h1>{t('about.title')}</h1>
       <Caption>{event.name} · {event.edition}</Caption>
-      <p>The Costa Rica Big Data School is a yearly school for students, teachers and researchers from Costa Rica's public universities. This year it has five days on generative AI.</p>
-      <p><a href={event.officialUrl}>Official event page (Spanish)</a></p>
+      <p>{t('about.body')}</p>
+      <p><a href={event.officialUrl}>{t('about.official')}</a></p>
 
-      <div className="section-head"><h2>Hosts</h2></div>
+      <div className="section-head"><h2>{t('about.hosts')}</h2></div>
       <OrgList list={partners.hosts} />
 
-      <div className="section-head"><h2>Partners</h2></div>
+      <div className="section-head"><h2>{t('about.partners')}</h2></div>
       <OrgList list={partners.partners} />
 
-      <div className="section-head"><h2>Contact</h2></div>
+      <div className="section-head"><h2>{t('about.contact')}</h2></div>
       <div className="card">
         <dl className="kv">
-          <dt>Email</dt><dd><a href={`mailto:${event.contact.email}`}>{event.contact.email}</a></dd>
-          <dt>Phone</dt><dd><a href={`tel:${event.contact.phone.replace(/[^+\d]/g, '')}`}>{event.contact.phone}</a></dd>
-          <dt>Place</dt><dd>{event.venue.name}, {event.venue.building}, {event.venue.address}</dd>
+          <dt>{t('about.email')}</dt><dd><a href={`mailto:${event.contact.email}`}>{event.contact.email}</a></dd>
+          <dt>{t('about.phone')}</dt><dd><a href={`tel:${event.contact.phone.replace(/[^+\d]/g, '')}`}>{event.contact.phone}</a></dd>
+          <dt>{t('about.place')}</dt><dd>{event.venue.name}, {event.venue.building}, {event.venue.address}</dd>
         </dl>
       </div>
     </>
