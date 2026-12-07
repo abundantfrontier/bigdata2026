@@ -1,6 +1,14 @@
 {
   "ui": {
-    "nav": { "home": "Início", "schedule": "Programação", "getReady": "Prepare-se", "materials": "Materiais", "survey": "Pesquisa", "people": "Pessoas", "about": "Sobre" },
+    "nav": {
+      "home": "Início",
+      "schedule": "Programação",
+      "getReady": "Prepare-se",
+      "materials": "Materiais",
+      "survey": "Pesquisa",
+      "people": "Pessoas",
+      "about": "Sobre"
+    },
     "common": {
       "skip": "Pular para o conteúdo",
       "language": "Idioma",
@@ -36,14 +44,21 @@
       "qNotebooksText": "Abra jupyter.tacc.cloud.",
       "aboutEyebrow": "Sobre a semana",
       "aboutHeading": "Construa cada parte. Depois, junte tudo.",
-      "aboutBody": "Você vai construir um tokenizador, embeddings, atenção, um grafo de conhecimento e busca semântica. Na quinta-feira, sua equipe escolhe um projeto final: um chatbot ou um mecanismo de previsão. Na sexta-feira, cada equipe apresenta."
+      "aboutBody": "Você vai construir um tokenizador, embeddings, atenção, um grafo de conhecimento e busca semântica. Na quinta-feira, sua equipe escolhe um projeto final: um chatbot ou um mecanismo de previsão. Na sexta-feira, cada equipe apresenta.",
+      "heroAlt": "Logo da Escola de Big Data da Costa Rica, com as etapas do curso: Wrap, Tokenize, Embed, Layers, Score, Pick"
     },
     "schedule": {
       "title": "Programação",
       "caption": "Todos os horários são da Costa Rica (UTC−6). As manhãs são de programação ao vivo. As tardes são de atividades práticas.",
       "day": "Dia {n} · {date}",
       "nowBadge": "AGORA",
-      "types": { "lecture": "Programação ao vivo", "handson": "Prática", "team": "Trabalho em equipe", "presentation": "Apresentações", "general": "Plenária" }
+      "types": {
+        "lecture": "Programação ao vivo",
+        "handson": "Prática",
+        "team": "Trabalho em equipe",
+        "presentation": "Apresentações",
+        "general": "Plenária"
+      }
     },
     "getready": {
       "title": "Prepare-se",
@@ -68,16 +83,42 @@
       "title": "Materiais",
       "caption": "Os slides de cada dia, em PDF. Os novos aparecem aqui quando são adicionados.",
       "englishNote": "Os slides estão em inglês.",
-      "pdfSlides": "PDF · {n} slides",
+      "pdfSlides": "{n} slides",
       "folderEyebrow": "Pasta compartilhada",
       "folderHeading": "Mais arquivos",
       "folderNote": "Pode haver mais arquivos na {link}. Se o Google pedir para solicitar acesso, peça ajuda a alguém da equipe.",
       "folderLink": "pasta compartilhada",
       "loading": "Carregando…",
       "other": "Outros materiais",
-      "noSlides": "Ainda não há slides. Volte depois da primeira sessão."
+      "noSlides": "Ainda não há slides. Volte depois da primeira sessão.",
+      "share": "Compartilhar",
+      "copyLink": "Copiar link",
+      "copied": "Link copiado",
+      "email": "E-mail",
+      "shareWhatsapp": "Compartilhar {title} no WhatsApp",
+      "shareEmail": "Enviar por e-mail um link para {title}",
+      "shareText": "{title} · Escola de Big Data da Costa Rica",
+      "open": "Abrir",
+      "types": {
+        "pdf": "PDF",
+        "slides": "Apresentação",
+        "doc": "Documento",
+        "sheet": "Planilha",
+        "notebook": "Notebook",
+        "video": "Vídeo",
+        "image": "Imagem",
+        "archive": "ZIP",
+        "folder": "Pasta",
+        "file": "Arquivo"
+      }
     },
-    "people": { "title": "Pessoas", "caption": "A equipe por trás da escola", "instructors": "Instrutores", "organizers": "Organização", "mentors": "Mentores" },
+    "people": {
+      "title": "Pessoas",
+      "caption": "A equipe por trás da escola",
+      "instructors": "Instrutores",
+      "organizers": "Organização",
+      "mentors": "Mentores"
+    },
     "about": {
       "title": "Sobre",
       "body": "A Escola de Big Data da Costa Rica é uma escola anual para estudantes, professores e pesquisadores das universidades públicas da Costa Rica. Este ano, ela tem cinco dias sobre inteligência artificial generativa.",
@@ -115,15 +156,28 @@
       "errDuplicate": "Você já respondeu esta pesquisa.",
       "errGeneric": "Não foi possível salvar suas respostas. Verifique sua conexão e tente de novo."
     },
-    "qr": { "making": "Gerando o código QR…", "backToSite": "Voltar ao site", "alt": "Código QR para {url}" }
+    "qr": {
+      "making": "Gerando o código QR…",
+      "backToSite": "Voltar ao site",
+      "alt": "Código QR para {url}"
+    }
   },
   "content": {
     "event": {
       "tagline": "Cinco dias para construir IA generativa do zero.",
       "description": "As manhãs são de programação ao vivo. As tardes são de atividades práticas. Sua equipe usa um conjunto de dados real durante toda a semana para construir, testar e apresentar um projeto final."
     },
-    "days": { "1": "Como as máquinas leem", "2": "De símbolos a significado", "3": "Atenção e geração", "4": "Respostas baseadas em evidências", "5": "Construir, testar, apresentar" },
-    "breaks": { "Snack break": "Lanche", "Lunch": "Almoço" },
+    "days": {
+      "1": "Como as máquinas leem",
+      "2": "De símbolos a significado",
+      "3": "Atenção e geração",
+      "4": "Respostas baseadas em evidências",
+      "5": "Construir, testar, apresentar"
+    },
+    "breaks": {
+      "Snack break": "Lanche",
+      "Lunch": "Almoço"
+    },
     "sessions": {
       "D1-S1": "Abertura",
       "D1-S2": "Mapear conhecimento à mão",
@@ -187,10 +241,17 @@
         "Você já usou um sistema computacional compartilhado.",
         "Você não precisa de experiência com aprendizado de máquina, modelos de linguagem ou grafos."
       ],
-      "onSite": ["Rede Wi-Fi", "Sala", "Ajuda com contas"]
+      "onSite": [
+        "Rede Wi-Fi",
+        "Sala",
+        "Ajuda com contas"
+      ]
     },
     "people": {
-      "roles": { "Instructor": "Instrutor", "General Coordinator": "Coordenador geral" },
+      "roles": {
+        "Instructor": "Instrutor",
+        "General Coordinator": "Coordenador geral"
+      },
       "bios": {
         "Charlie Dey": "Charlie ensina computação para pesquisa no TACC. Lá, lidera a área de capacitação e desenvolvimento profissional e cria cursos acadêmicos com vários departamentos da universidade. A formação de Charlie combina desenvolvimento web e computação científica.",
         "Je'aime Powell": "Je'aime trabalha onde a IA, a computação de alto desempenho e os portais científicos se encontram. Na Omnibond Systems, Je'aime ajuda a construir plataformas como o projectEUREKA!, que dão às universidades acesso a computação para IA e pesquisa. Je'aime também organiza hackathons e capacitações que aproximam estudantes da HPC e da IA."
@@ -198,9 +259,15 @@
     },
     "survey": {
       "notice": "Suas respostas são anônimas. Podemos mostrar resultados combinados na tela.",
-      "scaleLabels": { "1": "Nada", "5": "Muita confiança" },
+      "scaleLabels": {
+        "1": "Nada",
+        "5": "Muita confiança"
+      },
       "forms": {
-        "pre": { "title": "Início da semana", "intro": "Conte como você usa IA hoje. Não há respostas erradas. Leva cerca de 5 minutos. O formulário está em inglês." },
+        "pre": {
+          "title": "Início da semana",
+          "intro": "Conte como você usa IA hoje. Não há respostas erradas. Leva cerca de 5 minutos. O formulário está em inglês."
+        },
         "pulse": {
           "title": "Fim do dia",
           "intro": "Três perguntas rápidas sobre hoje.",
@@ -211,7 +278,11 @@
           }
         }
       },
-      "options": { "Too slow": "Lento demais", "Just right": "Na medida certa", "Too fast": "Rápido demais" }
+      "options": {
+        "Too slow": "Lento demais",
+        "Just right": "Na medida certa",
+        "Too fast": "Rápido demais"
+      }
     }
   }
 }

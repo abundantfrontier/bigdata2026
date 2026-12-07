@@ -73,6 +73,9 @@ export default function Home() {
   return (
     <>
       <section style={{ padding: '1.5rem 0 1rem' }}>
+        <img className="hero-img" src={`${import.meta.env.BASE_URL}hero/hero-1200.png`}
+          srcSet={`${import.meta.env.BASE_URL}hero/hero-1200.png 1200w, ${import.meta.env.BASE_URL}hero/hero.png 2400w`}
+          sizes="(max-width: 1100px) 100vw, 1060px" width="1200" height="450" alt={t('home.heroAlt')} />
         <h1 style={{ margin: 0 }} lang="en"><TokenChips words={HERO_WORDS} size="hero" as="span" label={event.courseTitle} /></h1>
         <p style={{ color: 'var(--white)', fontSize: '1.2rem', margin: '1.2rem 0 0.4rem', fontWeight: 600 }}>{tc('event.tagline', event.tagline)}</p>
         <Caption>{event.datesLabel} · {event.venue.name}, San José</Caption>

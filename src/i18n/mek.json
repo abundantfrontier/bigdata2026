@@ -1,7 +1,17 @@
 {
-  "meta": { "status": "DRAFT. Written without a native speaker. Please have a Mekatelyu (Limón Creole) speaker review every line before relying on it." },
+  "meta": {
+    "status": "DRAFT. Written without a native speaker. Please have a Mekatelyu (Limón Creole) speaker review every line before relying on it."
+  },
   "ui": {
-    "nav": { "home": "Home", "schedule": "Di Schedule", "getReady": "Get Ready", "materials": "Di Slides", "survey": "Survey", "people": "Di People Dem", "about": "Bout Wi" },
+    "nav": {
+      "home": "Home",
+      "schedule": "Di Schedule",
+      "getReady": "Get Ready",
+      "materials": "Di Slides",
+      "survey": "Survey",
+      "people": "Di People Dem",
+      "about": "Bout Wi"
+    },
     "common": {
       "skip": "Jump to di content",
       "language": "Language",
@@ -38,14 +48,21 @@
       "qNotebooksText": "Open jupyter.tacc.cloud.",
       "aboutEyebrow": "Bout di week",
       "aboutHeading": "Build every piece. Den put dem togedda.",
-      "aboutBody": "Unu a go build a tokenizer, embeddings, attention, a knowledge graph an semantic search. Pon Tursday yu team pick wan final project: a chatbot or a prediction engine. Pon Friday every team present."
+      "aboutBody": "Unu a go build a tokenizer, embeddings, attention, a knowledge graph an semantic search. Pon Tursday yu team pick wan final project: a chatbot or a prediction engine. Pon Friday every team present.",
+      "heroAlt": "Costa Rica Big Data School logo, wid di course step dem: Wrap, Tokenize, Embed, Layers, Score, Pick"
     },
     "schedule": {
       "title": "Di schedule",
       "caption": "All di time dem a Costa Rica time (UTC−6). Mawnin a live coding. Evenin a hands-on work.",
       "day": "Day {n} · {date}",
       "nowBadge": "NOW",
-      "types": { "lecture": "Live coding", "handson": "Hands-on", "team": "Team work", "presentation": "Presentation", "general": "Everybody togedda" }
+      "types": {
+        "lecture": "Live coding",
+        "handson": "Hands-on",
+        "team": "Team work",
+        "presentation": "Presentation",
+        "general": "Everybody togedda"
+      }
     },
     "getready": {
       "title": "Get ready",
@@ -70,16 +87,42 @@
       "title": "Di slides",
       "caption": "Di slide dem fi every day, inna PDF. New wan dem show up yah wen wi add dem.",
       "englishNote": "Di slide dem deh inna English.",
-      "pdfSlides": "PDF · {n} slide",
+      "pdfSlides": "{n} slide",
       "folderEyebrow": "Share folder",
       "folderHeading": "More file",
       "folderNote": "Some more file maybe deh inna di {link}. If Google aks yu fi request access, aks wan a di helper dem.",
       "folderLink": "share folder",
       "loading": "Loading…",
       "other": "Odda material",
-      "noSlides": "No slide yet. Come back afta di first session."
+      "noSlides": "No slide yet. Come back afta di first session.",
+      "share": "Share",
+      "copyLink": "Copy di link",
+      "copied": "Link copy",
+      "email": "Email",
+      "shareWhatsapp": "Share {title} pon WhatsApp",
+      "shareEmail": "Email a link to {title}",
+      "shareText": "{title} · Costa Rica Big Data School",
+      "open": "Open",
+      "types": {
+        "pdf": "PDF",
+        "slides": "Slide dem",
+        "doc": "Document",
+        "sheet": "Spreadsheet",
+        "notebook": "Notebook",
+        "video": "Video",
+        "image": "Picture",
+        "archive": "ZIP",
+        "folder": "Folder",
+        "file": "File"
+      }
     },
-    "people": { "title": "Di people dem", "caption": "Di team behind di school", "instructors": "Instructor dem", "organizers": "Organizer dem", "mentors": "Mentor dem" },
+    "people": {
+      "title": "Di people dem",
+      "caption": "Di team behind di school",
+      "instructors": "Instructor dem",
+      "organizers": "Organizer dem",
+      "mentors": "Mentor dem"
+    },
     "about": {
       "title": "Bout wi",
       "body": "Di Costa Rica Big Data School a wan school every year fi student, teacher an researcher from Costa Rica public university dem. Dis year it have five day bout generative AI.",
@@ -117,15 +160,28 @@
       "errDuplicate": "Yu done answer dis survey aready.",
       "errGeneric": "Wi cyaan save yu answer dem. Check yu connection an try again."
     },
-    "qr": { "making": "A mek di QR code…", "backToSite": "Back to di site", "alt": "QR code fi {url}" }
+    "qr": {
+      "making": "A mek di QR code…",
+      "backToSite": "Back to di site",
+      "alt": "QR code fi {url}"
+    }
   },
   "content": {
     "event": {
       "tagline": "Five day fi build generative AI from di ground up.",
       "description": "Mawnin a live coding. Evenin a hands-on work. Yu team use wan real dataset di whole week fi build, test an present wan final project."
     },
-    "days": { "1": "How machine read", "2": "From symbol to meaning", "3": "Attention an generation", "4": "Answer from evidence", "5": "Build, test, present" },
-    "breaks": { "Snack break": "Snack break", "Lunch": "Lunch" },
+    "days": {
+      "1": "How machine read",
+      "2": "From symbol to meaning",
+      "3": "Attention an generation",
+      "4": "Answer from evidence",
+      "5": "Build, test, present"
+    },
+    "breaks": {
+      "Snack break": "Snack break",
+      "Lunch": "Lunch"
+    },
     "sessions": {
       "D1-S1": "Opening",
       "D1-S2": "Map knowledge by hand",
@@ -189,10 +245,17 @@
         "Yu use a share computer system before.",
         "Yu no need no experience wid machine learning, language model or graph."
       ],
-      "onSite": ["Wi-Fi network", "Room", "Help wid account"]
+      "onSite": [
+        "Wi-Fi network",
+        "Room",
+        "Help wid account"
+      ]
     },
     "people": {
-      "roles": { "Instructor": "Instructor", "General Coordinator": "General Coordinator" },
+      "roles": {
+        "Instructor": "Instructor",
+        "General Coordinator": "General Coordinator"
+      },
       "bios": {
         "Charlie Dey": "Charlie teach research computing at TACC. Charlie lead di training an professional development deh, an design university course wid nuff department. Charlie background mix web development an scientific computing.",
         "Je'aime Powell": "Je'aime work weh AI, high-performance computing an science gateway meet. At Omnibond Systems, Je'aime help build platform like projectEUREKA! weh give university access to computing fi AI an research. Je'aime organize hackathon an training too, weh bring student inna HPC an AI."
@@ -200,9 +263,15 @@
     },
     "survey": {
       "notice": "Yu answer dem anonymous. Wi might show all di answer dem togedda pon di screen.",
-      "scaleLabels": { "1": "Not at all", "5": "Mi sure fi true" },
+      "scaleLabels": {
+        "1": "Not at all",
+        "5": "Mi sure fi true"
+      },
       "forms": {
-        "pre": { "title": "Start a di week", "intro": "Tell wi how yu use AI now. No wrong answer no deh. It tek bout 5 minute. Di form deh inna English." },
+        "pre": {
+          "title": "Start a di week",
+          "intro": "Tell wi how yu use AI now. No wrong answer no deh. It tek bout 5 minute. Di form deh inna English."
+        },
         "pulse": {
           "title": "End a di day",
           "intro": "Tree quick question bout tideh.",
@@ -213,7 +282,11 @@
           }
         }
       },
-      "options": { "Too slow": "Too slow", "Just right": "Just right", "Too fast": "Too fast" }
+      "options": {
+        "Too slow": "Too slow",
+        "Just right": "Just right",
+        "Too fast": "Too fast"
+      }
     }
   }
 }

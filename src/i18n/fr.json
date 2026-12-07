@@ -1,6 +1,14 @@
 {
   "ui": {
-    "nav": { "home": "Accueil", "schedule": "Programme", "getReady": "Se préparer", "materials": "Supports", "survey": "Questionnaire", "people": "Équipe", "about": "À propos" },
+    "nav": {
+      "home": "Accueil",
+      "schedule": "Programme",
+      "getReady": "Se préparer",
+      "materials": "Supports",
+      "survey": "Questionnaire",
+      "people": "Équipe",
+      "about": "À propos"
+    },
     "common": {
       "skip": "Aller au contenu",
       "language": "Langue",
@@ -36,14 +44,21 @@
       "qNotebooksText": "Ouvrez jupyter.tacc.cloud.",
       "aboutEyebrow": "La semaine",
       "aboutHeading": "Construisez chaque partie. Puis assemblez-les.",
-      "aboutBody": "Vous allez construire un tokeniseur, des embeddings, l'attention, un graphe de connaissances et une recherche sémantique. Jeudi, votre équipe choisit un projet final : un chatbot ou un moteur de prédiction. Vendredi, chaque équipe présente."
+      "aboutBody": "Vous allez construire un tokeniseur, des embeddings, l'attention, un graphe de connaissances et une recherche sémantique. Jeudi, votre équipe choisit un projet final : un chatbot ou un moteur de prédiction. Vendredi, chaque équipe présente.",
+      "heroAlt": "Logo de l'École de Big Data du Costa Rica, avec les étapes du cours : Wrap, Tokenize, Embed, Layers, Score, Pick"
     },
     "schedule": {
       "title": "Programme",
       "caption": "Toutes les heures sont à l'heure du Costa Rica (UTC−6). Les matinées sont consacrées au code en direct. Les après-midi sont des travaux pratiques.",
       "day": "Jour {n} · {date}",
       "nowBadge": "EN COURS",
-      "types": { "lecture": "Code en direct", "handson": "Travaux pratiques", "team": "Travail en équipe", "presentation": "Présentations", "general": "Plénière" }
+      "types": {
+        "lecture": "Code en direct",
+        "handson": "Travaux pratiques",
+        "team": "Travail en équipe",
+        "presentation": "Présentations",
+        "general": "Plénière"
+      }
     },
     "getready": {
       "title": "Se préparer",
@@ -68,16 +83,42 @@
       "title": "Supports",
       "caption": "Les diapositives de chaque jour, en PDF. Les nouvelles apparaissent ici quand elles sont ajoutées.",
       "englishNote": "Les diapositives sont en anglais.",
-      "pdfSlides": "PDF · {n} diapositives",
+      "pdfSlides": "{n} diapositives",
       "folderEyebrow": "Dossier partagé",
       "folderHeading": "Autres fichiers",
       "folderNote": "D'autres fichiers peuvent se trouver dans le {link}. Si Google vous demande de solliciter l'accès, demandez de l'aide à une personne de l'équipe.",
       "folderLink": "dossier partagé",
       "loading": "Chargement…",
       "other": "Autres supports",
-      "noSlides": "Pas encore de diapositives. Revenez après la première séance."
+      "noSlides": "Pas encore de diapositives. Revenez après la première séance.",
+      "share": "Partager",
+      "copyLink": "Copier le lien",
+      "copied": "Lien copié",
+      "email": "E-mail",
+      "shareWhatsapp": "Partager {title} sur WhatsApp",
+      "shareEmail": "Envoyer par e-mail un lien vers {title}",
+      "shareText": "{title} · École de Big Data du Costa Rica",
+      "open": "Ouvrir",
+      "types": {
+        "pdf": "PDF",
+        "slides": "Présentation",
+        "doc": "Document",
+        "sheet": "Tableur",
+        "notebook": "Notebook",
+        "video": "Vidéo",
+        "image": "Image",
+        "archive": "ZIP",
+        "folder": "Dossier",
+        "file": "Fichier"
+      }
     },
-    "people": { "title": "Équipe", "caption": "Les personnes derrière l'école", "instructors": "Formateurs", "organizers": "Organisation", "mentors": "Mentors" },
+    "people": {
+      "title": "Équipe",
+      "caption": "Les personnes derrière l'école",
+      "instructors": "Formateurs",
+      "organizers": "Organisation",
+      "mentors": "Mentors"
+    },
     "about": {
       "title": "À propos",
       "body": "L'École de Big Data du Costa Rica est une école annuelle pour les étudiants, les enseignants et les chercheurs des universités publiques du Costa Rica. Cette année, elle propose cinq jours sur l'intelligence artificielle générative.",
@@ -115,15 +156,28 @@
       "errDuplicate": "Vous avez déjà répondu à ce questionnaire.",
       "errGeneric": "Nous n'avons pas pu enregistrer vos réponses. Vérifiez votre connexion et réessayez."
     },
-    "qr": { "making": "Création du code QR…", "backToSite": "Retour au site", "alt": "Code QR pour {url}" }
+    "qr": {
+      "making": "Création du code QR…",
+      "backToSite": "Retour au site",
+      "alt": "Code QR pour {url}"
+    }
   },
   "content": {
     "event": {
       "tagline": "Cinq jours pour construire une IA générative à partir de zéro.",
       "description": "Les matinées sont consacrées au code en direct. Les après-midi sont des travaux pratiques. Votre équipe utilise un vrai jeu de données toute la semaine pour construire, évaluer et présenter un projet final."
     },
-    "days": { "1": "Comment les machines lisent", "2": "Des symboles au sens", "3": "Attention et génération", "4": "Des réponses fondées sur des preuves", "5": "Construire, évaluer, présenter" },
-    "breaks": { "Snack break": "Pause", "Lunch": "Déjeuner" },
+    "days": {
+      "1": "Comment les machines lisent",
+      "2": "Des symboles au sens",
+      "3": "Attention et génération",
+      "4": "Des réponses fondées sur des preuves",
+      "5": "Construire, évaluer, présenter"
+    },
+    "breaks": {
+      "Snack break": "Pause",
+      "Lunch": "Déjeuner"
+    },
     "sessions": {
       "D1-S1": "Ouverture",
       "D1-S2": "Cartographier la connaissance à la main",
@@ -187,10 +241,17 @@
         "Vous avez déjà utilisé un système informatique partagé.",
         "Aucune expérience en apprentissage automatique, en modèles de langage ou en graphes n'est nécessaire."
       ],
-      "onSite": ["Réseau Wi-Fi", "Salle", "Aide pour les comptes"]
+      "onSite": [
+        "Réseau Wi-Fi",
+        "Salle",
+        "Aide pour les comptes"
+      ]
     },
     "people": {
-      "roles": { "Instructor": "Formateur", "General Coordinator": "Coordinateur général" },
+      "roles": {
+        "Instructor": "Formateur",
+        "General Coordinator": "Coordinateur général"
+      },
       "bios": {
         "Charlie Dey": "Charlie enseigne le calcul pour la recherche au TACC. Charlie y dirige la formation et le développement professionnel, et conçoit des cours universitaires avec plusieurs départements. Le parcours de Charlie mêle développement web et calcul scientifique.",
         "Je'aime Powell": "Je'aime travaille au croisement de l'IA, du calcul haute performance et des portails scientifiques. Chez Omnibond Systems, Je'aime aide à construire des plateformes comme projectEUREKA!, qui donnent aux universités un accès au calcul pour l'IA et la recherche. Je'aime organise aussi des hackathons et des formations qui initient les étudiants au HPC et à l'IA."
@@ -198,9 +259,15 @@
     },
     "survey": {
       "notice": "Vos réponses sont anonymes. Nous pouvons afficher des résultats combinés à l'écran.",
-      "scaleLabels": { "1": "Pas du tout", "5": "Tout à fait" },
+      "scaleLabels": {
+        "1": "Pas du tout",
+        "5": "Tout à fait"
+      },
       "forms": {
-        "pre": { "title": "Début de la semaine", "intro": "Dites-nous comment vous utilisez l'IA aujourd'hui. Il n'y a pas de mauvaise réponse. Cela prend environ 5 minutes. Le formulaire est en anglais." },
+        "pre": {
+          "title": "Début de la semaine",
+          "intro": "Dites-nous comment vous utilisez l'IA aujourd'hui. Il n'y a pas de mauvaise réponse. Cela prend environ 5 minutes. Le formulaire est en anglais."
+        },
         "pulse": {
           "title": "Fin de journée",
           "intro": "Trois questions rapides sur aujourd'hui.",
@@ -211,7 +278,11 @@
           }
         }
       },
-      "options": { "Too slow": "Trop lent", "Just right": "Juste bien", "Too fast": "Trop rapide" }
+      "options": {
+        "Too slow": "Trop lent",
+        "Just right": "Juste bien",
+        "Too fast": "Trop rapide"
+      }
     }
   }
 }

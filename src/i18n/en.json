@@ -1,6 +1,14 @@
 {
   "ui": {
-    "nav": { "home": "Home", "schedule": "Schedule", "getReady": "Get Ready", "materials": "Materials", "survey": "Survey", "people": "People", "about": "About" },
+    "nav": {
+      "home": "Home",
+      "schedule": "Schedule",
+      "getReady": "Get Ready",
+      "materials": "Materials",
+      "survey": "Survey",
+      "people": "People",
+      "about": "About"
+    },
     "common": {
       "skip": "Skip to content",
       "language": "Language",
@@ -37,14 +45,21 @@
       "qNotebooksText": "Open jupyter.tacc.cloud.",
       "aboutEyebrow": "About the week",
       "aboutHeading": "Build each part. Then put it together.",
-      "aboutBody": "You will build a tokenizer, embeddings, attention, a knowledge graph and semantic search. On Thursday your team chooses a final project: a chatbot or a prediction engine. On Friday every team presents."
+      "aboutBody": "You will build a tokenizer, embeddings, attention, a knowledge graph and semantic search. On Thursday your team chooses a final project: a chatbot or a prediction engine. On Friday every team presents.",
+      "heroAlt": "Costa Rica Big Data School logo, with the week's course steps: Wrap, Tokenize, Embed, Layers, Score, Pick"
     },
     "schedule": {
       "title": "Schedule",
       "caption": "All times are Costa Rica time (UTC−6). Mornings are live coding. Afternoons are hands-on.",
       "day": "Day {n} · {date}",
       "nowBadge": "NOW",
-      "types": { "lecture": "Live coding", "handson": "Hands-on", "team": "Team work", "presentation": "Presentations", "general": "Plenary" }
+      "types": {
+        "lecture": "Live coding",
+        "handson": "Hands-on",
+        "team": "Team work",
+        "presentation": "Presentations",
+        "general": "Plenary"
+      }
     },
     "getready": {
       "title": "Get ready",
@@ -69,16 +84,42 @@
       "title": "Materials",
       "caption": "Slide decks for each day, as PDF. New decks appear here when they are added.",
       "englishNote": "",
-      "pdfSlides": "PDF · {n} slides",
+      "pdfSlides": "{n} slides",
       "folderEyebrow": "Shared folder",
       "folderHeading": "More files",
       "folderNote": "More files may be in the {link}. If Google asks you to request access, please ask a helper.",
       "folderLink": "shared folder",
       "loading": "Loading…",
       "other": "Other materials",
-      "noSlides": "No slides yet. Check back after the first session."
+      "noSlides": "No slides yet. Check back after the first session.",
+      "share": "Share",
+      "copyLink": "Copy link",
+      "copied": "Link copied",
+      "email": "Email",
+      "shareWhatsapp": "Share {title} on WhatsApp",
+      "shareEmail": "Email a link to {title}",
+      "shareText": "{title} · Costa Rica Big Data School",
+      "open": "Open",
+      "types": {
+        "pdf": "PDF",
+        "slides": "Slides",
+        "doc": "Document",
+        "sheet": "Spreadsheet",
+        "notebook": "Notebook",
+        "video": "Video",
+        "image": "Image",
+        "archive": "ZIP",
+        "folder": "Folder",
+        "file": "File"
+      }
     },
-    "people": { "title": "People", "caption": "The team behind the school", "instructors": "Instructors", "organizers": "Organizers", "mentors": "Mentors" },
+    "people": {
+      "title": "People",
+      "caption": "The team behind the school",
+      "instructors": "Instructors",
+      "organizers": "Organizers",
+      "mentors": "Mentors"
+    },
     "about": {
       "title": "About",
       "body": "The Costa Rica Big Data School is a yearly school for students, teachers and researchers from Costa Rica's public universities. This year it has five days on generative AI.",
@@ -116,7 +157,11 @@
       "errDuplicate": "You already answered this survey.",
       "errGeneric": "We could not save your answers. Please check your connection and try again."
     },
-    "qr": { "making": "Making QR code…", "backToSite": "Back to site", "alt": "QR code for {url}" }
+    "qr": {
+      "making": "Making QR code…",
+      "backToSite": "Back to site",
+      "alt": "QR code for {url}"
+    }
   },
   "content": {}
 }
