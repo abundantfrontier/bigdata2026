@@ -154,7 +154,12 @@
       "oneWord": "Una palabra",
       "yourAnswer": "Tu respuesta",
       "errDuplicate": "Ya respondiste esta encuesta.",
-      "errGeneric": "No pudimos guardar tus respuestas. Revisa tu conexión e inténtalo de nuevo."
+      "errGeneric": "No pudimos guardar tus respuestas. Revisa tu conexión e inténtalo de nuevo.",
+      "showQr": "Mostrar código QR",
+      "scanToAnswer": "Escanea para responder",
+      "take": "Responder la encuesta",
+      "fullScreen": "Pantalla completa",
+      "close": "Cerrar"
     },
     "qr": {
       "making": "Creando el código QR…",

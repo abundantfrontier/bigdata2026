@@ -158,7 +158,12 @@
       "oneWord": "Wan word",
       "yourAnswer": "Yu answer",
       "errDuplicate": "Yu done answer dis survey aready.",
-      "errGeneric": "Wi cyaan save yu answer dem. Check yu connection an try again."
+      "errGeneric": "Wi cyaan save yu answer dem. Check yu connection an try again.",
+      "showQr": "Show di QR code",
+      "scanToAnswer": "Scan fi answer",
+      "take": "Answer di survey",
+      "fullScreen": "Full screen",
+      "close": "Close"
     },
     "qr": {
       "making": "A mek di QR code…",

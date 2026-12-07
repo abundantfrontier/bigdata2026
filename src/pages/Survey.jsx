@@ -4,6 +4,7 @@ import survey from '../data/survey.json';
 import event from '../data/event.json';
 import { getStatus } from '../lib/time';
 import { useI18n } from '../i18n';
+import QrButton from '../components/QrDialog';
 
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
@@ -84,12 +85,19 @@ function FormPicker() {
       <h1>{t('survey.title')}</h1>
       <p>{tc('survey.notice', survey.notice)}</p>
       <div className="grid">
-        {Object.entries(survey.forms).map(([key, f]) => (
-          <Link key={key} className="card" to={`/survey?form=${key}`} style={{ textDecoration: 'none' }}>
-            <h3>{tc(`survey.forms.${key}.title`, f.title)}</h3>
-            <p style={{ margin: 0 }}>{tc(`survey.forms.${key}.intro`, f.intro)}</p>
-          </Link>
-        ))}
+        {Object.entries(survey.forms).map(([key, f]) => {
+          const title = tc(`survey.forms.${key}.title`, f.title);
+          return (
+            <article key={key} className="card survey-card">
+              <h3>{title}</h3>
+              <p>{tc(`survey.forms.${key}.intro`, f.intro)}</p>
+              <div className="btn-row">
+                <Link className="btn primary" to={`/survey?form=${key}`}>{t('survey.take')}</Link>
+                <QrButton form={key} title={title} />
+              </div>
+            </article>
+          );
+        })}
       </div>
     </>
   );

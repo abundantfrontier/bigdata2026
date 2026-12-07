@@ -226,3 +226,14 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
 }
 .share-btn:hover { border-color: var(--green); color: var(--white); }
 .share-btn.icon-only { padding: 0.35rem; }
+
+/* Survey QR dialog */
+.survey-card { display: flex; flex-direction: column; }
+.survey-card .btn-row { margin-top: auto; }
+.qr-dialog { border: 1px solid var(--panel-line); border-radius: 16px; background: var(--navy); color: var(--muted); padding: 1.5rem; max-width: min(92vw, 720px); text-align: center; }
+.qr-dialog::backdrop { background: rgba(8, 20, 34, 0.85); }
+.qr-dialog h2 { margin: 0.3rem 0 1rem; }
+.qr-dialog .qr-box { background: var(--white); padding: 1rem; border-radius: 12px; display: inline-block; }
+.qr-dialog .qr-box p { color: var(--navy); margin: 2rem; }
+.qr-dialog img { width: min(60vh, 78vw); height: auto; display: block; image-rendering: pixelated; }
+.qr-url { color: var(--white); font-weight: 800; font-size: clamp(1rem, 2.2vw, 1.4rem); margin-top: 0.9rem; word-break: break-all; }

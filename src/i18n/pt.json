@@ -154,7 +154,12 @@
       "oneWord": "Uma palavra",
       "yourAnswer": "Sua resposta",
       "errDuplicate": "Você já respondeu esta pesquisa.",
-      "errGeneric": "Não foi possível salvar suas respostas. Verifique sua conexão e tente de novo."
+      "errGeneric": "Não foi possível salvar suas respostas. Verifique sua conexão e tente de novo.",
+      "showQr": "Mostrar código QR",
+      "scanToAnswer": "Escaneie para responder",
+      "take": "Responder à pesquisa",
+      "fullScreen": "Tela cheia",
+      "close": "Fechar"
     },
     "qr": {
       "making": "Gerando o código QR…",

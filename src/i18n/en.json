@@ -155,7 +155,12 @@
       "oneWord": "One word",
       "yourAnswer": "Your answer",
       "errDuplicate": "You already answered this survey.",
-      "errGeneric": "We could not save your answers. Please check your connection and try again."
+      "errGeneric": "We could not save your answers. Please check your connection and try again.",
+      "showQr": "Show QR code",
+      "scanToAnswer": "Scan to answer",
+      "take": "Take the survey",
+      "fullScreen": "Full screen",
+      "close": "Close"
     },
     "qr": {
       "making": "Making QR code…",

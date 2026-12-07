@@ -154,7 +154,12 @@
       "oneWord": "Un mot",
       "yourAnswer": "Votre réponse",
       "errDuplicate": "Vous avez déjà répondu à ce questionnaire.",
-      "errGeneric": "Nous n'avons pas pu enregistrer vos réponses. Vérifiez votre connexion et réessayez."
+      "errGeneric": "Nous n'avons pas pu enregistrer vos réponses. Vérifiez votre connexion et réessayez.",
+      "showQr": "Afficher le code QR",
+      "scanToAnswer": "Scannez pour répondre",
+      "take": "Répondre au questionnaire",
+      "fullScreen": "Plein écran",
+      "close": "Fermer"
     },
     "qr": {
       "making": "Création du code QR…",
