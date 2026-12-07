@@ -24,7 +24,7 @@ export const HERO_WORDS = [
   [{ t: 'From', v: 'solid' }],
   [{ t: 'Token', v: 'cyan' }, { t: 's', v: 'orange' }],
   [{ t: 'to', v: 'slate' }],
-  [{ t: 'Infer', v: 'solid' }, { t: 'ence', v: 'cyan' }],
+  [{ t: 'Infer', v: 'green' }, { t: 'ence', v: 'cyan' }],
 ];
 
 /** Small single-chip list, e.g. the day's steps. */

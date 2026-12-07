@@ -77,6 +77,7 @@ main { padding: 1.5rem 0 3rem; min-height: 60vh; }
   color: var(--white); font-weight: 800; line-height: 1.15; border: 2px solid transparent;
 }
 .chip.solid { background: var(--blue); }
+.chip.green { background: var(--green); color: var(--navy-deep); }
 .chip.cyan { border-color: var(--cyan); }
 .chip.slate { border-color: var(--slate); }
 .chip.orange { border-color: var(--orange); }
