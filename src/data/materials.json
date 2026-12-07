@@ -1,5 +1,5 @@
 {
-  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension); Drive files with that name are not listed again.",
+  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page.",
   "decks": [
     {
       "day": 1,
@@ -8,7 +8,17 @@
       "pages": 3,
       "file": "materials/day1/d1-welcome-and-close.pdf",
       "session": "D1-S1",
-      "source": "Monday Welcome and Close"
+      "source": [
+        "Monday_Welcome_and_Close_Coding_Assistant",
+        "Monday Welcome and Close"
+      ]
+    },
+    {
+      "day": 1,
+      "title": "Monday coding assistant challenges",
+      "kind": "handout",
+      "page": "prompts/1",
+      "source": "Monday_Coding_Assistant_Challenge_Prompts.md"
     },
     {
       "day": 1,
@@ -22,27 +32,37 @@
       "day": 1,
       "title": "What happens when you hit Enter",
       "kind": "Lecture 1",
-      "pages": 10,
+      "pages": 21,
       "file": "materials/day1/d1-1-what-happens-when-you-hit-enter.pdf",
-      "source": "Monday 1 What Happens When You Hit Enter"
+      "source": [
+        "Monday_1_What_Happens_When_You_Hit_Enter_Coding_Assistant",
+        "Monday_1_What_Happens_When_You_Hit_Enter",
+        "Monday 1 What Happens When You Hit Enter"
+      ]
     },
     {
       "day": 1,
       "title": "How machines read: building a byte-pair tokenizer",
       "kind": "Lecture 2",
-      "pages": 15,
+      "pages": 24,
       "file": "materials/day1/d1-2-how-machines-read.pdf",
       "session": "D1-S3",
-      "source": "Monday 2 How Machines Read"
+      "source": [
+        "Monday_2_How_Machines_Read_Coding_Assistant",
+        "Monday 2 How Machines Read"
+      ]
     },
     {
       "day": 1,
       "title": "Mapping knowledge by hand",
       "kind": "Hands-on session",
-      "pages": 8,
+      "pages": 16,
       "file": "materials/day1/d1-3-mapping-knowledge-by-hand.pdf",
       "session": "D1-S2",
-      "source": "Monday 3 Mapping Knowledge by Hand"
+      "source": [
+        "Monday_3_Mapping_Knowledge_by_Hand_Coding_Assistant",
+        "Monday 3 Mapping Knowledge by Hand"
+      ]
     },
     {
       "day": 2,

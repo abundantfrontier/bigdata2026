@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import event from '../data/event.json';
 import schedule from '../data/schedule.json';
 import materials from '../data/materials.json';
@@ -24,8 +25,8 @@ export default function Materials() {
       .then((r) => r.json())
       .then((d) => {
         if (!d.ok) throw new Error(d.error);
-        const hosted = new Set(materials.decks.map((m) => m.source).filter(Boolean));
-        setFiles((d.files || []).filter((f) => !hosted.has(f.title)));
+        const hosted = new Set(materials.decks.flatMap((m) => [].concat(m.source || [])));
+        setFiles((d.files || []).filter((f) => !hosted.has(f.title) && !String(f.folder || '').toLowerCase().split('/').includes('old')));
         setState('ok');
       })
       .catch(() => setState('error'));
@@ -66,6 +67,19 @@ function HostedDecks() {
         </div>
         <div className="grid">
           {decks.map((m) => {
+            if (m.page) {
+              return (
+                <article key={m.page} className="card file-card">
+                  <div className="file-head">
+                    <FileIcon kind="doc" />
+                    <span className="type">{t('materials.handoutKind')}</span>
+                  </div>
+                  <h3 lang="en"><Link to={`/${m.page}`}>{m.title}</Link></h3>
+                  <p className="file-meta">{t('materials.handoutMeta')}</p>
+                  <Share url={`${window.location.origin}${window.location.pathname}#/${m.page}`} title={m.title} />
+                </article>
+              );
+            }
             const href = `${import.meta.env.BASE_URL}${m.file}`;
             return (
               <article key={m.file} className="card file-card" lang="en">
