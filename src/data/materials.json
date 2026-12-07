@@ -81,6 +81,14 @@
       "source": "Evolution of Computing"
     },
     {
+      "day": 1,
+      "title": "Anatomy of a digital brain",
+      "kind": "Talk",
+      "pages": 18,
+      "file": "materials/day1/d1-anatomy-of-a-digital-brain.pdf",
+      "source": "Anatomy of a Digital Brain — 30-Minute Edition"
+    },
+    {
       "day": 2,
       "title": "Welcome and close: Meaning and learning",
       "kind": "Opening",
