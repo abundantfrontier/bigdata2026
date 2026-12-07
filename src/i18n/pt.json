@@ -117,7 +117,12 @@
       "caption": "A equipe por trás da escola",
       "instructors": "Instrutores",
       "organizers": "Organização",
-      "mentors": "Mentores"
+      "mentors": "Mentores",
+      "email": "E-mail",
+      "website": "Site",
+      "taccProfile": "Perfil no TACC",
+      "contactLinks": "Links de contato de {name}",
+      "linkLabel": "{label} ({name})"
     },
     "about": {
       "title": "Sobre",

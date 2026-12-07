@@ -237,3 +237,13 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
 .qr-dialog .qr-box p { color: var(--navy); margin: 2rem; }
 .qr-dialog img { width: min(60vh, 78vw); height: auto; display: block; image-rendering: pixelated; }
 .qr-url { color: var(--white); font-weight: 800; font-size: clamp(1rem, 2.2vw, 1.4rem); margin-top: 0.9rem; word-break: break-all; }
+
+/* People photos */
+.person-photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: none; border: 3px solid var(--green); background: var(--panel); }
+.person-photo.initials { display: grid; place-items: center; background: var(--blue-strong); color: var(--white); font-weight: 800; font-size: 1.6rem; }
+.person-links { list-style: none; padding: 0; margin: 0.9rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.person-links a {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0.25rem 0.7rem; border: 1px solid var(--panel-line);
+  border-radius: 999px; background: var(--navy-deep); color: var(--white); font-size: 0.85rem; font-weight: 600; text-decoration: none;
+}
+.person-links a:hover { border-color: var(--green); }

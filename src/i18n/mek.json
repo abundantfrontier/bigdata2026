@@ -121,7 +121,12 @@
       "caption": "Di team behind di school",
       "instructors": "Instructor dem",
       "organizers": "Organizer dem",
-      "mentors": "Mentor dem"
+      "mentors": "Mentor dem",
+      "email": "Email",
+      "website": "Website",
+      "taccProfile": "TACC profile",
+      "contactLinks": "Contact link dem fi {name}",
+      "linkLabel": "{label} ({name})"
     },
     "about": {
       "title": "Bout wi",

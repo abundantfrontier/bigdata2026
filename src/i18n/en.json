@@ -118,7 +118,12 @@
       "caption": "The team behind the school",
       "instructors": "Instructors",
       "organizers": "Organizers",
-      "mentors": "Mentors"
+      "mentors": "Mentors",
+      "email": "Email",
+      "website": "Website",
+      "taccProfile": "TACC profile",
+      "contactLinks": "Contact links for {name}",
+      "linkLabel": "{label} ({name})"
     },
     "about": {
       "title": "About",

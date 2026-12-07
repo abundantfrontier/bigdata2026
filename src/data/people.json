@@ -4,13 +4,79 @@
       "name": "Charlie Dey",
       "role": "Instructor",
       "affiliation": "Texas Advanced Computing Center (TACC), The University of Texas at Austin",
-      "bio": "Charlie teaches research computing at TACC. Charlie leads training and professional development there and designs academic courses with several university departments. Charlie's background mixes web development and scientific computing."
+      "bio": "Charlie teaches research computing at TACC. Charlie leads training and professional development there and designs academic courses with several university departments. Charlie's background mixes web development and scientific computing.",
+      "photo": "charlie-dey.jpg",
+      "links": [
+        {
+          "type": "email",
+          "url": "mailto:charlie@tacc.utexas.edu"
+        },
+        {
+          "type": "taccProfile",
+          "url": "https://www.tacc.utexas.edu/about/directory/charlie-dey"
+        },
+        {
+          "type": "linkedin",
+          "url": "https://www.linkedin.com/in/charlie-dey-0031317a/"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/DeyCharlie"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/ubik10"
+        },
+        {
+          "type": "researchgate",
+          "url": "https://www.researchgate.net/profile/S-Dey"
+        }
+      ]
     },
     {
       "name": "Je'aime Powell",
       "role": "Instructor",
       "affiliation": "Omnibond Systems LLC · Elizabeth City State University",
-      "bio": "Je'aime works where AI, high-performance computing and science gateways meet. At Omnibond Systems, Je'aime helps build platforms such as projectEUREKA! that give universities access to computing for AI and research. Je'aime also organizes hackathons and training that bring students into HPC and AI."
+      "bio": "Je'aime works where AI, high-performance computing and science gateways meet. At Omnibond Systems, Je'aime helps build platforms such as projectEUREKA! that give universities access to computing for AI and research. Je'aime also organizes hackathons and training that bring students into HPC and AI.",
+      "photo": "jeaime-powell.jpg",
+      "links": [
+        {
+          "type": "email",
+          "url": "mailto:jeaime@omnibond.com"
+        },
+        {
+          "type": "website",
+          "url": "https://jeaimehp.github.io/"
+        },
+        {
+          "type": "website",
+          "url": "http://jeaimehpc.com"
+        },
+        {
+          "type": "linkedin",
+          "url": "https://www.linkedin.com/in/jeaimehp/"
+        },
+        {
+          "type": "x",
+          "url": "https://twitter.com/jeaimehp"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/jeaimehp"
+        },
+        {
+          "type": "orcid",
+          "url": "https://orcid.org/0000-0003-1377-5422"
+        },
+        {
+          "type": "researchgate",
+          "url": "https://www.researchgate.net/profile/Jeaime-Powell"
+        },
+        {
+          "type": "scholar",
+          "url": "https://scholar.google.com/citations?user=sd6PjdkAAAAJ"
+        }
+      ]
     }
   ],
   "organizers": [
@@ -20,5 +86,6 @@
       "affiliation": "Centro Nacional de Alta Tecnología (CeNAT)"
     }
   ],
-  "mentors": []
+  "mentors": [],
+  "note": "'photo' (optional) is a file in public/people/. Instructor photos are from the official event page (kabre.cenat.ac.cr/crbds/2026). 'links' (optional): contact links, type is one of email, website, taccProfile, linkedin, x, github, orcid, researchgate, scholar. Instructor links are from hackhpc.org/admi26/organizers.html."
 }
