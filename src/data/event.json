@@ -20,12 +20,16 @@
   "officialUrl": "https://kabre.cenat.ac.cr/crbds/2026",
   "siteUrl": "https://abundantfrontier.github.io/bigdata2026/",
   "jupyterUrl": "https://jupyter.tacc.cloud",
-  "appsScriptUrl": "",
+  "appsScriptUrl": "https://script.google.com/macros/s/AKfycbxSjGrC_mSK18iuNryRWK1Gi-Af-lFW8yev8y4NTnkwLfCG1HsgmmYObBOteOiov8Fp/exec",
   "driveFolderUrl": "https://drive.google.com/drive/folders/1WlQJhMg-AAdW2HFim64l_T97ecB3dejd",
   "contact": {
     "email": "cnca@cenat.ac.cr",
     "phone": "+506 2519-5839",
     "helpOnSite": "TBD"
   },
-  "phases": ["DECONSTRUCT", "RECONSTRUCT", "APPLY"]
+  "phases": [
+    "DECONSTRUCT",
+    "RECONSTRUCT",
+    "APPLY"
+  ]
 }
