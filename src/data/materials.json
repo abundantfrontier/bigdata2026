@@ -43,6 +43,41 @@
       "file": "materials/day1/d1-3-mapping-knowledge-by-hand.pdf",
       "session": "D1-S2",
       "source": "Monday 3 Mapping Knowledge by Hand"
+    },
+    {
+      "day": 2,
+      "title": "Welcome and close: Meaning and learning",
+      "kind": "Opening",
+      "pages": 5,
+      "file": "materials/day2/d2-welcome-and-close.pdf",
+      "source": "Tuesday Welcome and Close"
+    },
+    {
+      "day": 2,
+      "title": "From symbols to meaning: how numbers can carry meaning",
+      "kind": "Lecture 1",
+      "pages": 30,
+      "file": "materials/day2/d2-1-from-symbols-to-meaning.pdf",
+      "session": "D2-S1",
+      "source": "Tuesday 1 From Symbols to Meaning"
+    },
+    {
+      "day": 2,
+      "title": "How a network learns: weights, loss, and gradient descent",
+      "kind": "Lecture 2",
+      "pages": 43,
+      "file": "materials/day2/d2-2-how-a-network-learns.pdf",
+      "session": "D2-S2",
+      "source": "Tuesday 2 How a Network Learns"
+    },
+    {
+      "day": 2,
+      "title": "Semantic search for your graph",
+      "kind": "Build block, part 1",
+      "pages": 19,
+      "file": "materials/day2/d2-3-semantic-search-for-your-graph.pdf",
+      "session": "D2-S3",
+      "source": "Tuesday 3 Semantic Search for Your Graph"
     }
   ]
 }
