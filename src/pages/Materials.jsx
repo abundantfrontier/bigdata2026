@@ -5,6 +5,8 @@ import materials from '../data/materials.json';
 import { Caption } from '../components/Layout';
 import { useI18n } from '../i18n';
 import { formatWeekday } from '../lib/time';
+import FileIcon, { fileKind } from '../components/FileIcon';
+import Share from '../components/Share';
 
 /**
  * Decks hosted on the site (materials.json), by day. Below them, other files
@@ -63,25 +65,36 @@ function HostedDecks() {
           <span className="phase-tag" lang="en">{day.phase}</span>
         </div>
         <div className="grid">
-          {decks.map((m) => (
-            <a key={m.file} className="card" href={`${import.meta.env.BASE_URL}${m.file}`} style={{ textDecoration: 'none' }} lang="en">
-              <div className="type">{m.kind}</div>
-              <h3 style={{ margin: '0.25rem 0 0.4rem' }}>{m.title}</h3>
-              <p style={{ margin: 0, fontSize: '0.92rem' }}>{t('materials.pdfSlides', { n: m.pages })}</p>
-            </a>
-          ))}
+          {decks.map((m) => {
+            const href = `${import.meta.env.BASE_URL}${m.file}`;
+            return (
+              <article key={m.file} className="card file-card" lang="en">
+                <div className="file-head">
+                  <FileIcon kind={fileKind('', m.file)} />
+                  <span className="type">{m.kind}</span>
+                </div>
+                <h3><a href={href}>{m.title}</a></h3>
+                <p className="file-meta">{t('materials.pdfSlides', { n: m.pages })}</p>
+                <Share url={new URL(href, window.location.origin).href} title={m.title} />
+              </article>
+            );
+          })}
         </div>
       </section>
     );
   });
 }
 
-function FileLink({ f }) {
+function FileCard({ f }) {
+  const { t } = useI18n();
+  const title = f.title || f.name;
   return (
-    <li style={{ margin: '0.3rem 0' }}>
-      <a href={f.viewUrl}>{f.title || f.name}</a>
-      {f.pdfUrl && <> · <a href={f.pdfUrl}>PDF</a></>}
-    </li>
+    <article className="card file-card">
+      <div className="file-head"><FileIcon kind={fileKind(f.mimeType, f.name)} /></div>
+      <h3><a href={f.viewUrl}>{title}</a></h3>
+      {f.pdfUrl && <p className="file-meta"><a href={f.pdfUrl}>{t('materials.types.pdf')}</a></p>}
+      <Share url={f.viewUrl} title={title} />
+    </article>
   );
 }
 
@@ -105,14 +118,14 @@ function MaterialsList({ files }) {
           <div key={s.id} className="card" style={{ marginBottom: '0.75rem' }}>
             <h3>{st(s)}</h3>
             <div className="type">{s.id} · {s.start}–{s.end}</div>
-            <ul>{bySession[s.id].map((f) => <FileLink key={f.id} f={f} />)}</ul>
+            <div className="grid">{bySession[s.id].map((f) => <FileCard key={f.id} f={f} />)}</div>
           </div>
         ));
       })}
       {other.length > 0 && (
         <>
           <h3>{t('materials.other')}</h3>
-          <ul>{other.map((f) => <FileLink key={f.id} f={f} />)}</ul>
+          <div className="grid">{other.map((f) => <FileCard key={f.id} f={f} />)}</div>
         </>
       )}
     </>
