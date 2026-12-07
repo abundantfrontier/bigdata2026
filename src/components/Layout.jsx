@@ -71,7 +71,7 @@ export default function Layout() {
         <div className="logo-strip">
           <div className="wrap">
             <ul>
-              {[...partners.partners, ...partners.hosts].map((p) => (
+              {[...partners.partners, ...partners.hosts].filter((p) => p.logo).map((p) => (
                 <li key={p.name}><Logo p={p} /></li>
               ))}
             </ul>

@@ -148,7 +148,7 @@ ol.steps > li::before {
 .site-footer { margin-top: 2rem; }
 .logo-strip { background: var(--white); color: var(--navy); padding: 1.2rem 0; }
 .logo-strip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; justify-content: center; }
-.logo-strip img { height: 40px; width: auto; display: block; }
+.logo-strip img { height: 44px; width: auto; max-width: 170px; object-fit: contain; display: block; }
 .logo-strip a, .logo-strip span { color: var(--navy); font-weight: 700; text-decoration: none; font-size: 0.95rem; }
 .footer-meta { padding: 1rem 0 1.5rem; font-size: 0.9rem; }
 
