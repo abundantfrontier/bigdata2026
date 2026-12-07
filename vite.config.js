@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 // Publishes a copy of src/data/survey.json at <site>/data/survey.json.
 // The Apps Script backend reads it to validate survey answers,
@@ -30,7 +31,9 @@ function shareTags() {
       const host = read('./src/data/partners.json').hosts[0];
       const title = `${e.shortName} · ${e.courseTitle}`;
       const desc = `${e.name}: ${e.courseTitle}. ${e.tagline} ${e.datesLabel}, CeNAT, San José, Costa Rica.`;
-      const image = `${e.siteUrl}hero/og.png`;
+      // Version tag from the image's contents, so link previews refetch it when it changes.
+      const v = createHash('sha1').update(readFileSync(new URL('./public/hero/og.png', import.meta.url))).digest('hex').slice(0, 8);
+      const image = `${e.siteUrl}hero/og.png?v=${v}`;
       const alt = `${e.name} logo and the course title, ${e.courseTitle}`;
       const [h0, h1] = e.dailyHours.split('–').map((h) => h.padStart(5, '0'));
       const ld = {

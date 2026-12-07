@@ -73,12 +73,16 @@ def chip(d, xy, text, font, style, pad):
     h = asc + desc + pad * 1.1
     box = [x - w / 2, y - h / 2, x + w / 2, y + h / 2]
     border = max(3, pad // 6)
+    text_fill = WHITE
     if style == "solid":
         d.rounded_rectangle(box, radius=h * 0.22, fill=BLUE)
+    elif style == "green-solid":
+        d.rounded_rectangle(box, radius=h * 0.22, fill=GREEN)
+        text_fill = NAVY_DEEP  # white on the logo green is under 3:1
     else:
         col = {"cyan": CYAN, "orange": ORANGE, "slate": SLATE, "green": GREEN}[style]
         d.rounded_rectangle(box, radius=h * 0.22, fill=NAVY, outline=col, width=border)
-    d.text((x, y), text, font=font, fill=WHITE, anchor="mm")
+    d.text((x, y), text, font=font, fill=text_fill, anchor="mm")
     return box
 
 
@@ -128,10 +132,11 @@ def og():
     f = ImageFont.truetype(FONT, 58)
     x = 70
     y = 440
-    for word, st in [("From", "solid"), ("Tokens", "cyan"), ("to", "slate"), ("Inference", "solid")]:
+    # Same chips as the home page title; "Infer" + "ence" sit close together.
+    for word, st, gap in [("From", "solid", 18), ("Tokens", "cyan", 18), ("to", "slate", 18), ("Infer", "green-solid", 5), ("ence", "cyan", 18)]:
         w = d.textlength(word, font=f) + 44
         chip(d, (x + w / 2, y), word, f, st, 22)
-        x += w + 18
+        x += w + gap
     f2 = ImageFont.truetype(FONT, 30)
     d.text((70, 545), "December 7–11, 2026 · CeNAT, San José, Costa Rica", font=f2, fill=SLATE)
     network(img, (700, 120), 0.42, ["Wrap", "Tokenize", "Embed", "Layers", "Score", "Pick"])
