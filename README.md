@@ -18,6 +18,7 @@ All content lives in `src/data/`. Edit a file on GitHub (pencil icon) and commit
 | `survey.json` | Survey forms and questions. Types: `single`, `multi`, `scale`, `text`. `"draft": true` marks questions that are not final. Set `googleFormUrl` to send a form to a Google Form instead. |
 | `people.json` | Instructors, organizers, mentors. |
 | `partners.json` | Host and partner organizations for the footer logo strip and About page. |
+| `materials.json` | Slide decks hosted on the site. Put PDFs in `public/materials/day<N>/` and add one entry per deck. |
 | `challenges.json` | Hands-on challenges (phase 2). |
 | `teams.json` | Teams and final projects (phase 3). |
 

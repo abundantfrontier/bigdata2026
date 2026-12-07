@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import event from '../data/event.json';
 import schedule from '../data/schedule.json';
+import materials from '../data/materials.json';
 import { Caption } from '../components/Layout';
 
 /**
@@ -25,22 +26,50 @@ export default function Materials() {
       .catch(() => setState('error'));
   }, []);
 
-  const fallback = (
-    <p className="card">
-      The slide list is not available right now. You can <a href={event.driveFolderUrl}>open the shared folder</a> instead.
-      If Google asks you to request access, please ask a helper.
-    </p>
-  );
-
   return (
     <>
       <h1>Materials</h1>
-      <Caption>Slide decks for each session. New decks appear here when they are added.</Caption>
-      {state === 'loading' && <p>Loading…</p>}
-      {(state === 'off' || state === 'error') && fallback}
-      {state === 'ok' && <MaterialsList files={files} />}
+      <Caption>Slide decks for each day, as PDF. New decks appear here when they are added.</Caption>
+      <HostedDecks />
+      {state === 'ok' && files.length > 0 && (
+        <>
+          <div className="section-head"><span className="eyebrow">Shared folder</span><h2>More files</h2></div>
+          <MaterialsList files={files} />
+        </>
+      )}
+      {(state === 'off' || state === 'error') && (
+        <p style={{ fontSize: '0.92rem' }}>
+          More files may be in the <a href={event.driveFolderUrl}>shared folder</a>. If Google asks you to request access, please ask a helper.
+        </p>
+      )}
     </>
   );
+}
+
+function HostedDecks() {
+  return schedule.days.map((day) => {
+    const decks = materials.decks.filter((m) => m.day === day.day);
+    if (!decks.length) return null;
+    return (
+      <section key={day.day} className="day-block" aria-labelledby={`mat-day-${day.day}`}>
+        <div className="day-head">
+          <h2 id={`mat-day-${day.day}`}>Day {day.day} · {day.weekday}</h2>
+          <span className="phase-tag">{day.phase}</span>
+        </div>
+        <div className="grid">
+          {decks.map((m) => {
+            return (
+              <a key={m.file} className="card" href={`${import.meta.env.BASE_URL}${m.file}`} style={{ textDecoration: 'none' }}>
+                <div className="type">{m.kind}</div>
+                <h3 style={{ margin: '0.25rem 0 0.4rem' }}>{m.title}</h3>
+                <p style={{ margin: 0, fontSize: '0.92rem' }}>PDF{m.pages ? ` · ${m.pages} slides` : ''}</p>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    );
+  });
 }
 
 function FileLink({ f }) {
