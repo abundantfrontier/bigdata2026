@@ -11,7 +11,10 @@ Files inside any folder named "old" are ignored.
 import json
 import sys
 import urllib.request
+import re
 from pathlib import Path
+
+PRIVATE = re.compile(r"survey|participant|respuesta|encuesta|roster|attendee|registration|inscrip|\.(xlsx?|csv|tsv|ods)$", re.I)
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "scripts" / "deck-sync-state.json"
@@ -28,6 +31,8 @@ def current():
     for f in data["files"]:
         if "old" in str(f.get("folder", "")).lower().split("/"):
             continue
+        if PRIVATE.search(f.get("title") or "") or "sheet" in (f.get("mimeType") or "") or "csv" in (f.get("mimeType") or ""):
+            continue  # private data files are never synced to the site
         files[f["id"]] = {k: f.get(k) for k in ("title", "folder", "mimeType", "modifiedTime")}
     return files
 

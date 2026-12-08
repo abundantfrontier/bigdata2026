@@ -23,18 +23,6 @@
     "mimeType": "text/markdown",
     "modifiedTime": "2026-12-08T20:30:29.836Z"
   },
-  "1NUSObOVEmKM54xYI9Ve6HF0AztScS8yb": {
-    "title": "CRBDS 2026 Survey Responses.xlsx",
-    "folder": "",
-    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-    "modifiedTime": "2026-12-08T13:51:59.925Z"
-  },
-  "1GlMEGsKqYSxL-eqtJIpqgrzYFuw6YN3L": {
-    "title": "CRBDS_participants.xlsx",
-    "folder": "",
-    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-    "modifiedTime": "2026-12-04T17:38:49.315Z"
-  },
   "1kLpozt3KYOBNeaGm4Q4T1nGAqWCtBqGT": {
     "title": "dataset-guide.md",
     "folder": "Day4-Thursday",
@@ -58,6 +46,12 @@
     "folder": "Day1-Monday",
     "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
     "modifiedTime": "2026-12-05T18:46:25.683Z"
+  },
+  "17giiyzEVfgU01-Ccb3la-0utfaUGKiwX": {
+    "title": "Monday_3_Mapping_Knowledge_by_Hand_Coding_Assistant",
+    "folder": "Day1-Monday",
+    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    "modifiedTime": "2026-12-08T20:52:17.941Z"
   },
   "11Pan1hVgfaLfwzS7LBQ6x05KeAp6DCrp": {
     "title": "Monday_One_Hour_Challenge_Prompts.md",

@@ -201,6 +201,12 @@ function materials_() {
   return result;
 }
 
+/** Never list private data files (spreadsheets, survey responses, participant lists), even if they are put in the shared folder. */
+function isPrivate_(name, mime) {
+  return /survey|participant|respuesta|encuesta|roster|attendee|registration|inscrip/i.test(name) ||
+    /spreadsheet|sheet|excel|csv/i.test(mime) || /\.(xlsx?|csv|tsv|ods)$/i.test(name);
+}
+
 function walk_(folder, path, out, pdfCopies) {
   var it = folder.getFiles();
   while (it.hasNext()) {
@@ -208,6 +214,7 @@ function walk_(folder, path, out, pdfCopies) {
     if (f.isTrashed()) continue;
     var name = f.getName();
     var mime = f.getMimeType();
+    if (isPrivate_(name, mime)) continue;
     var id = f.getId();
     var base = name.replace(/\.(pdf|pptx?|docx?|key)$/i, '');
     var m = base.match(NAME_RE);

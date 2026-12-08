@@ -13,7 +13,13 @@ import Share from '../components/Share';
  * Decks hosted on the site (materials.json), by day. Below them, other files
  * from the shared Drive folder through the Apps Script backend
  * (action=materials). Drive files that are already hosted here are skipped.
+ * Private data files (spreadsheets, survey responses, participant lists) are
+ * never listed, even if they are put in the shared folder.
  */
+const PRIVATE_NAME = /survey|participant|respuesta|encuesta|roster|attendee|registration|inscrip/i;
+const SPREADSHEET = /spreadsheet|sheet|excel|csv/i;
+const isPrivate = (f) => PRIVATE_NAME.test(`${f.name || ''} ${f.title || ''}`) || SPREADSHEET.test(f.mimeType || '') || /\.(xlsx?|csv|tsv|ods)$/i.test(f.name || '');
+
 export default function Materials() {
   const { t, tx } = useI18n();
   const [state, setState] = useState(event.appsScriptUrl ? 'loading' : 'off');
@@ -26,7 +32,7 @@ export default function Materials() {
       .then((d) => {
         if (!d.ok) throw new Error(d.error);
         const hosted = new Set(materials.decks.flatMap((m) => [].concat(m.source || [])));
-        setFiles((d.files || []).filter((f) => !hosted.has(f.title) && !String(f.folder || '').toLowerCase().split('/').includes('old')));
+        setFiles((d.files || []).filter((f) => !isPrivate(f) && !hosted.has(f.title) && !String(f.folder || '').toLowerCase().split('/').includes('old')));
         setState('ok');
       })
       .catch(() => setState('error'));
