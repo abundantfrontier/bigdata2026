@@ -94,7 +94,17 @@
       "kind": "Opening",
       "pages": 5,
       "file": "materials/day2/d2-welcome-and-close.pdf",
-      "source": "Tuesday Welcome and Close"
+      "source": [
+        "Tuesday_Welcome_and_Close_Coding_Assistant",
+        "Tuesday Welcome and Close"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Tuesday coding assistant challenges",
+      "kind": "handout",
+      "page": "prompts/2",
+      "source": "Tuesday_Coding_Assistant_Challenge_Prompts.md"
     },
     {
       "day": 2,
@@ -103,7 +113,10 @@
       "pages": 30,
       "file": "materials/day2/d2-1-from-symbols-to-meaning.pdf",
       "session": "D2-S1",
-      "source": "Tuesday 1 From Symbols to Meaning"
+      "source": [
+        "Tuesday_1_From_Symbols_to_Meaning_Coding_Assistant",
+        "Tuesday 1 From Symbols to Meaning"
+      ]
     },
     {
       "day": 2,
@@ -112,7 +125,10 @@
       "pages": 43,
       "file": "materials/day2/d2-2-how-a-network-learns.pdf",
       "session": "D2-S2",
-      "source": "Tuesday 2 How a Network Learns"
+      "source": [
+        "Tuesday_2_How_a_Network_Learns_Coding_Assistant",
+        "Tuesday 2 How a Network Learns"
+      ]
     },
     {
       "day": 2,
@@ -121,16 +137,31 @@
       "pages": 19,
       "file": "materials/day2/d2-3-semantic-search-for-your-graph.pdf",
       "session": "D2-S3",
-      "source": "Tuesday 3 Semantic Search for Your Graph"
+      "source": [
+        "Tuesday_3_Semantic_Search_for_Your_Graph_Coding_Assistant",
+        "Tuesday 3 Semantic Search for Your Graph"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Train a small model on your data",
+      "kind": "Build block, part 2",
+      "pages": 22,
+      "file": "materials/day2/d2-4-train-a-small-model.pdf",
+      "session": "D2-S4",
+      "source": "Tuesday_4_Train_a_Small_Model_on_Your_Data_Coding_Assistant"
     },
     {
       "day": 3,
       "title": "Attention and generation: from weighted connections to one token at a time",
       "kind": "Lecture and build",
-      "pages": 26,
+      "pages": 29,
       "file": "materials/day3/d3-attention-and-generation.pdf",
       "session": "D3-S1",
-      "source": "Wednesday_Attention_and_Generation"
+      "source": [
+        "Wednesday_Attention_and_Generation (2)",
+        "Wednesday_Attention_and_Generation"
+      ]
     },
     {
       "day": 3,
