@@ -16,7 +16,18 @@
         "Monday_1_What_Happens_When_You_Hit_Enter",
         "Monday 1 What Happens When You Hit Enter",
         "Monday_2_How_Machines_Read_Coding_Assistant",
-        "Monday 2 How Machines Read",
+        "Monday 2 How Machines Read"
+      ]
+    },
+    {
+      "day": 1,
+      "title": "Mapping knowledge by hand",
+      "kind": "Hands-on session",
+      "pages": 16,
+      "file": "materials/day1/d1-2-mapping-knowledge-by-hand.pdf",
+      "session": "D1-S2",
+      "source": [
+        "Monday_2_Mapping_Knowledge_by_Hand_Coding_Assistant",
         "Monday_3_Mapping_Knowledge_by_Hand_Coding_Assistant",
         "Monday 3 Mapping Knowledge by Hand"
       ]
