@@ -1,13 +1,14 @@
 import { Fragment, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import day1 from '../content/day1-prompts.md?raw';
+import day3 from '../content/day3-prompts.md?raw';
 import { useI18n } from '../i18n';
 import Share from '../components/Share';
 
 /** Coding assistant challenge handouts, by day. Add a file here for each new day. */
-const HANDOUTS = { 1: day1 };
+const HANDOUTS = { 1: day1, 3: day3 };
 
-/** Small Markdown reader for the handouts: headings, paragraphs, fenced code, **bold**, `code`. */
+/** Small Markdown reader for the handouts: headings, paragraphs, fenced code, tables, numbered lists, **bold**, `code`. */
 function parse(md) {
   const lines = md.replace(/\r\n/g, '\n').split('\n');
   const blocks = [];
@@ -30,6 +31,24 @@ function parse(md) {
     if (h) {
       flush();
       blocks.push({ type: `h${h[1].length}`, text: h[2] });
+      continue;
+    }
+    if (line.startsWith('|')) {
+      flush();
+      const rows = [];
+      for (; i < lines.length && lines[i].startsWith('|'); i++) rows.push(lines[i]);
+      i--;
+      const cells = (r) => r.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+      const align = cells(rows[1] || '').map((c) => (/^-*:$/.test(c) ? 'right' : undefined));
+      blocks.push({ type: 'table', head: cells(rows[0]), align, rows: rows.slice(2).map(cells) });
+      continue;
+    }
+    if (/^\d+\. /.test(line)) {
+      flush();
+      const items = [];
+      for (; i < lines.length && /^\d+\. /.test(lines[i]); i++) items.push(lines[i].replace(/^\d+\. /, ''));
+      i--;
+      blocks.push({ type: 'ol', items });
       continue;
     }
     if (!line.trim()) flush();
@@ -85,6 +104,15 @@ export default function Prompts() {
           if (b.type === 'h2') return <h2 key={i} className="prompts-part">{b.text}</h2>;
           if (b.type === 'h3') return <h3 key={i}>{b.text}</h3>;
           if (b.type === 'code') return <CodeBlock key={i} lang={b.lang} text={b.text} />;
+          if (b.type === 'ol') return <ol key={i}>{b.items.map((it, j) => <li key={j}>{inline(it)}</li>)}</ol>;
+          if (b.type === 'table') return (
+            <div key={i} className="prompt-table">
+              <table>
+                <thead><tr>{b.head.map((c, j) => <th key={j} style={{ textAlign: b.align[j] }}>{inline(c)}</th>)}</tr></thead>
+                <tbody>{b.rows.map((r, k) => <tr key={k}>{b.head.map((_, j) => <td key={j} style={{ textAlign: b.align[j] }}>{inline(r[j] || '')}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
+          );
           const isNote = /^\*\*(Check|Discuss)\*\*/.test(b.lines[0]);
           return (
             <p key={i} className={isNote ? `prompt-note ${b.lines[0].startsWith('**Check') ? 'check' : 'discuss'}` : undefined}>

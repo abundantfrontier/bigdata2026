@@ -261,3 +261,7 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
 .prompt-note { border-left: 3px solid var(--cyan); padding: 0.3rem 0.8rem; font-size: 0.95rem; }
 .prompt-note.discuss { border-left-color: var(--orange); }
 .prompt-note strong { color: var(--white); margin-right: 0.3rem; }
+.prompt-table { overflow-x: auto; margin: 1rem 0; }
+.prompt-table table { border-collapse: collapse; font-size: 0.95rem; }
+.prompt-table th, .prompt-table td { border: 1px solid var(--panel-line); padding: 0.35rem 0.8rem; text-align: left; }
+.prompt-table th { color: var(--white); }

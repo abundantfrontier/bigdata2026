@@ -84,7 +84,7 @@
       "day": 1,
       "title": "Anatomy of a digital brain",
       "kind": "Talk",
-      "pages": 18,
+      "pages": 19,
       "file": "materials/day1/d1-anatomy-of-a-digital-brain.pdf",
       "source": "Anatomy of a Digital Brain — 30-Minute Edition"
     },
@@ -122,6 +122,22 @@
       "file": "materials/day2/d2-3-semantic-search-for-your-graph.pdf",
       "session": "D2-S3",
       "source": "Tuesday 3 Semantic Search for Your Graph"
+    },
+    {
+      "day": 3,
+      "title": "Attention and generation: from weighted connections to one token at a time",
+      "kind": "Lecture and build",
+      "pages": 26,
+      "file": "materials/day3/d3-attention-and-generation.pdf",
+      "session": "D3-S1",
+      "source": "Wednesday_Attention_and_Generation"
+    },
+    {
+      "day": 3,
+      "title": "Wednesday challenges",
+      "kind": "handout",
+      "page": "prompts/3",
+      "source": "Wednesday_Challenge_Prompts.md"
     }
   ]
 }
