@@ -3,22 +3,33 @@
   "decks": [
     {
       "day": 1,
-      "title": "Welcome and close: From Tokens to Inference",
-      "kind": "Opening",
-      "pages": 3,
-      "file": "materials/day1/d1-welcome-and-close.pdf",
-      "session": "D1-S1",
+      "title": "What happens when you hit Enter: a one-hour walkthrough",
+      "kind": "Lecture",
+      "pages": 21,
+      "file": "materials/day1/d1-one-hour-llm-walkthrough.pdf",
+      "session": "D1-S3",
       "source": [
+        "Monday_One_Hour_LLM_Walkthrough",
         "Monday_Welcome_and_Close_Coding_Assistant",
-        "Monday Welcome and Close"
+        "Monday Welcome and Close",
+        "Monday_1_What_Happens_When_You_Hit_Enter_Coding_Assistant",
+        "Monday_1_What_Happens_When_You_Hit_Enter",
+        "Monday 1 What Happens When You Hit Enter",
+        "Monday_2_How_Machines_Read_Coding_Assistant",
+        "Monday 2 How Machines Read",
+        "Monday_3_Mapping_Knowledge_by_Hand_Coding_Assistant",
+        "Monday 3 Mapping Knowledge by Hand"
       ]
     },
     {
       "day": 1,
-      "title": "Monday coding assistant challenges",
+      "title": "Monday one-hour challenges",
       "kind": "handout",
       "page": "prompts/1",
-      "source": "Monday_Coding_Assistant_Challenge_Prompts.md"
+      "source": [
+        "Monday_One_Hour_Challenge_Prompts.md",
+        "Monday_Coding_Assistant_Challenge_Prompts.md"
+      ]
     },
     {
       "day": 1,
@@ -27,42 +38,6 @@
       "pages": 20,
       "file": "materials/day1/d1-0-warm-up-best-practices-for-prompts.pdf",
       "source": "Monday 0 Warm-up Best Practices for Building Prompts"
-    },
-    {
-      "day": 1,
-      "title": "What happens when you hit Enter",
-      "kind": "Lecture 1",
-      "pages": 21,
-      "file": "materials/day1/d1-1-what-happens-when-you-hit-enter.pdf",
-      "source": [
-        "Monday_1_What_Happens_When_You_Hit_Enter_Coding_Assistant",
-        "Monday_1_What_Happens_When_You_Hit_Enter",
-        "Monday 1 What Happens When You Hit Enter"
-      ]
-    },
-    {
-      "day": 1,
-      "title": "How machines read: building a byte-pair tokenizer",
-      "kind": "Lecture 2",
-      "pages": 24,
-      "file": "materials/day1/d1-2-how-machines-read.pdf",
-      "session": "D1-S3",
-      "source": [
-        "Monday_2_How_Machines_Read_Coding_Assistant",
-        "Monday 2 How Machines Read"
-      ]
-    },
-    {
-      "day": 1,
-      "title": "Mapping knowledge by hand",
-      "kind": "Hands-on session",
-      "pages": 16,
-      "file": "materials/day1/d1-3-mapping-knowledge-by-hand.pdf",
-      "session": "D1-S2",
-      "source": [
-        "Monday_3_Mapping_Knowledge_by_Hand_Coding_Assistant",
-        "Monday 3 Mapping Knowledge by Hand"
-      ]
     },
     {
       "day": 1,
@@ -150,6 +125,14 @@
       "file": "materials/day2/d2-4-train-a-small-model.pdf",
       "session": "D2-S4",
       "source": "Tuesday_4_Train_a_Small_Model_on_Your_Data_Coding_Assistant"
+    },
+    {
+      "day": 2,
+      "title": "Side quest: machine learning basics",
+      "kind": "Side quest",
+      "pages": 33,
+      "file": "materials/day2/d2-sidequest-ml-basics.pdf",
+      "source": "Sidequest.ML_Basics_Lecture"
     },
     {
       "day": 3,

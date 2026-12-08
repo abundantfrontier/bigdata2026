@@ -1,9 +1,27 @@
 {
+  "1dlClv_qNQnBFIQ9LiG0CGT0Xg4vTqnsk": {
+    "title": "10-Hour CPU Fine-Tuning Sprint Qwen3-0.6B Subject Chatbot.md",
+    "folder": "Day4-Thursday",
+    "mimeType": "text/markdown",
+    "modifiedTime": "2026-12-08T20:22:52.431Z"
+  },
+  "19N7RMSipo9vPtKMiIsz4HPH1Zciq3TA2": {
+    "title": "AI Collaborator Context Prompt 10-Hour CPU Fine-Tuning Project.md",
+    "folder": "Day4-Thursday",
+    "mimeType": "text/markdown",
+    "modifiedTime": "2026-12-08T20:40:38.382Z"
+  },
   "1nzfGAuVE7GwB7-f5ES0cPIwARFg56JsUhFEMBZjPEjM": {
     "title": "Anatomy of a Digital Brain — 30-Minute Edition",
     "folder": "Day1-Monday",
     "mimeType": "application/vnd.google-apps.presentation",
     "modifiedTime": "2026-12-07T21:02:36.146Z"
+  },
+  "1_bdEDpLIEo7hlBoCDVr6eYYxW7UnJrhs": {
+    "title": "Choosing Your Chatbot Topic A Guided Refinement Worksheet.md",
+    "folder": "Day4-Thursday",
+    "mimeType": "text/markdown",
+    "modifiedTime": "2026-12-08T20:30:29.836Z"
   },
   "1NUSObOVEmKM54xYI9Ve6HF0AztScS8yb": {
     "title": "CRBDS 2026 Survey Responses.xlsx",
@@ -16,6 +34,12 @@
     "folder": "",
     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
     "modifiedTime": "2026-12-04T17:38:49.315Z"
+  },
+  "1kLpozt3KYOBNeaGm4Q4T1nGAqWCtBqGT": {
+    "title": "dataset-guide.md",
+    "folder": "Day4-Thursday",
+    "mimeType": "text/markdown",
+    "modifiedTime": "2026-12-08T20:24:51.779Z"
   },
   "1Cieguhg0WqsE4Sr_4S6sfdNJRddU98axTVBr-TRdNDs": {
     "title": "Evolution of Computing",
@@ -35,35 +59,29 @@
     "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
     "modifiedTime": "2026-12-05T18:46:25.683Z"
   },
-  "1XJm_OLeUDprbyhedUcfjXbRwkwLl0vH4": {
-    "title": "Monday_1_What_Happens_When_You_Hit_Enter_Coding_Assistant",
-    "folder": "Day1-Monday",
-    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-    "modifiedTime": "2026-12-07T03:27:20.210Z"
-  },
-  "1TWfxjcTGvs0wuDaHTCLZsOCqx4nthYMw": {
-    "title": "Monday_2_How_Machines_Read_Coding_Assistant",
-    "folder": "Day1-Monday",
-    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-    "modifiedTime": "2026-12-07T03:22:19.771Z"
-  },
-  "17giiyzEVfgU01-Ccb3la-0utfaUGKiwX": {
-    "title": "Monday_3_Mapping_Knowledge_by_Hand_Coding_Assistant",
-    "folder": "Day1-Monday",
-    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-    "modifiedTime": "2026-12-07T03:22:22.610Z"
-  },
-  "1Eedcv1eWFGAp3sSKyS4awrlaCGqR_6Dd": {
-    "title": "Monday_Coding_Assistant_Challenge_Prompts.md",
+  "11Pan1hVgfaLfwzS7LBQ6x05KeAp6DCrp": {
+    "title": "Monday_One_Hour_Challenge_Prompts.md",
     "folder": "Day1-Monday",
     "mimeType": "text/markdown",
-    "modifiedTime": "2026-12-07T03:22:05.429Z"
+    "modifiedTime": "2026-12-08T20:26:13.659Z"
   },
-  "1WvabJPpKuA3QYL3MaFz2ComuQAga0qJ_": {
-    "title": "Monday_Welcome_and_Close_Coding_Assistant",
+  "1EmLpLPfdE5nNDh_RrBhp6ZJATjhGvH5L": {
+    "title": "Monday_One_Hour_LLM_Walkthrough",
     "folder": "Day1-Monday",
     "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-    "modifiedTime": "2026-12-07T03:22:25.932Z"
+    "modifiedTime": "2026-12-08T20:26:04.117Z"
+  },
+  "19TLC9q75KJpSjKaiH5HWA2gKKaqsaeBK": {
+    "title": "Plan Breast Cancer Subtype Explainer from a 50-Gene Dataset.md",
+    "folder": "Day4-Thursday",
+    "mimeType": "text/markdown",
+    "modifiedTime": "2026-12-08T20:36:21.154Z"
+  },
+  "1DghUy-InfzrNjMi0qTh98IQOzewt3utX": {
+    "title": "Sidequest.ML_Basics_Lecture",
+    "folder": "Day2-Tuesday",
+    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    "modifiedTime": "2026-12-08T20:38:00.395Z"
   },
   "1unmlQsA0NmbzLiwkYl5_RsvENXWCmX4x": {
     "title": "Tuesday_1_From_Symbols_to_Meaning_Coding_Assistant",
