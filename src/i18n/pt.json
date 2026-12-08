@@ -101,6 +101,7 @@
       "open": "Abrir",
       "types": {
         "pdf": "PDF",
+        "link": "Ferramenta web",
         "slides": "Apresentação",
         "doc": "Documento",
         "sheet": "Planilha",

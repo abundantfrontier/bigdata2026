@@ -18,7 +18,7 @@ export function fileKind(mimeType = '', name = '') {
 
 const COLORS = {
   pdf: '#F07167', slides: '#F0A43A', doc: '#3BB4E5', sheet: '#06AF6E', notebook: '#F37726',
-  video: '#B57EDC', image: '#B57EDC', archive: '#A7B3C2', folder: '#A7B3C2', file: '#A7B3C2',
+  video: '#B57EDC', image: '#B57EDC', archive: '#A7B3C2', link: '#06AF6E', folder: '#A7B3C2', file: '#A7B3C2',
 };
 
 function Glyph({ kind }) {
@@ -38,6 +38,8 @@ function Glyph({ kind }) {
       return <><circle cx="9.5" cy="11.5" r="1.4" fill="currentColor" /><path d="M6.5 18.5l3.5-4 2.5 2.5 2-2 3 3.5z" fill="currentColor" /></>;
     case 'archive':
       return <path d="M12 9v1.5M12 12v1.5M12 15v1.5M10.5 17.5h3v2h-3z" stroke="currentColor" strokeWidth="1.4" fill="none" />;
+    case 'link':
+      return <path d="M9 16l6-6M11 10h4v4M8.5 12.5v4.5h4.5" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round" />;
     case 'pdf':
       return <text x="12" y="17.8" textAnchor="middle" fontSize="6.4" fontWeight="800" fill="currentColor" fontFamily="Arial, sans-serif">PDF</text>;
     default:

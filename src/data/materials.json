@@ -1,5 +1,5 @@
 {
-  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page.",
+  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it.",
   "decks": [
     {
       "day": 1,
@@ -216,6 +216,14 @@
       "meta": "A worked plan for a prediction-style project",
       "session": "D4-S2",
       "source": "Plan Breast Cancer Subtype Explainer from a 50-Gene Dataset.md"
+    },
+    {
+      "day": 4,
+      "title": "Fine-tuning conversation estimator",
+      "kind": "Dataset check",
+      "url": "https://abundantfrontier.github.io/finetuningconversations/",
+      "session": "D4-S2",
+      "meta": "Load your dataset to count its conversations and see whether it's enough for your model size and hardware, with an estimated training time. Runs in your browser; your data isn't uploaded."
     }
   ]
 }

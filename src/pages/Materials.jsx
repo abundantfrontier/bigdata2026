@@ -86,6 +86,19 @@ function HostedDecks() {
                 </article>
               );
             }
+            if (m.url) {
+              return (
+                <article key={m.url} className="card file-card" lang="en">
+                  <div className="file-head">
+                    <FileIcon kind="link" />
+                    <span className="type">{m.kind}</span>
+                  </div>
+                  <h3><a href={m.url}>{m.title}</a></h3>
+                  {m.meta && <p className="file-meta">{m.meta}</p>}
+                  <Share url={m.url} title={m.title} />
+                </article>
+              );
+            }
             const href = `${import.meta.env.BASE_URL}${m.file}`;
             return (
               <article key={m.file} className="card file-card" lang="en">

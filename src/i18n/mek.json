@@ -105,6 +105,7 @@
       "open": "Open",
       "types": {
         "pdf": "PDF",
+        "link": "Web tool",
         "slides": "Slide dem",
         "doc": "Document",
         "sheet": "Spreadsheet",

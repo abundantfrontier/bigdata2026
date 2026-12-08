@@ -102,6 +102,7 @@
       "open": "Open",
       "types": {
         "pdf": "PDF",
+        "link": "Web tool",
         "slides": "Slides",
         "doc": "Document",
         "sheet": "Spreadsheet",
