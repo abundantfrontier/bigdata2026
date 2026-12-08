@@ -265,3 +265,9 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
 .prompt-table table { border-collapse: collapse; font-size: 0.95rem; }
 .prompt-table th, .prompt-table td { border: 1px solid var(--panel-line); padding: 0.35rem 0.8rem; text-align: left; }
 .prompt-table th { color: var(--white); }
+.doc-rule { border: 0; border-top: 1px solid var(--panel-line); margin: 2rem 0; }
+.doc-rule:has(+ .prompts-part) { display: none; }
+.doc-checklist { list-style: none; padding-left: 0.2rem; }
+.doc-checklist li { display: flex; gap: 0.55rem; align-items: baseline; margin: 0.3rem 0; }
+.doc-box { color: var(--green); font-size: 1.05rem; line-height: 1; flex: none; }
+blockquote.prompt-note { margin: 1rem 0; }

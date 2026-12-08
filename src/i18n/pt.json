@@ -111,6 +111,7 @@
         "folder": "Pasta",
         "file": "Arquivo"
       },
+      "docKind": "Guia",
       "handoutKind": "Desafios",
       "handoutMeta": "Prompts para o assistente de programação em cada desafio, com resultados para conferir"
     },
@@ -177,6 +178,7 @@
       "back": "Voltar aos materiais",
       "starter": "Célula inicial",
       "prompt": "Prompt para o seu assistente de programação",
+      "copyText": "Texto",
       "copy": "Copiar",
       "copied": "Copiado",
       "englishNote": "Os desafios estão em inglês. Você pode escrever para o seu assistente em português."

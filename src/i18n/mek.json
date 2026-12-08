@@ -115,6 +115,7 @@
         "folder": "Folder",
         "file": "File"
       },
+      "docKind": "Guide",
       "handoutKind": "Challenge prompt dem",
       "handoutMeta": "Prompt fi yu coding assistant fi every challenge, wid check dem"
     },
@@ -181,6 +182,7 @@
       "back": "Back to di slides",
       "starter": "Starter cell",
       "prompt": "Prompt fi yu coding assistant",
+      "copyText": "Text",
       "copy": "Copy",
       "copied": "Copy done",
       "englishNote": "Di challenge dem deh inna English."

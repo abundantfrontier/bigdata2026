@@ -72,10 +72,10 @@ function HostedDecks() {
                 <article key={m.page} className="card file-card">
                   <div className="file-head">
                     <FileIcon kind="doc" />
-                    <span className="type">{t('materials.handoutKind')}</span>
+                    <span className="type">{m.kind === 'doc' ? t('materials.docKind') : t('materials.handoutKind')}</span>
                   </div>
                   <h3 lang="en"><Link to={`/${m.page}`}>{m.title}</Link></h3>
-                  <p className="file-meta">{t('materials.handoutMeta')}</p>
+                  {m.meta ? <p className="file-meta" lang="en">{m.meta}</p> : <p className="file-meta">{t('materials.handoutMeta')}</p>}
                   <Share url={`${window.location.origin}${window.location.pathname}#/${m.page}`} title={m.title} />
                 </article>
               );

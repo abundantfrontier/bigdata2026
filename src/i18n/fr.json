@@ -111,6 +111,7 @@
         "folder": "Dossier",
         "file": "Fichier"
       },
+      "docKind": "Guide",
       "handoutKind": "Défis",
       "handoutMeta": "Prompts pour l'assistant de programmation à chaque défi, avec résultats à vérifier"
     },
@@ -177,6 +178,7 @@
       "back": "Retour aux supports",
       "starter": "Cellule de départ",
       "prompt": "Prompt pour votre assistant de programmation",
+      "copyText": "Texte",
       "copy": "Copier",
       "copied": "Copié",
       "englishNote": "Les défis sont en anglais. Vous pouvez écrire à votre assistant en français."

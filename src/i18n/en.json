@@ -112,6 +112,7 @@
         "folder": "Folder",
         "file": "File"
       },
+      "docKind": "Guide",
       "handoutKind": "Challenge prompts",
       "handoutMeta": "Coding assistant prompts for every challenge, with checks"
     },
@@ -178,6 +179,7 @@
       "back": "Back to materials",
       "starter": "Starter cell",
       "prompt": "Prompt for your coding assistant",
+      "copyText": "Text",
       "copy": "Copy",
       "copied": "Copied",
       "englishNote": ""

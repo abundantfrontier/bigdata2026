@@ -13,6 +13,7 @@ import People from './pages/People';
 import About from './pages/About';
 import Qr from './pages/Qr';
 import Prompts from './pages/Prompts';
+import Doc from './pages/Doc';
 import { I18nProvider, useI18n } from './i18n';
 
 function ScrollToTop() {
@@ -42,6 +43,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="people" element={<People />} />
           <Route path="about" element={<About />} />
           <Route path="prompts/:day" element={<Prompts />} />
+          <Route path="docs/:slug" element={<Doc />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

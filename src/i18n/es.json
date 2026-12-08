@@ -111,6 +111,7 @@
         "folder": "Carpeta",
         "file": "Archivo"
       },
+      "docKind": "Guía",
       "handoutKind": "Desafíos",
       "handoutMeta": "Instrucciones para tu asistente de programación en cada desafío, con resultados para comprobar"
     },
@@ -177,6 +178,7 @@
       "back": "Volver a materiales",
       "starter": "Celda inicial",
       "prompt": "Instrucción para tu asistente de programación",
+      "copyText": "Texto",
       "copy": "Copiar",
       "copied": "Copiado",
       "englishNote": "Los desafíos están en inglés. Puedes escribirle a tu asistente en español."

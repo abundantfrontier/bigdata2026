@@ -152,6 +152,51 @@
       "kind": "handout",
       "page": "prompts/3",
       "source": "Wednesday_Challenge_Prompts.md"
+    },
+    {
+      "day": 4,
+      "title": "10-hour CPU fine-tuning sprint: a Qwen3-0.6B subject chatbot",
+      "kind": "doc",
+      "page": "docs/fine-tuning-sprint",
+      "meta": "The full plan: timeline, team roles, checkpoints and setup on Cyclone",
+      "session": "D4-S2",
+      "source": "10-Hour CPU Fine-Tuning Sprint Qwen3-0.6B Subject Chatbot.md"
+    },
+    {
+      "day": 4,
+      "title": "Choosing your chatbot topic: a guided refinement worksheet",
+      "kind": "doc",
+      "page": "docs/topic-worksheet",
+      "meta": "Narrow a subject into a clear user, scope and sources",
+      "session": "D4-S2",
+      "source": "Choosing Your Chatbot Topic A Guided Refinement Worksheet.md"
+    },
+    {
+      "day": 4,
+      "title": "Student guide: choosing a subject and building your dataset",
+      "kind": "doc",
+      "page": "docs/dataset-guide",
+      "meta": "Hours 0 to 3: facts, examples, validation and the train/test split",
+      "session": "D4-S2",
+      "source": "dataset-guide.md"
+    },
+    {
+      "day": 4,
+      "title": "AI collaborator context prompt",
+      "kind": "doc",
+      "page": "docs/collaborator-prompt",
+      "meta": "Paste into a new chat so your AI assistant knows the project's constraints",
+      "session": "D4-S2",
+      "source": "AI Collaborator Context Prompt 10-Hour CPU Fine-Tuning Project.md"
+    },
+    {
+      "day": 4,
+      "title": "Example plan: breast cancer subtype explainer from a 50-gene dataset",
+      "kind": "doc",
+      "page": "docs/example-plan",
+      "meta": "A worked plan for a prediction-style project",
+      "session": "D4-S2",
+      "source": "Plan Breast Cancer Subtype Explainer from a 50-Gene Dataset.md"
     }
   ]
 }
