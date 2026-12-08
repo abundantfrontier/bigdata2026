@@ -165,6 +165,14 @@
       "source": "Wednesday_Challenge_Prompts.md"
     },
     {
+      "day": 3,
+      "title": "Fine-tuning a small language model: a primer",
+      "kind": "Primer",
+      "pages": 7,
+      "file": "materials/day3/d3-fine-tuning-primer.pdf",
+      "source": "Fine-Tuning a Small Language Model A Primer"
+    },
+    {
       "day": 4,
       "title": "10-hour CPU fine-tuning sprint: a Qwen3-0.6B subject chatbot",
       "kind": "doc",
