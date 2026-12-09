@@ -25,7 +25,7 @@ The clone is quick because it doesn't include the large files yet. On this serve
 pip install huggingface_hub
 ```
 
-![The terminal after pip install huggingface_hub. A yellow warning says the pip cache directory is not writable, then pip installs to the user folder and ends with Successfully installed huggingface_hub-2.6.0.](materials/day3/qwen-step-pip.png)
+![A JupyterLab terminal after pip install huggingface_hub. A yellow warning says the pip cache directory is not writable, then pip installs to the user folder and ends with Successfully installed huggingface_hub-2.6.0.](materials/day3/qwen-step-pip.png)
 
 8. Stay in the folder that **holds** Qwen3-0.6B, not inside it. If your prompt ends in `Qwen3-0.6B$`, run `cd ..` first. Then copy the whole line below, paste it, and press Enter. The download is about 1.5 GB and takes a minute or two. It's done when the progress bar reaches about 1.52 GB and the prompt comes back:
 
@@ -35,7 +35,7 @@ HF_HOME=~/work/.hf-cache python -c "from huggingface_hub import snapshot_downloa
 
 Keep the `HF_HOME=~/work/.hf-cache` part at the start: the default download cache in your home directory is read-only on this server, and without it the download stops with "Permission denied". A warning about "unauthenticated requests" or HF_TOKEN is fine to ignore.
 
-![The terminal after the HF_HOME download command. A warning about unauthenticated requests and HF_TOKEN appears, then Fetching 10 files: 100%, Download complete, and Reconstruction complete: 100%, 1.52GB / 1.52GB.](materials/day3/qwen-step-download.png)
+![A JupyterLab terminal after the HF_HOME download command. A warning about unauthenticated requests and HF_TOKEN appears, then Fetching 10 files: 100%, Download complete, and Reconstruction complete: 100%, 1.52GB / 1.52GB.](materials/day3/qwen-step-download.png)
 
 9. Check the download:
 
@@ -45,4 +45,4 @@ ls -lh Qwen3-0.6B
 
 You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`. `model.safetensors` should be about **1.5 GB** and `tokenizer.json` about **11 MB**. If they're still only a few hundred bytes, run step 8 again and check that you copied the whole line.
 
-![The terminal after ls -lh Qwen3-0.6B. The total is 1.5G, model.safetensors is 1.5G and tokenizer.json is 11M, along with config.json, generation_config.json, LICENSE, merges.txt, README.md, tokenizer_config.json and vocab.json.](materials/day3/qwen-step-check.png)
+![A JupyterLab terminal after ls -lh Qwen3-0.6B. The total is 1.5G, model.safetensors is 1.5G and tokenizer.json is 11M, along with config.json, generation_config.json, LICENSE, merges.txt, README.md, tokenizer_config.json and vocab.json.](materials/day3/qwen-step-check.png)
