@@ -27,16 +27,24 @@ It should look like this. Select the picture to see it full size.
 You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`.
 
 8. Check the size of `model.safetensors`. It holds the model's weights and should be about **1.5 GB**. If it's only a few hundred bytes, git downloaded a placeholder instead of the weights. Steps 9 and 10 download the real files.
-9. Install the Hugging Face download module:
+9. Install the Hugging Face download module. A warning that the pip cache "is not owned or is not writable" is fine to ignore:
 
 ```bash
 pip install huggingface_hub
 ```
 
-10. Download the model's real files into the same folder. This replaces the placeholder and can take a few minutes:
+10. Tell Hugging Face to keep its cache in your work folder. The default cache folder in your home directory is read-only on this server, so the download fails with "Permission denied" without this. Run it in each new terminal before downloading:
+
+```bash
+export HF_HOME=~/work/.hf-cache
+```
+
+11. Make sure you're in the folder that **holds** Qwen3-0.6B, not inside it. If your prompt ends in `Qwen3-0.6B$`, run `cd ..` first. Then download the real files. This replaces the placeholder and can take a few minutes:
 
 ```bash
 python -c "from huggingface_hub import snapshot_download; snapshot_download('Qwen/Qwen3-0.6B', local_dir='Qwen3-0.6B')"
 ```
 
-11. Run `ls -lh Qwen3-0.6B` again. `model.safetensors` should now be about 1.5 GB.
+A warning about "unauthenticated requests" or HF_TOKEN is fine to ignore.
+
+12. Run `ls -lh Qwen3-0.6B` again. `model.safetensors` should now be about 1.5 GB.
