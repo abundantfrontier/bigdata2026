@@ -27,8 +27,9 @@ export function parse(md) {
     }
     // A Drive embed (e.g. a diagram) that did not export: skip its placeholder.
     if (/^(&#91;|\\?\[)embedded content:/.test(line)) { flush(); continue; }
-    const img = line.match(/^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
-    if (img) { flush(); blocks.push({ type: 'img', alt: img[1], src: img[2] }); continue; }
+    // ![alt](src "caption"): the optional caption shows under the picture.
+    const img = line.match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)\s*$/);
+    if (img) { flush(); blocks.push({ type: 'img', alt: img[1], src: img[2], caption: img[3] }); continue; }
     const h = line.match(/^(#{1,6}) (.*)/);
     if (h) {
       flush();
@@ -142,7 +143,12 @@ export function Blocks({ blocks, codeLabel, notes = false }) {
     if (b.type === 'img') {
       // Site-relative paths (e.g. materials/day3/x.png) resolve against the site's base URL.
       const src = /^https?:\/\//.test(b.src) ? b.src : `${import.meta.env.BASE_URL}${b.src.replace(/^\//, '')}`;
-      return <a key={i} className="doc-img" href={src}><img src={src} alt={b.alt} loading="lazy" /></a>;
+      return (
+        <figure key={i} className="doc-figure">
+          <a className="doc-img" href={src}><img src={src} alt={b.alt} loading="lazy" /></a>
+          {b.caption && <figcaption>{inline(b.caption)}</figcaption>}
+        </figure>
+      );
     }
     if (b.type === 'code') return <CodeBlock key={i} lang={b.lang} text={b.text} label={codeLabel(b.lang)} />;
     if (b.type === 'ol') return <ol key={i} start={b.start > 1 ? b.start : undefined}>{b.items.map((it, j) => <li key={j}>{inline(it.text)}</li>)}</ol>;
