@@ -5,10 +5,11 @@
       "day": 1,
       "title": "What happens when you hit Enter: a one-hour walkthrough",
       "kind": "Lecture",
-      "pages": 21,
+      "pages": 23,
       "file": "materials/day1/d1-one-hour-llm-walkthrough.pdf",
       "session": "D1-S3",
       "source": [
+        "Monday One-Hour LLM Walkthrough — Revised (2)",
         "Monday_One_Hour_LLM_Walkthrough",
         "Monday_Welcome_and_Close_Coding_Assistant",
         "Monday Welcome and Close",
@@ -76,66 +77,44 @@
     },
     {
       "day": 2,
-      "title": "Welcome and close: Meaning and learning",
-      "kind": "Opening",
-      "pages": 5,
-      "file": "materials/day2/d2-welcome-and-close.pdf",
-      "source": [
-        "Tuesday_Welcome_and_Close_Coding_Assistant",
-        "Tuesday Welcome and Close"
-      ]
-    },
-    {
-      "day": 2,
-      "title": "Tuesday coding assistant challenges",
-      "kind": "handout",
-      "page": "prompts/2",
-      "source": "Tuesday_Coding_Assistant_Challenge_Prompts.md"
-    },
-    {
-      "day": 2,
-      "title": "From symbols to meaning: how numbers can carry meaning",
-      "kind": "Lecture 1",
-      "pages": 30,
-      "file": "materials/day2/d2-1-from-symbols-to-meaning.pdf",
+      "title": "From tokens to inference: Tuesday half-day workshop",
+      "kind": "Workshop",
+      "pages": 20,
+      "file": "materials/day2/d2-tuesday-workshop.pdf",
       "session": "D2-S1",
       "source": [
+        "Tuesday Half-Day Workshop — From Representations to Attention",
+        "Tuesday_Welcome_and_Close_Coding_Assistant",
+        "Tuesday Welcome and Close",
         "Tuesday_1_From_Symbols_to_Meaning_Coding_Assistant",
-        "Tuesday 1 From Symbols to Meaning"
-      ]
-    },
-    {
-      "day": 2,
-      "title": "How a network learns: weights, loss, and gradient descent",
-      "kind": "Lecture 2",
-      "pages": 43,
-      "file": "materials/day2/d2-2-how-a-network-learns.pdf",
-      "session": "D2-S2",
-      "source": [
+        "Tuesday 1 From Symbols to Meaning",
         "Tuesday_2_How_a_Network_Learns_Coding_Assistant",
-        "Tuesday 2 How a Network Learns"
-      ]
-    },
-    {
-      "day": 2,
-      "title": "Semantic search for your graph",
-      "kind": "Build block, part 1",
-      "pages": 19,
-      "file": "materials/day2/d2-3-semantic-search-for-your-graph.pdf",
-      "session": "D2-S3",
-      "source": [
+        "Tuesday 2 How a Network Learns",
         "Tuesday_3_Semantic_Search_for_Your_Graph_Coding_Assistant",
-        "Tuesday 3 Semantic Search for Your Graph"
+        "Tuesday 3 Semantic Search for Your Graph",
+        "Tuesday_4_Train_a_Small_Model_on_Your_Data_Coding_Assistant"
       ]
     },
     {
       "day": 2,
-      "title": "Train a small model on your data",
-      "kind": "Build block, part 2",
-      "pages": 22,
-      "file": "materials/day2/d2-4-train-a-small-model.pdf",
-      "session": "D2-S4",
-      "source": "Tuesday_4_Train_a_Small_Model_on_Your_Data_Coding_Assistant"
+      "title": "Tuesday workshop handout",
+      "kind": "handout",
+      "page": "prompts/2",
+      "source": [
+        "Tuesday_Workshop_Student_Handout.md",
+        "Tuesday_Coding_Assistant_Challenge_Prompts.md"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Choosing a capstone dataset",
+      "kind": "Capstone planning",
+      "pages": 18,
+      "file": "materials/day2/d2-capstone-dataset-guidelines.pdf",
+      "source": [
+        "Capstone_Dataset_Selection_Guidelines (4)",
+        "Capstone_Dataset_Selection_Guidelines"
+      ]
     },
     {
       "day": 2,
