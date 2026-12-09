@@ -27,13 +27,12 @@
       "steps": ["Embed"],
       "theme": "From symbols to meaning",
       "sessions": [
-        { "id": "D2-S1", "start": "08:30", "end": "10:30", "title": "From symbols to meaning: embeddings", "titleEs": "De símbolos a significado: embeddings", "type": "lecture", "presenter": "TBD" },
-        { "id": "D2-B1", "start": "10:30", "end": "11:00", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
-        { "id": "D2-S2", "start": "11:00", "end": "13:00", "title": "How a neural network learns", "titleEs": "Cómo aprende una red neuronal", "type": "lecture", "presenter": "TBD" },
-        { "id": "D2-B2", "start": "13:00", "end": "14:00", "title": "Lunch", "titleEs": "Almuerzo", "type": "break" },
-        { "id": "D2-S3", "start": "14:00", "end": "15:00", "title": "Hands-on: semantic search over the graph", "titleEs": "Trabajo práctico: búsqueda semántica sobre el grafo", "type": "handson", "presenter": "TBD" },
-        { "id": "D2-B3", "start": "15:00", "end": "15:30", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
-        { "id": "D2-S4", "start": "15:30", "end": "16:30", "title": "Hands-on: training a small model", "titleEs": "Trabajo práctico: entrenamiento de un modelo pequeño", "type": "handson", "presenter": "TBD" }
+        { "id": "D2-S1", "start": "08:30", "end": "08:45", "title": "Reconnect to Monday: token IDs and embeddings", "titleEs": "Reconexión con el lunes: IDs de tokens y embeddings", "type": "lecture", "presenter": "TBD" },
+        { "id": "D2-S2", "start": "08:45", "end": "09:25", "title": "Hands-on: cosine similarity and graph retrieval (Challenges 1–2)", "titleEs": "Trabajo práctico: similitud coseno y recuperación en el grafo (retos 1–2)", "type": "handson", "presenter": "TBD" },
+        { "id": "D2-B1", "start": "09:25", "end": "09:35", "title": "Snack break", "titleEs": "Refrigerio", "type": "break" },
+        { "id": "D2-S3", "start": "09:35", "end": "10:05", "title": "Forward pass, gradients, and next-token loss", "titleEs": "Paso hacia adelante, gradientes y pérdida del siguiente token", "type": "lecture", "presenter": "TBD" },
+        { "id": "D2-S4", "start": "10:05", "end": "10:50", "title": "Hands-on: train and evaluate a classifier (Challenges 3–4)", "titleEs": "Trabajo práctico: entrenar y evaluar un clasificador (retos 3–4)", "type": "handson", "presenter": "TBD" },
+        { "id": "D2-S5", "start": "10:50", "end": "11:30", "title": "Team rehearsal and Wednesday handoff", "titleEs": "Ensayo en equipo y preparación para el miércoles", "type": "handson", "presenter": "TBD" }
       ]
     },
     {
