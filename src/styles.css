@@ -271,3 +271,14 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
 .doc-checklist li { display: flex; gap: 0.55rem; align-items: baseline; margin: 0.3rem 0; }
 .doc-box { color: var(--green); font-size: 1.05rem; line-height: 1; flex: none; }
 blockquote.prompt-note { margin: 1rem 0; }
+
+/* Materials: a link card's step-by-step instructions */
+.howto summary { list-style: none; width: fit-content; }
+.howto summary::-webkit-details-marker { display: none; }
+.howto summary::before { content: "\25B8"; color: var(--cyan); }
+.howto[open] summary::before { content: "\25BE"; }
+.howto-body { margin-top: 0.6rem; font-size: 0.92rem; }
+.howto-body ol { padding-left: 1.3rem; margin: 0.4rem 0; }
+.howto-body li { margin: 0.3rem 0; }
+.howto-body .prompt-block { margin: 0.5rem 0; }
+.howto-body pre { white-space: pre-wrap; word-break: break-all; }

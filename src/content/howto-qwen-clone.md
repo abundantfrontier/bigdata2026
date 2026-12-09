@@ -1,0 +1,31 @@
+1. Open [jupyter.tacc.cloud](https://jupyter.tacc.cloud) and sign in with your TACC account.
+2. In the file browser on the left, open the folder where you keep your work for this week.
+3. Open a terminal: click the blue **+** button above the file browser, then click **Terminal** under **Other**. You can also use **File → New → Terminal**. A new tab opens with a command prompt that ends in `$`.
+4. Check which folder the terminal is in. The prompt shows it, for example `~/work/bigdata$`. To move into your work folder, type `cd` and the folder path, then press Enter:
+
+```bash
+cd ~/work
+```
+
+5. Copy the command below, paste it into the terminal, and press Enter:
+
+```bash
+git clone https://huggingface.co/Qwen/Qwen3-0.6B
+```
+
+6. Wait until the prompt comes back. A **Qwen3-0.6B** folder appears in the file browser. Click the refresh button above the file browser if you don't see it.
+7. List the files to check the download:
+
+```bash
+ls -lh Qwen3-0.6B
+```
+
+You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`.
+
+8. Check the size of `model.safetensors`. It holds the model's weights and should be about **1.5 GB**. If it's only a few hundred bytes, git downloaded a placeholder instead of the weights. Run this command to download the real files into the same folder:
+
+```bash
+python -c "from huggingface_hub import snapshot_download; snapshot_download('Qwen/Qwen3-0.6B', local_dir='Qwen3-0.6B')"
+```
+
+If Python can't find `huggingface_hub`, run `pip install huggingface_hub` first, then run the command again.

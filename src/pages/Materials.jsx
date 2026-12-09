@@ -8,6 +8,11 @@ import { useI18n } from '../i18n';
 import { formatWeekday } from '../lib/time';
 import FileIcon, { fileKind } from '../components/FileIcon';
 import Share from '../components/Share';
+import { Blocks, parse } from '../components/Markdown';
+import qwenClone from '../content/howto-qwen-clone.md?raw';
+
+/** Step-by-step instructions a link card can open with 'howto' in materials.json. */
+const HOWTOS = { 'qwen-clone': qwenClone };
 
 /**
  * Decks hosted on the site (materials.json), by day. Below them, other files
@@ -95,6 +100,14 @@ function HostedDecks() {
                   </div>
                   <h3><a href={m.url}>{m.title}</a></h3>
                   {m.meta && <p className="file-meta">{m.meta}</p>}
+                  {m.howto && HOWTOS[m.howto.id] && (
+                    <details className="howto">
+                      <summary className="share-btn">{m.howto.label}</summary>
+                      <div className="howto-body">
+                        <Blocks blocks={parse(HOWTOS[m.howto.id])} codeLabel={(lang) => (lang === 'bash' ? 'Terminal' : lang || t('prompts.copyText'))} />
+                      </div>
+                    </details>
+                  )}
                   <Share url={m.url} title={m.title} />
                 </article>
               );

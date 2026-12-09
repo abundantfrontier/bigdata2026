@@ -1,5 +1,5 @@
 {
-  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it. A file card can have 'meta' in place of 'pages' (e.g. for a notebook).",
+  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it. A file card can have 'meta' in place of 'pages' (e.g. for a notebook). A link card can have 'howto' ({id, label}) for a button that opens steps from src/content/howto-<id>.md (listed in Materials.jsx).",
   "decks": [
     {
       "day": 1,
@@ -172,7 +172,11 @@
       "title": "Qwen3-0.6B on Hugging Face",
       "kind": "Model card",
       "url": "https://huggingface.co/Qwen/Qwen3-0.6B",
-      "meta": "The small language model you will fine-tune in the capstone: about 0.6 billion parameters, small enough to train on a CPU. The card covers its size, chat format, and how to load it."
+      "meta": "The small language model you will fine-tune in the capstone: about 0.6 billion parameters, small enough to train on a CPU. The card covers its size, chat format, and how to load it.",
+      "howto": {
+        "id": "qwen-clone",
+        "label": "How to download it in Jupyter"
+      }
     },
     {
       "day": 3,

@@ -67,7 +67,7 @@ export function parse(md) {
         } else break;
       }
       i--;
-      blocks.push({ type: ordered ? 'ol' : 'ul', items });
+      blocks.push({ type: ordered ? 'ol' : 'ul', items, start: ordered ? parseInt(line, 10) || 1 : undefined });
       continue;
     }
     if (!line.trim()) flush();
@@ -138,7 +138,7 @@ export function Blocks({ blocks, codeLabel, notes = false }) {
     if (b.type === 'h3') return <h3 key={i}>{inline(b.text)}</h3>;
     if (b.type === 'hr') return <hr key={i} className="doc-rule" />;
     if (b.type === 'code') return <CodeBlock key={i} lang={b.lang} text={b.text} label={codeLabel(b.lang)} />;
-    if (b.type === 'ol') return <ol key={i}>{b.items.map((it, j) => <li key={j}>{inline(it.text)}</li>)}</ol>;
+    if (b.type === 'ol') return <ol key={i} start={b.start > 1 ? b.start : undefined}>{b.items.map((it, j) => <li key={j}>{inline(it.text)}</li>)}</ol>;
     if (b.type === 'ul') {
       const boxes = b.items.some((it) => it.checked !== undefined);
       return (
