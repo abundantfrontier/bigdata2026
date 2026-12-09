@@ -162,6 +162,14 @@
     },
     {
       "day": 3,
+      "title": "Capstone hackathon: project pitches",
+      "kind": "Google Slides",
+      "url": "https://docs.google.com/presentation/d/19ZsJ7Id2qeppBw7Pn4xr-hIDkpfX2ixFANOus3BtMXU/edit?slide=id.p10#slide=id.p10",
+      "meta": "Pitch your capstone idea in one minute and recruit a team. The link opens at “Add your project slide”: duplicate the blank template, move your copy to the end, and fill it in. One slide per idea, and don't edit anyone else's slide.",
+      "source": "Capstone Hackathon – Project Pitches"
+    },
+    {
+      "day": 3,
       "title": "Hugging Face",
       "kind": "Model hub",
       "url": "https://huggingface.co/",
