@@ -26,10 +26,17 @@ It should look like this. Select the picture to see it full size.
 
 You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`.
 
-8. Check the size of `model.safetensors`. It holds the model's weights and should be about **1.5 GB**. If it's only a few hundred bytes, git downloaded a placeholder instead of the weights. Run this command to download the real files into the same folder:
+8. Check the size of `model.safetensors`. It holds the model's weights and should be about **1.5 GB**. If it's only a few hundred bytes, git downloaded a placeholder instead of the weights. Steps 9 and 10 download the real files.
+9. Install the Hugging Face download module:
+
+```bash
+pip install huggingface_hub
+```
+
+10. Download the model's real files into the same folder. This replaces the placeholder and can take a few minutes:
 
 ```bash
 python -c "from huggingface_hub import snapshot_download; snapshot_download('Qwen/Qwen3-0.6B', local_dir='Qwen3-0.6B')"
 ```
 
-If Python can't find `huggingface_hub`, run `pip install huggingface_hub` first, then run the command again.
+11. Run `ls -lh Qwen3-0.6B` again. `model.safetensors` should now be about 1.5 GB.
