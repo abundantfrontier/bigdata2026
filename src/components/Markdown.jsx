@@ -27,6 +27,8 @@ export function parse(md) {
     }
     // A Drive embed (e.g. a diagram) that did not export: skip its placeholder.
     if (/^(&#91;|\\?\[)embedded content:/.test(line)) { flush(); continue; }
+    const img = line.match(/^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
+    if (img) { flush(); blocks.push({ type: 'img', alt: img[1], src: img[2] }); continue; }
     const h = line.match(/^(#{1,6}) (.*)/);
     if (h) {
       flush();
@@ -137,6 +139,11 @@ export function Blocks({ blocks, codeLabel, notes = false }) {
     if (b.type === 'h2') return <h2 key={i} className="prompts-part">{inline(b.text)}</h2>;
     if (b.type === 'h3') return <h3 key={i}>{inline(b.text)}</h3>;
     if (b.type === 'hr') return <hr key={i} className="doc-rule" />;
+    if (b.type === 'img') {
+      // Site-relative paths (e.g. materials/day3/x.png) resolve against the site's base URL.
+      const src = /^https?:\/\//.test(b.src) ? b.src : `${import.meta.env.BASE_URL}${b.src.replace(/^\//, '')}`;
+      return <a key={i} className="doc-img" href={src}><img src={src} alt={b.alt} loading="lazy" /></a>;
+    }
     if (b.type === 'code') return <CodeBlock key={i} lang={b.lang} text={b.text} label={codeLabel(b.lang)} />;
     if (b.type === 'ol') return <ol key={i} start={b.start > 1 ? b.start : undefined}>{b.items.map((it, j) => <li key={j}>{inline(it.text)}</li>)}</ol>;
     if (b.type === 'ul') {

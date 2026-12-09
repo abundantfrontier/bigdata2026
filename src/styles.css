@@ -282,3 +282,8 @@ blockquote.prompt-note { margin: 1rem 0; }
 .howto-body li { margin: 0.3rem 0; }
 .howto-body .prompt-block { margin: 0.5rem 0; }
 .howto-body pre { white-space: pre-wrap; word-break: break-all; }
+.doc-img { display: block; margin: 0.6rem 0; }
+.doc-img img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--panel-line); }
+/* An open how-to needs room: its card spans the whole row. */
+.file-card:has(.howto[open]) { grid-column: 1 / -1; }
+.howto[open] .howto-body { max-width: 62rem; }

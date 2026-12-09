@@ -20,6 +20,10 @@ git clone https://huggingface.co/Qwen/Qwen3-0.6B
 ls -lh Qwen3-0.6B
 ```
 
+![A JupyterLab terminal after running git clone https://huggingface.co/Qwen/Qwen3-0.6B. The output ends with Resolving deltas: 100%, done. The file browser on the left shows the new Qwen3-0.6B folder, and ls inside it lists config.json, generation_config.json, LICENSE, merges.txt, model.safetensors, README.md, tokenizer_config.json, tokenizer.json and vocab.json.](materials/day3/qwen-clone-terminal.png)
+
+It should look like this. Select the picture to see it full size.
+
 You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`.
 
 8. Check the size of `model.safetensors`. It holds the model's weights and should be about **1.5 GB**. If it's only a few hundred bytes, git downloaded a placeholder instead of the weights. Run this command to download the real files into the same folder:
