@@ -161,6 +161,27 @@
       "source": "Fine-Tuning a Small Language Model A Primer"
     },
     {
+      "day": 3,
+      "title": "Hugging Face",
+      "kind": "Model hub",
+      "url": "https://huggingface.co/",
+      "meta": "The main public library of open models and datasets. Search for a model, read its model card, and load it in Python with the transformers library."
+    },
+    {
+      "day": 3,
+      "title": "Qwen3-0.6B on Hugging Face",
+      "kind": "Model card",
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "meta": "The small language model you will fine-tune in the capstone: about 0.6 billion parameters, small enough to train on a CPU. The card covers its size, chat format, and how to load it."
+    },
+    {
+      "day": 3,
+      "title": "GitHub",
+      "kind": "Code sharing",
+      "url": "https://github.com/",
+      "meta": "Where code and notebooks are stored, versioned, and shared. Use it to keep your team's notebooks in one repository and to find example code for the models you use."
+    },
+    {
       "day": 4,
       "title": "10-hour CPU fine-tuning sprint: a Qwen3-0.6B subject chatbot",
       "kind": "doc",
