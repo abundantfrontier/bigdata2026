@@ -13,33 +13,30 @@ cd ~/work
 git clone https://huggingface.co/Qwen/Qwen3-0.6B
 ```
 
-6. Wait until the prompt comes back. A **Qwen3-0.6B** folder appears in the file browser. Click the refresh button above the file browser if you don't see it.
-7. List the files to check the download:
-
-```bash
-ls -lh Qwen3-0.6B
-```
+6. Wait until the prompt comes back. A **Qwen3-0.6B** folder appears in the file browser. Click the refresh button above the file browser if you don't see it. It should look like this (select the picture to see it full size):
 
 ![A JupyterLab terminal after running git clone https://huggingface.co/Qwen/Qwen3-0.6B. The output ends with Resolving deltas: 100%, done. The file browser on the left shows the new Qwen3-0.6B folder, and ls inside it lists config.json, generation_config.json, LICENSE, merges.txt, model.safetensors, README.md, tokenizer_config.json, tokenizer.json and vocab.json.](materials/day3/qwen-clone-terminal.png)
 
-It should look like this. Select the picture to see it full size.
+The clone is quick because it doesn't include the large files yet. On this server, `git clone` saves small placeholders for `model.safetensors` (the model's weights) and `tokenizer.json`. Steps 7 to 9 download the real files.
 
-You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`.
-
-8. Check the size of `model.safetensors`. It holds the model's weights and should be about **1.5 GB**. If it's only a few hundred bytes, git downloaded a placeholder instead of the weights. Steps 9 and 10 download the real files.
-9. Install the Hugging Face download module. A warning that the pip cache "is not owned or is not writable" is fine to ignore:
+7. Install the Hugging Face download module. A warning that the pip cache "is not owned or is not writable" is fine to ignore:
 
 ```bash
 pip install huggingface_hub
 ```
 
-10. Make sure you're in the folder that **holds** Qwen3-0.6B, not inside it. If your prompt ends in `Qwen3-0.6B$`, run `cd ..` first.
-11. Download the real files. This replaces the placeholder and can take a few minutes. The command starts with `HF_HOME=~/work/.hf-cache` because the default cache folder in your home directory is read-only on this server: without it the download stops with "Permission denied". Copy the whole line:
+8. Stay in the folder that **holds** Qwen3-0.6B, not inside it. If your prompt ends in `Qwen3-0.6B$`, run `cd ..` first. Then copy the whole line below, paste it, and press Enter. The download is about 1.5 GB and takes a minute or two. It's done when the progress bar reaches about 1.52 GB and the prompt comes back:
 
 ```bash
 HF_HOME=~/work/.hf-cache python -c "from huggingface_hub import snapshot_download; snapshot_download('Qwen/Qwen3-0.6B', local_dir='Qwen3-0.6B')"
 ```
 
-A warning about "unauthenticated requests" or HF_TOKEN is fine to ignore.
+Keep the `HF_HOME=~/work/.hf-cache` part at the start: the default download cache in your home directory is read-only on this server, and without it the download stops with "Permission denied". A warning about "unauthenticated requests" or HF_TOKEN is fine to ignore.
 
-12. Run `ls -lh Qwen3-0.6B` again. `model.safetensors` should now be about 1.5 GB.
+9. Check the download:
+
+```bash
+ls -lh Qwen3-0.6B
+```
+
+You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`. `model.safetensors` should be about **1.5 GB** and `tokenizer.json` about **11 MB**. If they're still only a few hundred bytes, run step 8 again and check that you copied the whole line.
