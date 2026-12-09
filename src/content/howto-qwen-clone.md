@@ -33,16 +33,11 @@ You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`,
 pip install huggingface_hub
 ```
 
-10. Tell Hugging Face to keep its cache in your work folder. The default cache folder in your home directory is read-only on this server, so the download fails with "Permission denied" without this. Run it in each new terminal before downloading:
+10. Make sure you're in the folder that **holds** Qwen3-0.6B, not inside it. If your prompt ends in `Qwen3-0.6B$`, run `cd ..` first.
+11. Download the real files. This replaces the placeholder and can take a few minutes. The command starts with `HF_HOME=~/work/.hf-cache` because the default cache folder in your home directory is read-only on this server: without it the download stops with "Permission denied". Copy the whole line:
 
 ```bash
-export HF_HOME=~/work/.hf-cache
-```
-
-11. Make sure you're in the folder that **holds** Qwen3-0.6B, not inside it. If your prompt ends in `Qwen3-0.6B$`, run `cd ..` first. Then download the real files. This replaces the placeholder and can take a few minutes:
-
-```bash
-python -c "from huggingface_hub import snapshot_download; snapshot_download('Qwen/Qwen3-0.6B', local_dir='Qwen3-0.6B')"
+HF_HOME=~/work/.hf-cache python -c "from huggingface_hub import snapshot_download; snapshot_download('Qwen/Qwen3-0.6B', local_dir='Qwen3-0.6B')"
 ```
 
 A warning about "unauthenticated requests" or HF_TOKEN is fine to ignore.
