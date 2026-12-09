@@ -106,8 +106,8 @@ function HostedDecks() {
                   <FileIcon kind={fileKind('', m.file)} />
                   <span className="type">{m.kind}</span>
                 </div>
-                <h3><a href={href}>{m.title}</a></h3>
-                <p className="file-meta">{t('materials.pdfSlides', { n: m.pages })}</p>
+                <h3><a href={href} download={m.file.endsWith('.pdf') ? undefined : ''}>{m.title}</a></h3>
+                <p className="file-meta">{m.meta || t('materials.pdfSlides', { n: m.pages })}</p>
                 <Share url={new URL(href, window.location.origin).href} title={m.title} />
               </article>
             );

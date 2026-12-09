@@ -1,5 +1,5 @@
 {
-  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it.",
+  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it. A file card can have 'meta' in place of 'pages' (e.g. for a notebook).",
   "decks": [
     {
       "day": 1,
@@ -104,6 +104,15 @@
         "Tuesday_Workshop_Student_Handout.md",
         "Tuesday_Coding_Assistant_Challenge_Prompts.md"
       ]
+    },
+    {
+      "day": 2,
+      "title": "Tuesday workshop notebook",
+      "kind": "Notebook",
+      "file": "materials/day2/d2-tuesday-workshop-handout.ipynb",
+      "meta": "The handout as a Jupyter notebook, with the starter cells ready to run",
+      "session": "D2-S2",
+      "source": "Tuesday_Workshop_Student_Handout.ipynb"
     },
     {
       "day": 2,
