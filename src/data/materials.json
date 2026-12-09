@@ -1,5 +1,5 @@
 {
-  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it. A file card can have 'meta' in place of 'pages' (e.g. for a notebook). A link card can have 'howto' ({id, label}) for a button that opens steps from src/content/howto-<id>.md (listed in Materials.jsx).",
+  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it. A file card can have 'meta' in place of 'pages' (e.g. for a notebook). A link card can have 'howto' ({id, label}) for a button that opens steps from src/content/howto-<id>.md (listed in Materials.jsx). A link card can set 'icon' to a file kind (e.g. 'slides') instead of the web-tool icon.",
   "decks": [
     {
       "day": 1,
@@ -166,7 +166,8 @@
       "kind": "Google Slides",
       "url": "https://docs.google.com/presentation/d/19ZsJ7Id2qeppBw7Pn4xr-hIDkpfX2ixFANOus3BtMXU/edit?slide=id.p10#slide=id.p10",
       "meta": "Pitch your capstone idea in one minute and recruit a team. The link opens at “Add your project slide”: duplicate the blank template, move your copy to the end, and fill it in. One slide per idea, and don't edit anyone else's slide.",
-      "source": "Capstone Hackathon – Project Pitches"
+      "source": "Capstone Hackathon – Project Pitches",
+      "icon": "slides"
     },
     {
       "day": 3,

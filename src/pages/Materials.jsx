@@ -95,7 +95,7 @@ function HostedDecks() {
               return (
                 <article key={m.url} className="card file-card" lang="en">
                   <div className="file-head">
-                    <FileIcon kind="link" />
+                    <FileIcon kind={m.icon || 'link'} />
                     <span className="type">{m.kind}</span>
                   </div>
                   <h3><a href={m.url}>{m.title}</a></h3>
