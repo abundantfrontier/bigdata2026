@@ -17,7 +17,7 @@ export function fileKind(mimeType = '', name = '') {
 }
 
 const COLORS = {
-  pdf: '#F07167', slides: '#F0A43A', doc: '#3BB4E5', sheet: '#06AF6E', notebook: '#F37726',
+  pdf: '#F07167', slides: '#F0A43A', doc: '#3BB4E5', sheet: '#06AF6E', notebook: '#F37726', form: '#7248B9',
   video: '#B57EDC', image: '#B57EDC', archive: '#A7B3C2', link: '#06AF6E', folder: '#A7B3C2', file: '#A7B3C2',
 };
 
@@ -32,6 +32,8 @@ function Glyph({ kind }) {
       return <path d="M7 11h10M7 14h10M7 17h6" stroke="currentColor" strokeWidth="1.6" fill="none" />;
     case 'notebook':
       return <><circle cx="12" cy="14.5" r="3.2" fill="none" stroke="currentColor" strokeWidth="1.6" /><path d="M8 10.5c2.5-1.6 5.5-1.6 8 0M8 18.5c2.5 1.6 5.5 1.6 8 0" stroke="currentColor" strokeWidth="1.2" fill="none" /></>;
+    case 'form':
+      return <><circle cx="8.3" cy="11.5" r="0.9" fill="currentColor" /><circle cx="8.3" cy="14.8" r="0.9" fill="currentColor" /><circle cx="8.3" cy="18.1" r="0.9" fill="currentColor" /><path d="M10.5 11.5h6M10.5 14.8h6M10.5 18.1h6" stroke="currentColor" strokeWidth="1.5" fill="none" /></>;
     case 'video':
       return <path d="M10 10.5v8l6.5-4z" fill="currentColor" />;
     case 'image':

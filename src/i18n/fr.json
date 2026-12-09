@@ -106,6 +106,7 @@
         "doc": "Document",
         "sheet": "Tableur",
         "notebook": "Notebook",
+        "form": "Formulaire",
         "video": "Vidéo",
         "image": "Image",
         "archive": "ZIP",

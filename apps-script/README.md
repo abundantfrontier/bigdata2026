@@ -52,6 +52,14 @@ Plan on about 15 minutes.
 4. Answers go to a new tab in this Sheet.
 5. Each run makes a **new** form. When the questions change, update `survey.json`, push, wait for the site to deploy, and run it again.
 
+## 4b. Create the Google Form for hackathon deliverables
+
+1. Paste the latest `Code.gs` into the editor and click **Save**.
+2. Choose **`createDeliverablesForm`** in the function menu and click **Run**.
+3. Send the **Respond link** to Claude, or put it in `src/data/survey.json` → `forms.deliverables.googleFormUrl`. The Survey page and Friday's materials show the form once that link is set.
+4. As in section 4, open the edit link → **Settings → Responses** and make sure **"Restrict to users in Omnibond and its trusted organizations"** is **off**.
+5. Answers go to a new tab in this Sheet. They include names and emails, so don't share the Sheet.
+
 ## 5. Deploy the web app
 
 1. Click **Deploy → New deployment**.

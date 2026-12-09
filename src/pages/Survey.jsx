@@ -5,6 +5,8 @@ import event from '../data/event.json';
 import { getStatus } from '../lib/time';
 import { useI18n } from '../i18n';
 import QrButton from '../components/QrDialog';
+import Share from '../components/Share';
+import FileIcon from '../components/FileIcon';
 
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
@@ -86,15 +88,19 @@ function FormPicker() {
       <p>{tc('survey.notice', survey.notice)}</p>
       <div className="grid">
         {Object.entries(survey.forms).map(([key, f]) => {
+          // A Google-Form-only entry stays hidden until its form link is set.
+          if (!f.googleFormUrl && !f.questions?.length) return null;
           const title = tc(`survey.forms.${key}.title`, f.title);
           return (
             <article key={key} className="card survey-card">
+              {f.icon && <div className="file-head"><FileIcon kind={f.icon} /></div>}
               <h3>{title}</h3>
               <p>{tc(`survey.forms.${key}.intro`, f.intro)}</p>
               <div className="btn-row">
-                <Link className="btn primary" to={`/survey?form=${key}`}>{t('survey.take')}</Link>
+                <Link className="btn primary" to={`/survey?form=${key}`}>{f.button || t('survey.take')}</Link>
                 <QrButton form={key} title={title} />
               </div>
+              {f.icon && <Share url={`${event.siteUrl}#/survey?form=${key}`} title={title} />}
             </article>
           );
         })}

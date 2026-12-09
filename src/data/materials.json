@@ -1,5 +1,5 @@
 {
-  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it. A file card can have 'meta' in place of 'pages' (e.g. for a notebook). A link card can have 'howto' ({id, label}) for a button that opens steps from src/content/howto-<id>.md (listed in Materials.jsx). A link card can set 'icon' to a file kind (e.g. 'slides') instead of the web-tool icon.",
+  "note": "Slide decks hosted on this site. Put PDFs in public/materials/day<N>/ and add one entry per deck. 'session' (optional) links a deck to a schedule session id. Decks are listed in this order. 'source' is the deck's file name in the shared Drive folder (without extension), or a list of names for older versions; Drive files with those names, and anything in a Drive folder named 'old', are not listed again. A deck can instead have 'page' (a site route, e.g. prompts/1) and kind 'handout' for a handout shown as a page. A card can instead have 'url' for an outside web tool, with 'meta' describing it. A file card can have 'meta' in place of 'pages' (e.g. for a notebook). A link card can have 'howto' ({id, label}) for a button that opens steps from src/content/howto-<id>.md (listed in Materials.jsx). A link card can set 'icon' to a file kind (e.g. 'slides') instead of the web-tool icon. A card can instead have 'form' (a key in survey.json forms) for a form with QR and share buttons; it stays hidden until that form has a link.",
   "decks": [
     {
       "day": 1,
@@ -246,6 +246,14 @@
       "url": "https://abundantfrontier.github.io/finetuningconversations/",
       "session": "D4-S2",
       "meta": "Load your dataset to count its conversations and see whether it's enough for your model size and hardware, with an estimated training time. Runs in your browser; your data isn't uploaded."
+    },
+    {
+      "day": 5,
+      "title": "Hackathon deliverables form",
+      "kind": "Google Form",
+      "icon": "form",
+      "form": "deliverables",
+      "meta": "One submission per team: your project question, your Hugging Face model and GitHub repository links, and each member's name, email, GitHub, Hugging Face and LinkedIn."
     }
   ]
 }

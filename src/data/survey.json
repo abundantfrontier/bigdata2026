@@ -1,5 +1,5 @@
 {
-  "note": "Question types: single, multi, scale (1-5), text. text: maxLength (default 140); 'long': true makes a paragraph box. single/multi: 'allowOther': true adds an 'Other' choice with a text box (Google Form only). 'draft: true' marks questions that are not final. A form with 'googleFormUrl' set sends people to that Google Form instead of the built-in survey. Build the Google Form with createPreSurveyForm() in apps-script/Code.gs.",
+  "note": "Question types: single, multi, scale (1-5), text. text: maxLength (default 140); 'long': true makes a paragraph box. single/multi: 'allowOther': true adds an 'Other' choice with a text box (Google Form only). 'draft: true' marks questions that are not final. A form with 'googleFormUrl' set sends people to that Google Form instead of the built-in survey. Build the Google Form with createPreSurveyForm() in apps-script/Code.gs. A form with no questions and no googleFormUrl yet is hidden. 'button' changes the picker's button text, and 'icon' shows a file icon on its card. The deliverables form is built by createDeliverablesForm() in Code.gs.",
   "notice": "Your answers are anonymous. We may show combined results on the screen.",
   "scaleLabels": {
     "1": "Not at all",
@@ -136,6 +136,15 @@
           ]
         }
       ]
+    },
+    "deliverables": {
+      "title": "Hackathon deliverables",
+      "intro": "One submission per team, by Friday's presentations: your project question, your Hugging Face model, your GitHub repository, and your team members.",
+      "formIntro": "Costa Rica Big Data School 2026 · Capstone hackathon.\n\nOne person submits for the whole team. You can edit your answers later with the link shown after you submit.\n\nWe collect names, emails and profile links so the organizers can follow up on your project. They are not shared publicly.",
+      "button": "Submit deliverables",
+      "icon": "form",
+      "googleFormUrl": "",
+      "questions": []
     }
   }
 }

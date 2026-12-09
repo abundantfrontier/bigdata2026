@@ -8,6 +8,8 @@ import { useI18n } from '../i18n';
 import { formatWeekday } from '../lib/time';
 import FileIcon, { fileKind } from '../components/FileIcon';
 import Share from '../components/Share';
+import QrButton from '../components/QrDialog';
+import survey from '../data/survey.json';
 import { Blocks, parse } from '../components/Markdown';
 import qwenClone from '../content/howto-qwen-clone.md?raw';
 
@@ -88,6 +90,24 @@ function HostedDecks() {
                   <h3 lang="en"><Link to={`/${m.page}`}>{m.title}</Link></h3>
                   {m.meta ? <p className="file-meta" lang="en">{m.meta}</p> : <p className="file-meta">{t('materials.handoutMeta')}</p>}
                   <Share url={`${window.location.origin}${window.location.pathname}#/${m.page}`} title={m.title} />
+                </article>
+              );
+            }
+            if (m.form) {
+              // A survey-page form (e.g. a Google Form). Links go through #/survey?form=… so they keep working if the form is replaced.
+              const f = survey.forms[m.form];
+              if (!f || (!f.googleFormUrl && !f.questions?.length)) return null;
+              const url = `${event.siteUrl}#/survey?form=${m.form}`;
+              return (
+                <article key={m.form} className="card file-card" lang="en">
+                  <div className="file-head">
+                    <FileIcon kind={m.icon || 'form'} />
+                    <span className="type">{m.kind}</span>
+                  </div>
+                  <h3><Link to={`/survey?form=${m.form}`}>{m.title}</Link></h3>
+                  {m.meta && <p className="file-meta">{m.meta}</p>}
+                  <div className="btn-row"><QrButton form={m.form} title={m.title} /></div>
+                  <Share url={url} title={m.title} />
                 </article>
               );
             }

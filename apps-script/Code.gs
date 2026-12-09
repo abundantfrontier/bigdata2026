@@ -359,6 +359,63 @@ function createGoogleForm_(formKey) {
 }
 
 /**
+ * Creates the Google Form that hackathon teams use to hand in their
+ * deliverables: project question, Hugging Face model, GitHub repo, and up to
+ * five team members. Title and intro come from survey.json
+ * (forms.deliverables). Responses go to a new tab in this Sheet; they include
+ * names and emails, so keep the Sheet private. Each run makes a NEW form. Put
+ * the "Respond" link in survey.json (forms.deliverables.googleFormUrl).
+ */
+function createDeliverablesForm() {
+  CacheService.getScriptCache().remove('survey');
+  var def = getSurvey_().forms.deliverables || {};
+  var form = FormApp.create('CRBDS 2026 · ' + (def.title || 'Hackathon deliverables'));
+  form.setDescription(def.formIntro || def.intro || '');
+  form.setCollectEmail(false);
+  form.setAllowResponseEdits(true);
+  form.setShowLinkToRespondAgain(false);
+  form.setConfirmationMessage('Thank you! Your team\'s deliverables were saved. Use "Edit your response" if a link changes.');
+  try { form.setRequireLogin(false); } catch (e) { console.warn('Could not turn off "Restrict to users in your organization": ' + e); }
+
+  var url = function (pattern, msg) {
+    return FormApp.createTextValidation().setHelpText(msg).requireTextMatchesPattern(pattern).build();
+  };
+
+  form.addSectionHeaderItem().setTitle('Project');
+  form.addParagraphTextItem().setTitle('Project question')
+    .setHelpText('The question your fine-tuned model answers, as on your pitch slide.')
+    .setRequired(true);
+  form.addTextItem().setTitle('Project Hugging Face model URL')
+    .setHelpText('For example https://huggingface.co/your-username/your-model')
+    .setValidation(url('https://huggingface\\.co/\\S+', 'Enter the full model link, starting with https://huggingface.co/'))
+    .setRequired(true);
+  form.addTextItem().setTitle('Project GitHub repository URL')
+    .setHelpText('For example https://github.com/your-username/your-repo')
+    .setValidation(url('https://github\\.com/\\S+', 'Enter the full repository link, starting with https://github.com/'))
+    .setRequired(true);
+
+  for (var n = 1; n <= 5; n++) {
+    var first = n === 1;
+    form.addSectionHeaderItem().setTitle('Team member ' + n)
+      .setHelpText(first ? 'Required. Fill in one section per team member.' : 'Optional. Leave blank if your team has fewer than ' + n + ' members.');
+    form.addTextItem().setTitle('Member ' + n + ': name').setRequired(first);
+    form.addTextItem().setTitle('Member ' + n + ': email')
+      .setValidation(FormApp.createTextValidation().setHelpText('Enter a valid email address.').requireTextIsEmail().build())
+      .setRequired(first);
+    form.addTextItem().setTitle('Member ' + n + ': GitHub username').setHelpText('Only the username, not the full link.');
+    form.addTextItem().setTitle('Member ' + n + ': Hugging Face username').setHelpText('Only the username, not the full link.');
+    form.addTextItem().setTitle('Member ' + n + ': LinkedIn profile URL')
+      .setHelpText('Optional. For example https://www.linkedin.com/in/your-name')
+      .setValidation(url('https://([a-z]+\\.)?linkedin\\.com/\\S+', 'Enter the full profile link, starting with https://www.linkedin.com/'));
+  }
+
+  form.setDestination(FormApp.DestinationType.SPREADSHEET, SpreadsheetApp.getActiveSpreadsheet().getId());
+  console.log('Respond link (put in survey.json forms.deliverables.googleFormUrl): ' + form.getPublishedUrl());
+  console.log('Edit link: ' + form.getEditUrl());
+  return form.getPublishedUrl();
+}
+
+/**
  * Fallback if students cannot open shared-drive files: saves a PDF copy of every
  * Google Slides / Docs deck in FOLDER_ID into PDF_FOLDER_ID (share that folder
  * "Anyone with the link can view"). Run by hand or with a time-driven trigger.

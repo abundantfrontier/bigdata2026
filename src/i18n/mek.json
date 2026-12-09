@@ -110,6 +110,7 @@
         "doc": "Document",
         "sheet": "Spreadsheet",
         "notebook": "Notebook",
+        "form": "Form",
         "video": "Video",
         "image": "Picture",
         "archive": "ZIP",
