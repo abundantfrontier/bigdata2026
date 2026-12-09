@@ -171,6 +171,14 @@
     },
     {
       "day": 3,
+      "title": "Capstone hackathon: project pitches (PDF)",
+      "kind": "Slides",
+      "pages": 23,
+      "file": "materials/day3/d3-capstone-pitches.pdf",
+      "source": "Capstone Hackathon – Project Pitches"
+    },
+    {
+      "day": 3,
       "title": "Hugging Face",
       "kind": "Model hub",
       "url": "https://huggingface.co/",
