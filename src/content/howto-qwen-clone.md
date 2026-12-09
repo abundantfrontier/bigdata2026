@@ -13,9 +13,7 @@ cd ~/work
 git clone https://huggingface.co/Qwen/Qwen3-0.6B
 ```
 
-6. Wait until the prompt comes back. A **Qwen3-0.6B** folder appears in the file browser. Click the refresh button above the file browser if you don't see it. It should look like this (select the picture to see it full size):
-
-![A JupyterLab terminal after running git clone https://huggingface.co/Qwen/Qwen3-0.6B. The output ends with Resolving deltas: 100%, done. The file browser on the left shows the new Qwen3-0.6B folder, and ls inside it lists config.json, generation_config.json, LICENSE, merges.txt, model.safetensors, README.md, tokenizer_config.json, tokenizer.json and vocab.json.](materials/day3/qwen-clone-terminal.png)
+6. Wait until the prompt comes back. A **Qwen3-0.6B** folder appears in the file browser. Click the refresh button above the file browser if you don't see it.
 
 The clone is quick because it doesn't include the large files yet. On this server, `git clone` saves small placeholders for `model.safetensors` (the model's weights) and `tokenizer.json`. Steps 7 to 9 download the real files.
 
@@ -40,3 +38,7 @@ ls -lh Qwen3-0.6B
 ```
 
 You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`. `model.safetensors` should be about **1.5 GB** and `tokenizer.json` about **11 MB**. If they're still only a few hundred bytes, run step 8 again and check that you copied the whole line.
+
+The whole process should look like this (select the picture to see it full size):
+
+![A JupyterLab terminal in the work/bigdata folder. It runs git clone https://huggingface.co/Qwen/Qwen3-0.6B, then the HF_HOME download command, which ends with Reconstruction complete: 100%, 1.52GB / 1.52GB. Then ls -lh Qwen3-0.6B shows a total of 1.5G, with model.safetensors at 1.5G and tokenizer.json at 11M. The file browser on the left shows the Qwen3-0.6B folder.](materials/day3/qwen-download-terminal.png)
