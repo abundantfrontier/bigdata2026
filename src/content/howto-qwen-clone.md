@@ -39,6 +39,6 @@ ls -lh Qwen3-0.6B
 
 You should see `config.json`, `generation_config.json`, `LICENSE`, `merges.txt`, `model.safetensors`, `README.md`, `tokenizer_config.json`, `tokenizer.json` and `vocab.json`. `model.safetensors` should be about **1.5 GB** and `tokenizer.json` about **11 MB**. If they're still only a few hundred bytes, run step 8 again and check that you copied the whole line.
 
-The whole process should look like this (select the picture to see it full size):
+The whole process should look like this (select the picture to see it full size). The picture skips step 7 because `huggingface_hub` was already installed on that account. You still need to run step 7 once: it stays installed for your account after that.
 
 ![A JupyterLab terminal in the work/bigdata folder. It runs git clone https://huggingface.co/Qwen/Qwen3-0.6B, then the HF_HOME download command, which ends with Reconstruction complete: 100%, 1.52GB / 1.52GB. Then ls -lh Qwen3-0.6B shows a total of 1.5G, with model.safetensors at 1.5G and tokenizer.json at 11M. The file browser on the left shows the Qwen3-0.6B folder.](materials/day3/qwen-download-terminal.png)
