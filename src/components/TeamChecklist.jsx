@@ -35,6 +35,16 @@ function useDone() {
   return [done, save];
 }
 
+const LINKS = { GitHub: 'https://github.com/', 'Hugging Face': 'https://huggingface.co/' };
+const LINK_RE = new RegExp(`(${Object.keys(LINKS).join('|')})`, 'g');
+
+/** Text with "GitHub" and "Hugging Face" turned into links. */
+function Linked({ text }) {
+  return text.split(LINK_RE).map((part, i) => (LINKS[part]
+    ? <a key={i} href={LINKS[part]} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()}>{part}</a>
+    : part));
+}
+
 function Item({ item, done, set }) {
   const ids = leaves(item);
   const n = ids.filter((id) => done[id]).length;
@@ -47,8 +57,8 @@ function Item({ item, done, set }) {
         <input ref={ref} type="checkbox" checked={checked}
           onChange={(e) => set(Object.fromEntries(ids.map((id) => [id, e.target.checked])))} />
         <span>
-          <span className="tc-title">{item.title}</span>
-          {item.desc && <span className="tc-desc">{item.desc}</span>}
+          <span className="tc-title"><Linked text={item.title} /></span>
+          {item.desc && <span className="tc-desc"><Linked text={item.desc} /></span>}
         </span>
       </label>
       {item.children && (
