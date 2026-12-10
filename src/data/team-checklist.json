@@ -96,7 +96,7 @@
     {
       "id": "slides",
       "title": "Presentation slide deck",
-      "desc": "The deck for Friday's presentation.",
+      "desc": "The deck for Friday's presentation: 7 minutes to present, then 3 minutes for questions.",
       "children": [
         {
           "id": "slides-team",
@@ -131,7 +131,7 @@
         {
           "id": "slides-demo",
           "title": "Live demo of the model",
-          "desc": "Plan a short demo: a few questions that show what the model does well."
+          "desc": "Plan a short demo that fits in your 7 minutes: a few questions that show what the model does well."
         }
       ]
     },
@@ -169,8 +169,8 @@
     },
     {
       "id": "practice",
-      "title": "Practice the presentation",
-      "desc": "Run through it as a team and keep to the time limit.",
+      "title": "Practice the presentation (7 minutes + 3 minutes for questions)",
+      "desc": "Each team has 7 minutes to present, followed by 3 minutes for questions. Run through it as a team and time it, live demo included.",
       "children": [
         {
           "id": "practice-recording",
@@ -180,12 +180,12 @@
         {
           "id": "practice-1",
           "title": "First practice",
-          "desc": "A full run-through with the slides and demo."
+          "desc": "A full, timed run-through with the slides and demo."
         },
         {
           "id": "practice-2",
           "title": "Second practice",
-          "desc": "Run through again after fixing what didn't work the first time."
+          "desc": "Run through again after fixing what didn't work the first time, and make sure you finish within 7 minutes."
         }
       ]
     },
