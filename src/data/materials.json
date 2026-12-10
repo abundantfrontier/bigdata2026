@@ -275,6 +275,14 @@
     },
     {
       "day": 4,
+      "title": "ChatGPT account form",
+      "kind": "Google Form",
+      "icon": "form",
+      "form": "chatgpt",
+      "meta": "Send your full name and your ChatGPT account email so you can be invited to the Capstone Club. Do this before you sign in there."
+    },
+    {
+      "day": 4,
       "title": "Capstone Club: join a project",
       "kind": "Web app",
       "icon": "link",

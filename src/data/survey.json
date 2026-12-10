@@ -137,6 +137,14 @@
         }
       ]
     },
+    "chatgpt": {
+      "title": "ChatGPT account for the Capstone Club",
+      "intro": "Give your full name and the email address of your ChatGPT account so the organizers can invite you to the Capstone Club, where you choose a project to join.",
+      "button": "Send my ChatGPT email",
+      "icon": "form",
+      "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdeio7s1Am9mqWwwwavtuEBieiGsn6VBEYlm1TaTqqdT6wFUQ/viewform",
+      "questions": []
+    },
     "deliverables": {
       "title": "Hackathon deliverables",
       "intro": "One submission per team, by Friday's presentations: your project question, your Hugging Face model, your GitHub repository, and your team members.",
