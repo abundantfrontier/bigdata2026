@@ -5,6 +5,7 @@ import event from '../data/event.json';
 import { getStatus } from '../lib/time';
 import { useI18n } from '../i18n';
 import QrButton from '../components/QrDialog';
+import TeamChecklistCard from '../components/TeamChecklist';
 import Share from '../components/Share';
 import FileIcon from '../components/FileIcon';
 
@@ -104,6 +105,7 @@ function FormPicker() {
             </article>
           );
         })}
+        <TeamChecklistCard />
       </div>
     </>
   );

@@ -298,6 +298,12 @@
       "icon": "form",
       "form": "deliverables",
       "meta": "One submission per team: your project question, your Hugging Face model and GitHub repository links, and each member's name, email, GitHub, Hugging Face and LinkedIn."
+    },
+    {
+      "day": 5,
+      "title": "Deliverables and team checklist",
+      "checklist": true,
+      "source": "Big Data School 2026 Deliverables and Team Check list"
     }
   ]
 }

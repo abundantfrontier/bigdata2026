@@ -14,6 +14,7 @@ import About from './pages/About';
 import Qr from './pages/Qr';
 import Prompts from './pages/Prompts';
 import Doc from './pages/Doc';
+import { ChecklistPage } from './components/TeamChecklist';
 import { I18nProvider, useI18n } from './i18n';
 
 function ScrollToTop() {
@@ -44,6 +45,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="about" element={<About />} />
           <Route path="prompts/:day" element={<Prompts />} />
           <Route path="docs/:slug" element={<Doc />} />
+          <Route path="checklist" element={<ChecklistPage />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

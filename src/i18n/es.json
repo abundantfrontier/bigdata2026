@@ -171,6 +171,12 @@
       "fullScreen": "Pantalla completa",
       "close": "Cerrar"
     },
+    "checklist": {
+      "kind": "Lista de verificación",
+      "open": "Mostrar la lista",
+      "progress": "{done} de {total} listos",
+      "clear": "Borrar todas las marcas"
+    },
     "qr": {
       "scanToOpen": "Escanea para abrir",
       "making": "Creando el código QR…",

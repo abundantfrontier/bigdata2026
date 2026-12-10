@@ -9,6 +9,7 @@ import { formatWeekday } from '../lib/time';
 import FileIcon, { fileKind } from '../components/FileIcon';
 import Share from '../components/Share';
 import QrButton from '../components/QrDialog';
+import TeamChecklistCard from '../components/TeamChecklist';
 import survey from '../data/survey.json';
 import { Blocks, parse } from '../components/Markdown';
 import qwenClone from '../content/howto-qwen-clone.md?raw';
@@ -80,6 +81,7 @@ function HostedDecks() {
         </div>
         <div className="grid">
           {decks.map((m) => {
+            if (m.checklist) return <TeamChecklistCard key="checklist" />;
             if (m.page) {
               return (
                 <article key={m.page} className="card file-card">

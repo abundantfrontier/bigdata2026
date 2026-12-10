@@ -175,6 +175,12 @@
       "fullScreen": "Full screen",
       "close": "Close"
     },
+    "checklist": {
+      "kind": "Checklist",
+      "open": "Show di checklist",
+      "progress": "{done} outa {total} done",
+      "clear": "Clear all di check dem"
+    },
     "qr": {
       "scanToOpen": "Scan fi open",
       "making": "A mek di QR code…",

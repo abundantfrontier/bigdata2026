@@ -172,6 +172,12 @@
       "fullScreen": "Full screen",
       "close": "Close"
     },
+    "checklist": {
+      "kind": "Checklist",
+      "open": "Show the checklist",
+      "progress": "{done} of {total} done",
+      "clear": "Clear all checks"
+    },
     "qr": {
       "scanToOpen": "Scan to open",
       "making": "Making QR code…",

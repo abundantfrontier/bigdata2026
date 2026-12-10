@@ -171,6 +171,12 @@
       "fullScreen": "Tela cheia",
       "close": "Fechar"
     },
+    "checklist": {
+      "kind": "Lista de verificação",
+      "open": "Mostrar a lista",
+      "progress": "{done} de {total} concluídos",
+      "clear": "Desmarcar tudo"
+    },
     "qr": {
       "scanToOpen": "Escaneie para abrir",
       "making": "Gerando o código QR…",
