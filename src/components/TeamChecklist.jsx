@@ -146,3 +146,21 @@ export function ChecklistPage() {
     </>
   );
 }
+
+/** A banner that points to the checklist page, with the reader's progress. */
+export function ChecklistBanner() {
+  const { t } = useI18n();
+  const [done] = useDone();
+  const count = ALL.filter((id) => done[id]).length;
+  return (
+    <aside className="checklist-banner" lang="en" aria-labelledby="checklist-banner-h">
+      <div className="checklist-banner-text">
+        <span className="due-tag">{t('checklist.bannerDue')}</span>
+        <h2 id="checklist-banner-h"><Link to="/checklist">{data.title}</Link></h2>
+        <p>{t('checklist.bannerText')}</p>
+        <Progress count={count} />
+      </div>
+      <Link className="btn primary checklist-banner-btn" to="/checklist">{t('checklist.bannerButton')}</Link>
+    </aside>
+  );
+}

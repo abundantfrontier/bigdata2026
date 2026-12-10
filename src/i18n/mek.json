@@ -215,7 +215,10 @@
       "kind": "Checklist",
       "open": "Show di checklist",
       "progress": "{done} outa {total} done",
-      "clear": "Clear all di check dem"
+      "clear": "Clear all di check dem",
+      "bannerDue": "Due Friday",
+      "bannerText": "Everyting yuh team need fi Friday presentation, from di role dem to di deliverables form. Check dem off as yuh go.",
+      "bannerButton": "Open di checklist"
     },
     "qr": {
       "scanToOpen": "Scan fi open",

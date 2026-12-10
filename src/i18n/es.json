@@ -211,7 +211,10 @@
       "kind": "Lista de verificación",
       "open": "Mostrar la lista",
       "progress": "{done} de {total} listos",
-      "clear": "Borrar todas las marcas"
+      "clear": "Borrar todas las marcas",
+      "bannerDue": "Para el viernes",
+      "bannerText": "Todo lo que tu equipo necesita para las presentaciones del viernes, desde los roles hasta el formulario de entregables. Marca cada elemento al terminarlo.",
+      "bannerButton": "Abrir la lista"
     },
     "qr": {
       "scanToOpen": "Escanea para abrir",

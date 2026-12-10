@@ -212,7 +212,10 @@
       "kind": "Checklist",
       "open": "Show the checklist",
       "progress": "{done} of {total} done",
-      "clear": "Clear all checks"
+      "clear": "Clear all checks",
+      "bannerDue": "Due Friday",
+      "bannerText": "Everything your team needs for Friday's presentations, from roles to the deliverables form. Check items off as you go.",
+      "bannerButton": "Open the checklist"
     },
     "qr": {
       "scanToOpen": "Scan to open",

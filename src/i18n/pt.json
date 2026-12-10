@@ -211,7 +211,10 @@
       "kind": "Lista de verificação",
       "open": "Mostrar a lista",
       "progress": "{done} de {total} concluídos",
-      "clear": "Desmarcar tudo"
+      "clear": "Desmarcar tudo",
+      "bannerDue": "Prazo: sexta-feira",
+      "bannerText": "Tudo o que sua equipe precisa para as apresentações de sexta, dos papéis ao formulário de entregas. Marque cada item ao terminar.",
+      "bannerButton": "Abrir a lista"
     },
     "qr": {
       "scanToOpen": "Escaneie para abrir",

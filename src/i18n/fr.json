@@ -211,7 +211,10 @@
       "kind": "Liste de contrôle",
       "open": "Afficher la liste",
       "progress": "{done} sur {total} terminés",
-      "clear": "Tout décocher"
+      "clear": "Tout décocher",
+      "bannerDue": "Pour vendredi",
+      "bannerText": "Tout ce dont votre équipe a besoin pour les présentations de vendredi, des rôles au formulaire des livrables. Cochez au fur et à mesure.",
+      "bannerButton": "Ouvrir la liste"
     },
     "qr": {
       "scanToOpen": "Scannez pour ouvrir",

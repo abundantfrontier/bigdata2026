@@ -382,3 +382,14 @@ blockquote.prompt-note { margin: 1rem 0; }
 .capstone-block .grid, .mat-day .grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .capstone-block .action-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 .mat-session.target { outline: 2px solid var(--cyan); outline-offset: 8px; border-radius: 6px; }
+
+/* Materials: checklist banner above the Capstone section */
+.checklist-banner { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin: 0 0 1.5rem; padding: 1.1rem 1.3rem; border: 2px solid var(--green); border-left-width: 8px; border-radius: var(--radius); background: linear-gradient(90deg, rgba(6, 175, 110, 0.22), rgba(6, 175, 110, 0.06)); }
+.checklist-banner-text { flex: 1 1 20rem; min-width: 0; }
+.checklist-banner .due-tag { display: inline-block; margin: 0 0 0.4rem; }
+.checklist-banner h2 { margin: 0 0 0.3rem; font-size: 1.4rem; }
+.checklist-banner h2 a { color: var(--white); text-decoration: none; }
+.checklist-banner h2 a:hover { text-decoration: underline; }
+.checklist-banner p { margin: 0 0 0.6rem; color: var(--white); }
+.checklist-banner .tc-progress p { margin: 0.3rem 0 0; }
+.checklist-banner-btn { flex: none; }

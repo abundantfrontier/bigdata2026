@@ -9,7 +9,7 @@ import { formatWeekday, getStatus } from '../lib/time';
 import FileIcon, { fileKind } from '../components/FileIcon';
 import Share from '../components/Share';
 import QrButton from '../components/QrDialog';
-import TeamChecklistCard from '../components/TeamChecklist';
+import TeamChecklistCard, { ChecklistBanner } from '../components/TeamChecklist';
 import survey from '../data/survey.json';
 import { Blocks, parse } from '../components/Markdown';
 import qwenClone from '../content/howto-qwen-clone.md?raw';
@@ -155,6 +155,8 @@ export default function Materials() {
 
       <div aria-live="polite" className="sr-only">{filtering ? t('materials.results', { n: decks.length + driveFiles.length }) : ''}</div>
       {nothing && <p className="mat-empty">{t('materials.noMatches')} <button type="button" className="share-btn" onClick={() => { setQ(''); setType(''); }}>{t('materials.clearFilters')}</button></p>}
+
+      {!filtering && <ChecklistBanner />}
 
       {(actions.length > 0 || refs.length > 0) && (
         <section id="capstone" className="capstone-block" aria-labelledby="capstone-h">
