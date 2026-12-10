@@ -10,6 +10,7 @@ const NAV = [
   ['/schedule', 'schedule'],
   ['/get-ready', 'getReady'],
   ['/materials', 'materials'],
+  ['/projects', 'projects'],
   ['/survey', 'survey'],
   ['/people', 'people'],
   ['/about', 'about'],

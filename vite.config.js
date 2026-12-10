@@ -87,7 +87,62 @@ function shareTags() {
   };
 }
 
+// One small static page per capstone project at <site>/projects/<id>/, so a
+// shared link gets that project's own preview (title, description, artwork).
+// The page forwards visitors to the project's section, #/projects/<id>.
+function projectPages() {
+  const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  return {
+    name: 'project-pages',
+    generateBundle() {
+      const read = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), 'utf8'));
+      const e = read('./src/data/event.json');
+      const data = read('./src/data/projects.json');
+      for (const p of data.projects) {
+        const url = `${e.siteUrl}projects/${p.id}/`;
+        const target = `${e.siteUrl}#/projects/${p.id}`;
+        const img = `${e.siteUrl}projects/${p.assets}/social-preview.jpg`;
+        const title = `${p.shortTitle} · Capstone Hackathon · ${data.subtitle}`;
+        const desc = `${p.question} ${p.summary}`;
+        const m = (a, k, v) => `<meta ${a}="${k}" content="${esc(v)}">`;
+        const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+${m('name', 'description', desc)}
+<link rel="canonical" href="${esc(url)}">
+${m('property', 'og:type', 'article')}
+${m('property', 'og:site_name', e.name)}
+${m('property', 'og:title', title)}
+${m('property', 'og:description', desc)}
+${m('property', 'og:url', url)}
+${m('property', 'og:image', img)}
+${m('property', 'og:image:width', '1200')}
+${m('property', 'og:image:height', '630')}
+${m('property', 'og:image:alt', p.artworkAlt)}
+${m('name', 'twitter:card', 'summary_large_image')}
+${m('name', 'twitter:title', title)}
+${m('name', 'twitter:description', desc)}
+${m('name', 'twitter:image', img)}
+<meta http-equiv="refresh" content="0; url=${esc(target)}">
+<link rel="icon" href="${esc(e.siteUrl)}favicon.ico">
+<style>body{font-family:system-ui,sans-serif;background:#132B45;color:#fff;padding:2rem}a{color:#3BB4E5}</style>
+</head>
+<body>
+<p><a href="${esc(target)}">${esc(p.title)}</a> · ${esc(data.subtitle)}</p>
+<script>location.replace(${JSON.stringify(target)});</script>
+</body>
+</html>
+`;
+        this.emitFile({ type: 'asset', fileName: `projects/${p.id}/index.html`, source: html });
+      }
+    },
+  };
+}
+
 export default defineConfig({
   base: '/bigdata2026/',
-  plugins: [react(), publishSurveyJson(), shareTags()],
+  plugins: [react(), publishSurveyJson(), shareTags(), projectPages()],
 });
