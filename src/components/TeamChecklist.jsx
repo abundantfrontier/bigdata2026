@@ -108,26 +108,26 @@ function Reminder() {
 }
 
 /** A card for the Survey page and Friday's materials. */
-export default function TeamChecklistCard() {
+export default function TeamChecklistCard({ due, action, reminder = true }) {
   const { t } = useI18n();
   const [done] = useDone();
   const [open, setOpen] = useState(false);
   const count = ALL.filter((id) => done[id]).length;
   return (
-    <article className="card file-card team-checklist-card" lang="en">
+    <article className={`card file-card team-checklist-card${action ? ' action-card' : ''}`} lang="en">
       <div className="file-head">
-        <FileIcon kind="doc" />
-        <span className="type">{t('checklist.kind')}</span>
+        <FileIcon kind="doc" label={t('checklist.kind')} />
+        {due && <span className="due-tag">{due}</span>}
       </div>
       <h3><Link to="/checklist">{data.title}</Link></h3>
-      <Reminder />
+      {reminder && <Reminder />}
       <p className="file-meta">{data.intro}</p>
       {!open && <Progress count={count} />}
       <details className="howto" onToggle={(e) => setOpen(e.currentTarget.open)}>
         <summary className="share-btn">{t('checklist.open')}</summary>
         <div className="howto-body"><ChecklistItems /></div>
       </details>
-      <Share url={`${event.siteUrl}#/checklist`} title={data.title} />
+      <Share compact={action} url={`${event.siteUrl}#/checklist`} title={data.title} />
     </article>
   );
 }

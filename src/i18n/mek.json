@@ -62,7 +62,8 @@
         "team": "Team work",
         "presentation": "Presentation",
         "general": "Everybody togedda"
-      }
+      },
+      "materials": "Materials ({n})"
     },
     "getready": {
       "title": "Get ready",
@@ -85,7 +86,7 @@
     },
     "materials": {
       "title": "Di slides",
-      "caption": "Di slide dem fi every day, inna PDF. New wan dem show up yah wen wi add dem.",
+      "caption": "Slides, guide, notebook an form fi every day. Search, filter by type, or jump to a day.",
       "englishNote": "Di slide dem deh inna English.",
       "pdfSlides": "{n} slide",
       "folderEyebrow": "Share folder",
@@ -119,7 +120,42 @@
       },
       "docKind": "Guide",
       "handoutKind": "Challenge prompt dem",
-      "handoutMeta": "Prompt fi yu coding assistant fi every challenge, wid check dem"
+      "handoutMeta": "Prompt fi yu coding assistant fi every challenge, wid check dem",
+      "search": "Search di materials",
+      "filterLabel": "Filter by type",
+      "filterAll": "All",
+      "jumpTo": "Jump to",
+      "capstoneShort": "Capstone",
+      "folderShort": "Shared folder",
+      "results": "{n} result",
+      "noMatches": "Nutten match.",
+      "clearFilters": "Clear di search an filter dem",
+      "capstoneEyebrow": "Capstone hackathon",
+      "capstoneHeading": "Everyting fi yuh capstone project",
+      "actionHeading": "Ting fi do",
+      "referenceHeading": "Reference",
+      "today": "Today",
+      "count": "{n} item",
+      "moreForDay": "More fi dis day",
+      "inCapstone": "Dis day capstone materials deh inna di {link} section.",
+      "folderAll": "Everyting else inna di shared folder ({n})",
+      "openForm": "Open di form",
+      "openSlides": "Open di slides",
+      "pdfButton": "PDF · {n} slides",
+      "shareItem": "Share {title}",
+      "kinds": {
+        "slides": "Slides",
+        "guide": "Guide",
+        "notebook": "Notebook",
+        "form": "Form",
+        "link": "Link",
+        "checklist": "Checklist"
+      },
+      "groups": {
+        "pitches": "Pitch an feedback",
+        "planning": "Planning guide",
+        "tools": "Tool an link"
+      }
     },
     "people": {
       "title": "Di people dem",

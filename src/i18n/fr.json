@@ -58,7 +58,8 @@
         "team": "Travail en équipe",
         "presentation": "Présentations",
         "general": "Plénière"
-      }
+      },
+      "materials": "Documents ({n})"
     },
     "getready": {
       "title": "Se préparer",
@@ -81,7 +82,7 @@
     },
     "materials": {
       "title": "Supports",
-      "caption": "Les diapositives de chaque jour, en PDF. Les nouvelles apparaissent ici quand elles sont ajoutées.",
+      "caption": "Diapositives, guides, notebooks et formulaires de chaque jour. Recherchez, filtrez par type ou allez à un jour.",
       "englishNote": "Les diapositives sont en anglais.",
       "pdfSlides": "{n} diapositives",
       "folderEyebrow": "Dossier partagé",
@@ -115,7 +116,42 @@
       },
       "docKind": "Guide",
       "handoutKind": "Défis",
-      "handoutMeta": "Prompts pour l'assistant de programmation à chaque défi, avec résultats à vérifier"
+      "handoutMeta": "Prompts pour l'assistant de programmation à chaque défi, avec résultats à vérifier",
+      "search": "Rechercher des documents",
+      "filterLabel": "Filtrer par type",
+      "filterAll": "Tout",
+      "jumpTo": "Aller à",
+      "capstoneShort": "Projet final",
+      "folderShort": "Dossier partagé",
+      "results": "{n} résultats",
+      "noMatches": "Aucun résultat.",
+      "clearFilters": "Effacer la recherche et les filtres",
+      "capstoneEyebrow": "Hackathon du projet final",
+      "capstoneHeading": "Tout pour votre projet final",
+      "actionHeading": "À faire",
+      "referenceHeading": "Référence",
+      "today": "Aujourd'hui",
+      "count": "{n} éléments",
+      "moreForDay": "Autres documents du jour",
+      "inCapstone": "Les documents du projet final de ce jour sont dans la section {link}.",
+      "folderAll": "Tout le reste du dossier partagé ({n})",
+      "openForm": "Ouvrir le formulaire",
+      "openSlides": "Ouvrir les diapositives",
+      "pdfButton": "PDF · {n} diapositives",
+      "shareItem": "Partager {title}",
+      "kinds": {
+        "slides": "Diapositives",
+        "guide": "Guide",
+        "notebook": "Notebook",
+        "form": "Formulaire",
+        "link": "Lien",
+        "checklist": "Liste"
+      },
+      "groups": {
+        "pitches": "Propositions et retours",
+        "planning": "Guides de planification",
+        "tools": "Outils et liens"
+      }
     },
     "people": {
       "title": "Équipe",

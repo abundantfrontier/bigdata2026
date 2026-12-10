@@ -58,7 +58,8 @@
         "team": "Trabajo en equipo",
         "presentation": "Presentaciones",
         "general": "Plenaria"
-      }
+      },
+      "materials": "Materiales ({n})"
     },
     "getready": {
       "title": "Prepárate",
@@ -81,7 +82,7 @@
     },
     "materials": {
       "title": "Materiales",
-      "caption": "Las diapositivas de cada día, en PDF. Las nuevas aparecen aquí cuando se agregan.",
+      "caption": "Presentaciones, guías, notebooks y formularios de cada día. Busca, filtra por tipo o salta a un día.",
       "englishNote": "Las diapositivas están en inglés.",
       "pdfSlides": "{n} diapositivas",
       "folderEyebrow": "Carpeta compartida",
@@ -115,7 +116,42 @@
       },
       "docKind": "Guía",
       "handoutKind": "Desafíos",
-      "handoutMeta": "Instrucciones para tu asistente de programación en cada desafío, con resultados para comprobar"
+      "handoutMeta": "Instrucciones para tu asistente de programación en cada desafío, con resultados para comprobar",
+      "search": "Buscar materiales",
+      "filterLabel": "Filtrar por tipo",
+      "filterAll": "Todo",
+      "jumpTo": "Ir a",
+      "capstoneShort": "Proyecto final",
+      "folderShort": "Carpeta compartida",
+      "results": "{n} resultados",
+      "noMatches": "No hay coincidencias.",
+      "clearFilters": "Borrar búsqueda y filtros",
+      "capstoneEyebrow": "Hackathon del proyecto final",
+      "capstoneHeading": "Todo para tu proyecto final",
+      "actionHeading": "Acción necesaria",
+      "referenceHeading": "Referencia",
+      "today": "Hoy",
+      "count": "{n} elementos",
+      "moreForDay": "Más de este día",
+      "inCapstone": "Los materiales del proyecto final de este día están en la sección {link}.",
+      "folderAll": "Todo lo demás en la carpeta compartida ({n})",
+      "openForm": "Abrir el formulario",
+      "openSlides": "Abrir presentación",
+      "pdfButton": "PDF · {n} diapositivas",
+      "shareItem": "Compartir {title}",
+      "kinds": {
+        "slides": "Presentación",
+        "guide": "Guía",
+        "notebook": "Notebook",
+        "form": "Formulario",
+        "link": "Enlace",
+        "checklist": "Lista"
+      },
+      "groups": {
+        "pitches": "Propuestas y comentarios",
+        "planning": "Guías de planificación",
+        "tools": "Herramientas y enlaces"
+      }
     },
     "people": {
       "title": "Personas",

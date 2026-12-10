@@ -19,7 +19,7 @@ function Svg({ name }) {
  * Share a link. Phones get the system share sheet; elsewhere Copy link,
  * WhatsApp and Email.
  */
-export default function Share({ url, title }) {
+export default function Share({ url, title, compact }) {
   const { t } = useI18n();
   const [copied, setCopied] = useState(false);
   const text = t('materials.shareText', { title });
@@ -39,6 +39,19 @@ export default function Share({ url, title }) {
     setTimeout(() => setCopied(false), 2000);
   }
 
+  if (compact) {
+    // One small icon button: the share sheet on phones, otherwise copy the link.
+    const label = copied ? t('materials.copied') : t('materials.shareItem', { title });
+    return (
+      <div className="share-row compact">
+        <button type="button" className="share-btn icon-only" aria-label={label} title={label}
+          onClick={() => (canNativeShare() ? navigator.share({ title, text, url }).catch(() => {}) : copy())}>
+          <Svg name={copied ? 'check' : 'share'} />
+        </button>
+        <span className="sr-only" aria-live="polite">{copied ? t('materials.copied') : ''}</span>
+      </div>
+    );
+  }
   if (canNativeShare()) {
     return (
       <div className="share-row">

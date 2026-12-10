@@ -123,7 +123,9 @@
       "source": [
         "Capstone_Dataset_Selection_Guidelines (4)",
         "Capstone_Dataset_Selection_Guidelines"
-      ]
+      ],
+      "capstone": "reference",
+      "group": "planning"
     },
     {
       "day": 2,
@@ -167,22 +169,20 @@
       "url": "https://docs.google.com/presentation/d/19ZsJ7Id2qeppBw7Pn4xr-hIDkpfX2ixFANOus3BtMXU/edit?slide=id.p10#slide=id.p10",
       "meta": "Pitch your capstone idea in one minute and recruit a team. The link opens at “Add your project slide”: duplicate the blank template, move your copy to the end, and fill it in. One slide per idea, and don't edit anyone else's slide.",
       "source": "Capstone Hackathon – Project Pitches",
-      "icon": "slides"
-    },
-    {
-      "day": 3,
-      "title": "Capstone hackathon: project pitches (PDF)",
-      "kind": "Slides",
+      "icon": "slides",
+      "pdf": "materials/day3/d3-capstone-pitches.pdf",
       "pages": 22,
-      "file": "materials/day3/d3-capstone-pitches.pdf",
-      "source": "Capstone Hackathon – Project Pitches"
+      "capstone": "reference",
+      "group": "pitches"
     },
     {
       "day": 3,
       "title": "Hugging Face",
       "kind": "Model hub",
       "url": "https://huggingface.co/",
-      "meta": "The main public library of open models and datasets. Search for a model, read its model card, and load it in Python with the transformers library."
+      "meta": "The main public library of open models and datasets. Search for a model, read its model card, and load it in Python with the transformers library.",
+      "capstone": "reference",
+      "group": "tools"
     },
     {
       "day": 3,
@@ -193,14 +193,18 @@
       "howto": {
         "id": "qwen-clone",
         "label": "How to download it in Jupyter"
-      }
+      },
+      "capstone": "reference",
+      "group": "tools"
     },
     {
       "day": 3,
       "title": "GitHub",
       "kind": "Code sharing",
       "url": "https://github.com/",
-      "meta": "Where code and notebooks are stored, versioned, and shared. Use it to keep your team's notebooks in one repository and to find example code for the models you use."
+      "meta": "Where code and notebooks are stored, versioned, and shared. Use it to keep your team's notebooks in one repository and to find example code for the models you use.",
+      "capstone": "reference",
+      "group": "tools"
     },
     {
       "day": 4,
@@ -209,7 +213,9 @@
       "page": "docs/fine-tuning-sprint",
       "meta": "The full plan: timeline, team roles, checkpoints and setup on Cyclone",
       "session": "D4-S2",
-      "source": "10-Hour CPU Fine-Tuning Sprint Qwen3-0.6B Subject Chatbot.md"
+      "source": "10-Hour CPU Fine-Tuning Sprint Qwen3-0.6B Subject Chatbot.md",
+      "capstone": "reference",
+      "group": "planning"
     },
     {
       "day": 4,
@@ -218,7 +224,9 @@
       "page": "docs/topic-worksheet",
       "meta": "Narrow a subject into a clear user, scope and sources",
       "session": "D4-S2",
-      "source": "Choosing Your Chatbot Topic A Guided Refinement Worksheet.md"
+      "source": "Choosing Your Chatbot Topic A Guided Refinement Worksheet.md",
+      "capstone": "reference",
+      "group": "planning"
     },
     {
       "day": 4,
@@ -227,7 +235,9 @@
       "page": "docs/dataset-guide",
       "meta": "Hours 0 to 3: facts, examples, validation and the train/test split",
       "session": "D4-S2",
-      "source": "dataset-guide.md"
+      "source": "dataset-guide.md",
+      "capstone": "reference",
+      "group": "planning"
     },
     {
       "day": 4,
@@ -236,7 +246,9 @@
       "page": "docs/collaborator-prompt",
       "meta": "Paste into a new chat so your AI assistant knows the project's constraints",
       "session": "D4-S2",
-      "source": "AI Collaborator Context Prompt 10-Hour CPU Fine-Tuning Project.md"
+      "source": "AI Collaborator Context Prompt 10-Hour CPU Fine-Tuning Project.md",
+      "capstone": "reference",
+      "group": "planning"
     },
     {
       "day": 4,
@@ -245,7 +257,9 @@
       "page": "docs/example-plan",
       "meta": "A worked plan for a prediction-style project",
       "session": "D4-S2",
-      "source": "Plan Breast Cancer Subtype Explainer from a 50-Gene Dataset.md"
+      "source": "Plan Breast Cancer Subtype Explainer from a 50-Gene Dataset.md",
+      "capstone": "reference",
+      "group": "planning"
     },
     {
       "day": 4,
@@ -253,7 +267,9 @@
       "kind": "Dataset check",
       "url": "https://abundantfrontier.github.io/finetuningconversations/",
       "session": "D4-S2",
-      "meta": "Load your dataset to count its conversations and see whether it's enough for your model size and hardware, with an estimated training time. Runs in your browser; your data isn't uploaded."
+      "meta": "Load your dataset to count its conversations and see whether it's enough for your model size and hardware, with an estimated training time. Runs in your browser; your data isn't uploaded.",
+      "capstone": "reference",
+      "group": "tools"
     },
     {
       "day": 4,
@@ -262,7 +278,9 @@
       "pages": 2,
       "file": "materials/day4/d4-capstone-project-clusters.pdf",
       "meta": "The 12 capstone proposals grouped by what each team plans to build, and which projects scored most alike.",
-      "source": "Capstone_Project_Clusters"
+      "source": "Capstone_Project_Clusters",
+      "capstone": "reference",
+      "group": "pitches"
     },
     {
       "day": 4,
@@ -271,7 +289,9 @@
       "pages": 2,
       "file": "materials/day4/d4-capstone-project-comparison.pdf",
       "meta": "Each proposal scored 1 to 5 on build difficulty, originality, societal and industrial impact, data readiness and evaluation clarity, with the rubric and notes on each pitch.",
-      "source": "Capstone_Project_Comparison"
+      "source": "Capstone_Project_Comparison",
+      "capstone": "reference",
+      "group": "pitches"
     },
     {
       "day": 4,
@@ -280,7 +300,10 @@
       "icon": "form",
       "form": "chatgpt",
       "meta": "Send your full name and your ChatGPT account email so you can be invited to the Capstone Club. Do this before you sign in there.",
-      "source": "Account Information"
+      "source": "Account Information",
+      "capstone": "action",
+      "order": 1,
+      "due": "Do this first"
     },
     {
       "day": 4,
@@ -290,7 +313,10 @@
       "url": "https://capstone-club-crbds-2026.utexas.chatgpt.site/",
       "meta": "Sign in with your invited ChatGPT account, then choose a capstone project to join.",
       "source": "Capstone Club — Join a Project",
-      "qr": true
+      "qr": true,
+      "capstone": "action",
+      "order": 2,
+      "due": "Then join a project"
     },
     {
       "day": 5,
@@ -298,13 +324,19 @@
       "kind": "Google Form",
       "icon": "form",
       "form": "deliverables",
-      "meta": "One submission per team: your project question, your Hugging Face model and GitHub repository links, and each member's name, email, GitHub, Hugging Face and LinkedIn."
+      "meta": "One submission per team: your project question, your Hugging Face model and GitHub repository links, and each member's name, email, GitHub, Hugging Face and LinkedIn.",
+      "capstone": "action",
+      "order": 4,
+      "due": "Due Friday 2 pm"
     },
     {
       "day": 5,
       "title": "Deliverables and team checklist",
       "checklist": true,
-      "source": "Big Data School 2026 Deliverables and Team Check list"
+      "source": "Big Data School 2026 Deliverables and Team Check list",
+      "capstone": "action",
+      "order": 3,
+      "due": "Due Friday"
     }
   ]
 }

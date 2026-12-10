@@ -1,13 +1,23 @@
+import { useEffect } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import schedule from '../data/schedule.json';
+import materials from '../data/materials.json';
 import { Caption } from '../components/Layout';
 import { ChipList } from '../components/TokenChips';
 import { getStatus, formatDayDate } from '../lib/time';
 import { useI18n } from '../i18n';
 
+const mats = (id) => materials.decks.filter((m) => m.session === id).length;
+
 export default function Schedule() {
   const { t, tc, st, lang, locale } = useI18n();
   const status = getStatus();
   const currentId = status.state === 'day' ? status.current?.id : null;
+  const [params] = useSearchParams();
+  const target = params.get('s');
+  useEffect(() => {
+    if (target) requestAnimationFrame(() => document.getElementById(`s-${target}`)?.scrollIntoView({ block: 'center' }));
+  }, [target]);
   return (
     <>
       <h1>{t('schedule.title')}</h1>
@@ -24,7 +34,7 @@ export default function Schedule() {
             {day.sessions.map((s) => {
               const isNow = s.id === currentId;
               return (
-                <li key={s.id} className={`session ${s.type === 'break' ? 'break' : ''} ${isNow ? 'now' : ''}`} aria-current={isNow ? 'time' : undefined}>
+                <li key={s.id} id={`s-${s.id}`} className={`session ${s.type === 'break' ? 'break' : ''} ${isNow ? 'now' : ''} ${s.id === target ? 'target' : ''}`} aria-current={isNow ? 'time' : undefined}>
                   <span className="time">{s.start}–{s.end}</span>
                   <span>
                     <span className="title">{st(s)}</span>
@@ -34,6 +44,9 @@ export default function Schedule() {
                         <span className="type">{t(`schedule.types.${s.type}`)}</span>
                         {lang !== 'es' && <>{' · '}<span lang="es">{s.titleEs}</span></>}
                       </span>
+                    )}
+                    {mats(s.id) > 0 && (
+                      <Link className="session-mats" to={`/materials?session=${s.id}`}>{t('schedule.materials', { n: mats(s.id) })}</Link>
                     )}
                   </span>
                 </li>

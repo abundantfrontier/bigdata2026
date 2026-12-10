@@ -59,7 +59,8 @@
         "team": "Team work",
         "presentation": "Presentations",
         "general": "Plenary"
-      }
+      },
+      "materials": "Materials ({n})"
     },
     "getready": {
       "title": "Get ready",
@@ -82,7 +83,7 @@
     },
     "materials": {
       "title": "Materials",
-      "caption": "Slide decks for each day, as PDF. New decks appear here when they are added.",
+      "caption": "Slides, guides, notebooks and forms for each day. Search, filter by type, or jump to a day.",
       "englishNote": "",
       "pdfSlides": "{n} slides",
       "folderEyebrow": "Shared folder",
@@ -116,7 +117,42 @@
       },
       "docKind": "Guide",
       "handoutKind": "Challenge prompts",
-      "handoutMeta": "Coding assistant prompts for every challenge, with checks"
+      "handoutMeta": "Coding assistant prompts for every challenge, with checks",
+      "search": "Search materials",
+      "filterLabel": "Filter by type",
+      "filterAll": "All",
+      "jumpTo": "Jump to",
+      "capstoneShort": "Capstone",
+      "folderShort": "Shared folder",
+      "results": "{n} results",
+      "noMatches": "Nothing matches.",
+      "clearFilters": "Clear search and filters",
+      "capstoneEyebrow": "Capstone hackathon",
+      "capstoneHeading": "Everything for your capstone project",
+      "actionHeading": "Action needed",
+      "referenceHeading": "Reference",
+      "today": "Today",
+      "count": "{n} items",
+      "moreForDay": "More for this day",
+      "inCapstone": "This day's capstone materials are in the {link} section.",
+      "folderAll": "Everything else in the shared folder ({n})",
+      "openForm": "Open the form",
+      "openSlides": "Open slides",
+      "pdfButton": "PDF · {n} slides",
+      "shareItem": "Share {title}",
+      "kinds": {
+        "slides": "Slides",
+        "guide": "Guide",
+        "notebook": "Notebook",
+        "form": "Form",
+        "link": "Link",
+        "checklist": "Checklist"
+      },
+      "groups": {
+        "pitches": "Pitches and feedback",
+        "planning": "Planning guides",
+        "tools": "Tools and links"
+      }
     },
     "people": {
       "title": "People",

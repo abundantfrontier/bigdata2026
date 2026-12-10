@@ -50,7 +50,7 @@ function Glyph({ kind }) {
 }
 
 /** Icon plus a visible type label ("PDF", "Slides"...). */
-export default function FileIcon({ kind }) {
+export default function FileIcon({ kind, label }) {
   const { t } = useI18n();
   const color = COLORS[kind] || COLORS.file;
   return (
@@ -66,7 +66,7 @@ export default function FileIcon({ kind }) {
           </>
         )}
       </svg>
-      <span className="file-kind">{t(`materials.types.${kind}`)}</span>
+      <span className="file-kind">{label || t(`materials.types.${kind}`)}</span>
     </span>
   );
 }

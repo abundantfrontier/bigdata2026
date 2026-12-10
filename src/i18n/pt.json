@@ -58,7 +58,8 @@
         "team": "Trabalho em equipe",
         "presentation": "Apresentações",
         "general": "Plenária"
-      }
+      },
+      "materials": "Materiais ({n})"
     },
     "getready": {
       "title": "Prepare-se",
@@ -81,7 +82,7 @@
     },
     "materials": {
       "title": "Materiais",
-      "caption": "Os slides de cada dia, em PDF. Os novos aparecem aqui quando são adicionados.",
+      "caption": "Slides, guias, notebooks e formulários de cada dia. Pesquise, filtre por tipo ou vá para um dia.",
       "englishNote": "Os slides estão em inglês.",
       "pdfSlides": "{n} slides",
       "folderEyebrow": "Pasta compartilhada",
@@ -115,7 +116,42 @@
       },
       "docKind": "Guia",
       "handoutKind": "Desafios",
-      "handoutMeta": "Prompts para o assistente de programação em cada desafio, com resultados para conferir"
+      "handoutMeta": "Prompts para o assistente de programação em cada desafio, com resultados para conferir",
+      "search": "Pesquisar materiais",
+      "filterLabel": "Filtrar por tipo",
+      "filterAll": "Tudo",
+      "jumpTo": "Ir para",
+      "capstoneShort": "Projeto final",
+      "folderShort": "Pasta compartilhada",
+      "results": "{n} resultados",
+      "noMatches": "Nada encontrado.",
+      "clearFilters": "Limpar pesquisa e filtros",
+      "capstoneEyebrow": "Hackathon do projeto final",
+      "capstoneHeading": "Tudo para o seu projeto final",
+      "actionHeading": "Ação necessária",
+      "referenceHeading": "Referência",
+      "today": "Hoje",
+      "count": "{n} itens",
+      "moreForDay": "Mais deste dia",
+      "inCapstone": "Os materiais do projeto final deste dia estão na seção {link}.",
+      "folderAll": "Todo o resto na pasta compartilhada ({n})",
+      "openForm": "Abrir o formulário",
+      "openSlides": "Abrir slides",
+      "pdfButton": "PDF · {n} slides",
+      "shareItem": "Compartilhar {title}",
+      "kinds": {
+        "slides": "Slides",
+        "guide": "Guia",
+        "notebook": "Notebook",
+        "form": "Formulário",
+        "link": "Link",
+        "checklist": "Lista"
+      },
+      "groups": {
+        "pitches": "Propostas e avaliação",
+        "planning": "Guias de planejamento",
+        "tools": "Ferramentas e links"
+      }
     },
     "people": {
       "title": "Pessoas",
