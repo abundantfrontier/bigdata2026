@@ -24,7 +24,7 @@ const HOWTOS = { 'qwen-clone': qwenClone };
  * Private data files (spreadsheets, survey responses, participant lists) are
  * never listed, even if they are put in the shared folder.
  */
-const PRIVATE_NAME = /survey|participant|respuesta|encuesta|roster|attendee|registration|inscrip/i;
+const PRIVATE_NAME = /survey|participant|respuesta|encuesta|roster|attendee|registration|inscrip|account information/i;
 const SPREADSHEET = /spreadsheet|sheet|excel|csv/i;
 const isPrivate = (f) => PRIVATE_NAME.test(`${f.name || ''} ${f.title || ''}`) || SPREADSHEET.test(f.mimeType || '') || /\.(xlsx?|csv|tsv|ods)$/i.test(f.name || '');
 

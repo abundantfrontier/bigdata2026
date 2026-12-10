@@ -14,7 +14,7 @@ import urllib.request
 import re
 from pathlib import Path
 
-PRIVATE = re.compile(r"survey|participant|respuesta|encuesta|roster|attendee|registration|inscrip|\.(xlsx?|csv|tsv|ods)$", re.I)
+PRIVATE = re.compile(r"survey|participant|respuesta|encuesta|roster|attendee|registration|inscrip|account information|\.(xlsx?|csv|tsv|ods)$", re.I)
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "scripts" / "deck-sync-state.json"
