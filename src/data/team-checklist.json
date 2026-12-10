@@ -17,23 +17,51 @@
       "title": "Project GitHub repo creation",
       "desc": "Create one repository for the team. It is where your code, dataset, results and slides will live.",
       "children": [
-        { "id": "repo-members", "title": "Add team members to the repo", "desc": "Invite each member as a collaborator so everyone can push changes." },
+        {
+          "id": "repo-members",
+          "title": "Add team members to the repo",
+          "desc": "Invite each member as a collaborator so everyone can push changes."
+        },
         {
           "id": "readme",
           "title": "Update README.md",
           "desc": "The README is the front page of your project. Fill it in early and keep it current.",
           "children": [
-            { "id": "readme-description", "title": "Project description, including the question you want to answer", "desc": "A short paragraph on what the model does, who it is for, and the question it answers." },
-            { "id": "readme-pitch", "title": "Pitch deck slide", "desc": "Add or link your slide from the project pitches deck." },
-            { "id": "readme-plan", "title": "Project plan", "desc": "Copy in your plan and time frame." },
+            {
+              "id": "readme-description",
+              "title": "Project description, including the question you want to answer",
+              "desc": "A short paragraph on what the model does, who it is for, and the question it answers."
+            },
+            {
+              "id": "readme-pitch",
+              "title": "Pitch deck slide",
+              "desc": "Add or link your slide from the project pitches deck."
+            },
+            {
+              "id": "readme-plan",
+              "title": "Project plan",
+              "desc": "Copy in your plan and time frame."
+            },
             {
               "id": "readme-team",
               "title": "Team members",
               "desc": "A section for each member of the team.",
               "children": [
-                { "id": "readme-team-picture", "title": "Picture", "desc": "A photo of each member." },
-                { "id": "readme-team-university", "title": "University", "desc": "Each member's university or institution." },
-                { "id": "readme-team-contact", "title": "Contact method (email, LinkedIn, etc.)", "desc": "How people can reach each member after the school." }
+                {
+                  "id": "readme-team-picture",
+                  "title": "Picture",
+                  "desc": "A photo of each member."
+                },
+                {
+                  "id": "readme-team-university",
+                  "title": "University",
+                  "desc": "Each member's university or institution."
+                },
+                {
+                  "id": "readme-team-contact",
+                  "title": "Contact method (email, LinkedIn, etc.)",
+                  "desc": "How people can reach each member after the school."
+                }
               ]
             }
           ]
@@ -70,13 +98,41 @@
       "title": "Presentation slide deck",
       "desc": "The deck for Friday's presentation.",
       "children": [
-        { "id": "slides-team", "title": "Team members", "desc": "Who is on the team." },
-        { "id": "slides-description", "title": "Project description, including the question", "desc": "What you built and the question it answers." },
-        { "id": "slides-dataset", "title": "Dataset description", "desc": "Where the data came from, how many examples, and how you checked it." },
-        { "id": "slides-compute", "title": "Computational resources used", "desc": "The hardware you trained on (CPU cores, memory) and how long training took." },
-        { "id": "slides-method", "title": "Method used to create or fine-tune the model", "desc": "The approach and the main training settings." },
-        { "id": "slides-results", "title": "Test results", "desc": "Base model vs. fine-tuned model on your test set." },
-        { "id": "slides-demo", "title": "Live demo of the model", "desc": "Plan a short demo: a few questions that show what the model does well." }
+        {
+          "id": "slides-team",
+          "title": "Team members",
+          "desc": "Who is on the team."
+        },
+        {
+          "id": "slides-description",
+          "title": "Project description, including the question",
+          "desc": "What you built and the question it answers."
+        },
+        {
+          "id": "slides-dataset",
+          "title": "Dataset description",
+          "desc": "Where the data came from, how many examples, and how you checked it."
+        },
+        {
+          "id": "slides-compute",
+          "title": "Computational resources used",
+          "desc": "The hardware you trained on (CPU cores, memory) and how long training took."
+        },
+        {
+          "id": "slides-method",
+          "title": "Method used to create or fine-tune the model",
+          "desc": "The approach and the main training settings."
+        },
+        {
+          "id": "slides-results",
+          "title": "Test results",
+          "desc": "Base model vs. fine-tuned model on your test set."
+        },
+        {
+          "id": "slides-demo",
+          "title": "Live demo of the model",
+          "desc": "Plan a short demo: a few questions that show what the model does well."
+        }
       ]
     },
     {
@@ -84,11 +140,31 @@
       "title": "GitHub repo updates",
       "desc": "Before presenting, make sure the repo has everything someone needs to understand and reuse your work.",
       "children": [
-        { "id": "repo-hf-url", "title": "Hugging Face model URL", "desc": "Link to the uploaded model." },
-        { "id": "repo-dataset", "title": "Dataset", "desc": "Add the dataset, or a link to it if it is too large." },
-        { "id": "repo-method", "title": "Description and method of how the model was fine-tuned", "desc": "The steps and settings, so someone else could repeat it." },
-        { "id": "repo-slides", "title": "Presentation slide deck (PDF)", "desc": "Add the final deck as a PDF." },
-        { "id": "repo-results", "title": "Test results", "desc": "The comparison of base and fine-tuned answers." }
+        {
+          "id": "repo-hf-url",
+          "title": "Hugging Face model URL",
+          "desc": "Link to the uploaded model."
+        },
+        {
+          "id": "repo-dataset",
+          "title": "Dataset",
+          "desc": "Add the dataset, or a link to it if it is too large."
+        },
+        {
+          "id": "repo-method",
+          "title": "Description and method of how the model was fine-tuned",
+          "desc": "The steps and settings, so someone else could repeat it."
+        },
+        {
+          "id": "repo-slides",
+          "title": "Presentation slide deck (PDF)",
+          "desc": "Add the final deck as a PDF."
+        },
+        {
+          "id": "repo-results",
+          "title": "Test results",
+          "desc": "The comparison of base and fine-tuned answers."
+        }
       ]
     },
     {
@@ -96,10 +172,34 @@
       "title": "Practice the presentation",
       "desc": "Run through it as a team and keep to the time limit.",
       "children": [
-        { "id": "practice-recording", "title": "Recording of the live demo as a backup", "desc": "Record the demo in case the live one fails on the day." },
-        { "id": "practice-1", "title": "First practice", "desc": "A full run-through with the slides and demo." },
-        { "id": "practice-2", "title": "Second practice", "desc": "Run through again after fixing what didn't work the first time." }
+        {
+          "id": "practice-recording",
+          "title": "Recording of the live demo as a backup",
+          "desc": "Record the demo in case the live one fails on the day."
+        },
+        {
+          "id": "practice-1",
+          "title": "First practice",
+          "desc": "A full run-through with the slides and demo."
+        },
+        {
+          "id": "practice-2",
+          "title": "Second practice",
+          "desc": "Run through again after fixing what didn't work the first time."
+        }
       ]
+    },
+    {
+      "id": "deliverables-form",
+      "title": "Fill out the CRBDS 2026 · Hackathon Deliverables Form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
+      "highlight": true,
+      "desc": "One submission per team: your project question, your Hugging Face model and GitHub repository links, and each member's details. You can edit your answers later."
     }
-  ]
+  ],
+  "reminder": {
+    "text": "Don't forget: one person per team must fill out the CRBDS 2026 · Hackathon Deliverables Form before Friday's presentations.",
+    "button": "Open the deliverables form",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform"
+  }
 }

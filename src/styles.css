@@ -306,3 +306,9 @@ blockquote.prompt-note { margin: 1rem 0; }
 .tc-bar { height: 6px; background: var(--panel-line); border-radius: 3px; overflow: hidden; }
 .tc-bar span { display: block; height: 100%; background: var(--green); transition: width 0.2s; }
 .survey-card ~ .team-checklist-card:has(.howto[open]) { grid-column: 1 / -1; }
+.tc-reminder { border: 2px solid var(--green); border-left-width: 6px; background: rgba(6, 175, 110, 0.12); border-radius: 8px; padding: 0.75rem 0.9rem; margin: 0.4rem 0; }
+.tc-reminder p { margin: 0 0 0.6rem; color: var(--white); }
+.tc-reminder .btn { display: inline-block; }
+.tc-list li.tc-highlight > label { border: 2px solid var(--green); background: rgba(6, 175, 110, 0.12); margin-top: 0.5rem; padding: 0.6rem 0.7rem; }
+.tc-highlight .tc-title a { color: var(--white); }
+.tc-highlight .tc-title a::after { content: " \2197"; color: var(--green); }

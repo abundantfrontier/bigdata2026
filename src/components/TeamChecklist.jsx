@@ -52,12 +52,14 @@ function Item({ item, done, set }) {
   const ref = useRef(null);
   useEffect(() => { if (ref.current) ref.current.indeterminate = n > 0 && !checked; }, [n, checked]);
   return (
-    <li>
+    <li className={item.highlight ? 'tc-highlight' : undefined}>
       <label>
         <input ref={ref} type="checkbox" checked={checked}
           onChange={(e) => set(Object.fromEntries(ids.map((id) => [id, e.target.checked])))} />
         <span>
-          <span className="tc-title"><Linked text={item.title} /></span>
+          <span className="tc-title">{item.url
+            ? <a href={item.url} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()}>{item.title}</a>
+            : <Linked text={item.title} />}</span>
           {item.desc && <span className="tc-desc"><Linked text={item.desc} /></span>}
         </span>
       </label>
@@ -94,6 +96,17 @@ function Progress({ count }) {
   );
 }
 
+function Reminder() {
+  const r = data.reminder;
+  if (!r) return null;
+  return (
+    <div className="tc-reminder" role="note" lang="en">
+      <p><strong>{r.text}</strong></p>
+      <a className="btn primary" href={r.url} target="_blank" rel="noopener noreferrer">{r.button}</a>
+    </div>
+  );
+}
+
 /** A card for the Survey page and Friday's materials. */
 export default function TeamChecklistCard() {
   const { t } = useI18n();
@@ -107,6 +120,7 @@ export default function TeamChecklistCard() {
         <span className="type">{t('checklist.kind')}</span>
       </div>
       <h3><Link to="/checklist">{data.title}</Link></h3>
+      <Reminder />
       <p className="file-meta">{data.intro}</p>
       {!open && <Progress count={count} />}
       <details className="howto" onToggle={(e) => setOpen(e.currentTarget.open)}>
@@ -125,6 +139,7 @@ export function ChecklistPage() {
     <>
       <span className="eyebrow">{t('checklist.kind')}</span>
       <h1 lang="en">{data.title}</h1>
+      <Reminder />
       <p lang="en">{data.intro}</p>
       <ChecklistItems />
       <Share url={`${event.siteUrl}#/checklist`} title={data.title} />
