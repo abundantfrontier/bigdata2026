@@ -173,7 +173,7 @@
       "day": 3,
       "title": "Capstone hackathon: project pitches (PDF)",
       "kind": "Slides",
-      "pages": 21,
+      "pages": 22,
       "file": "materials/day3/d3-capstone-pitches.pdf",
       "source": "Capstone Hackathon – Project Pitches"
     },
@@ -272,6 +272,15 @@
       "file": "materials/day4/d4-capstone-project-comparison.pdf",
       "meta": "Each proposal scored 1 to 5 on build difficulty, originality, societal and industrial impact, data readiness and evaluation clarity, with the rubric and notes on each pitch.",
       "source": "Capstone_Project_Comparison"
+    },
+    {
+      "day": 4,
+      "title": "Capstone Club: join a project",
+      "kind": "Web app",
+      "icon": "link",
+      "url": "https://capstone-club-crbds-2026.utexas.chatgpt.site",
+      "meta": "Sign in with your invited ChatGPT account, then choose a capstone project to join.",
+      "source": "Capstone Club — Join a Project"
     },
     {
       "day": 5,
