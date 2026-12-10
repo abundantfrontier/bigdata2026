@@ -211,7 +211,8 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
 
 /* Materials: file cards, type icons, share buttons */
 .file-card { display: flex; flex-direction: column; gap: 0.45rem; }
-.file-card h3 { margin: 0; }
+.file-card { min-width: 0; }
+.file-card h3 { margin: 0; overflow-wrap: anywhere; }
 .file-card h3 a { color: var(--white); text-decoration: none; }
 .file-card h3 a:hover { text-decoration: underline; }
 .file-card h3 a::after { content: " \2197"; color: var(--cyan); font-size: 0.85em; }
