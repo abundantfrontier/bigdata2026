@@ -1,0 +1,205 @@
+{
+  "title": "Livrables et liste de contrôle de l'équipe",
+  "intro": "Tout ce dont votre équipe a besoin pour les présentations de vendredi, dans l'ordre. Cochez les éléments au fur et à mesure. Vos coches sont enregistrées dans ce navigateur uniquement, donc chaque membre de l'équipe garde sa propre copie.",
+  "items": [
+    {
+      "id": "roles",
+      "title": "Rôles dans le projet",
+      "desc": "Mettez-vous d'accord sur qui fait quoi : par exemple le jeu de données, l'entraînement, les tests, GitHub et la présentation. Chacun doit connaître sa partie et savoir à qui demander de l'aide."
+    },
+    {
+      "id": "plan",
+      "title": "Plan du projet (avec calendrier)",
+      "desc": "Écrivez les étapes du jeu de données à la démo, avec une durée pour chacune et des points de contrôle, pour savoir tôt si vous prenez du retard."
+    },
+    {
+      "id": "repo",
+      "title": "Création du dépôt GitHub du projet",
+      "desc": "Créez un seul dépôt pour l'équipe. C'est là que vivront votre code, votre jeu de données, vos résultats et vos diapositives.",
+      "children": [
+        {
+          "id": "repo-members",
+          "title": "Ajouter les membres de l'équipe au dépôt",
+          "desc": "Invitez chaque membre comme collaborateur pour que tout le monde puisse pousser des modifications."
+        },
+        {
+          "id": "readme",
+          "title": "Mettre à jour README.md",
+          "desc": "Le README est la page d'accueil de votre projet. Remplissez-le tôt et tenez-le à jour.",
+          "children": [
+            {
+              "id": "readme-description",
+              "title": "Description du projet, avec la question à laquelle vous voulez répondre",
+              "desc": "Un court paragraphe sur ce que fait le modèle, à qui il s'adresse et à quelle question il répond."
+            },
+            {
+              "id": "readme-pitch",
+              "title": "Diapositive de la proposition",
+              "desc": "Ajoutez votre diapositive de la présentation des propositions de projets, ou un lien vers elle."
+            },
+            {
+              "id": "readme-plan",
+              "title": "Plan du projet",
+              "desc": "Copiez-y votre plan et votre calendrier."
+            },
+            {
+              "id": "readme-team",
+              "title": "Membres de l'équipe",
+              "desc": "Une section pour chaque membre de l'équipe.",
+              "children": [
+                {
+                  "id": "readme-team-picture",
+                  "title": "Photo",
+                  "desc": "Une photo de chaque membre."
+                },
+                {
+                  "id": "readme-team-university",
+                  "title": "Université",
+                  "desc": "L'université ou l'institution de chaque membre."
+                },
+                {
+                  "id": "readme-team-contact",
+                  "title": "Moyen de contact (e-mail, LinkedIn, etc.)",
+                  "desc": "Comment joindre chaque membre après l'école."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dataset",
+      "title": "Collecte ou création du jeu de données",
+      "desc": "Rassemblez ou rédigez les exemples sur lesquels vous allez entraîner le modèle, vérifiez qu'ils ne contiennent pas d'erreurs et mettez-en de côté comme jeu de test que le modèle ne voit jamais pendant l'entraînement."
+    },
+    {
+      "id": "base-test",
+      "title": "Test du modèle de base (Qwen3-0.6B)",
+      "desc": "Posez vos questions de test au modèle non modifié et enregistrez ses réponses. C'est la référence avec laquelle vous comparerez."
+    },
+    {
+      "id": "fine-tune",
+      "title": "Création ou affinage du modèle",
+      "desc": "Affinez Qwen3-0.6B sur votre jeu de données. Notez les paramètres utilisés et la durée de l'entraînement."
+    },
+    {
+      "id": "model-test",
+      "title": "Test du modèle (Qwen non modifié vs résultats affinés)",
+      "desc": "Posez au modèle affiné les mêmes questions de test qu'au modèle de base et comparez les réponses côte à côte."
+    },
+    {
+      "id": "hf-upload",
+      "title": "Mise en ligne du modèle sur Hugging Face",
+      "desc": "Mettez en ligne le modèle affiné sur Hugging Face avec une courte fiche de modèle qui dit ce qu'il fait et comment il a été entraîné."
+    },
+    {
+      "id": "slides",
+      "title": "Diapositives de la présentation",
+      "desc": "Les diapositives de la présentation de vendredi : 7 minutes pour présenter, puis 3 minutes de questions.",
+      "children": [
+        {
+          "id": "slides-team",
+          "title": "Membres de l'équipe",
+          "desc": "Qui fait partie de l'équipe."
+        },
+        {
+          "id": "slides-description",
+          "title": "Description du projet, avec la question",
+          "desc": "Ce que vous avez construit et la question à laquelle il répond."
+        },
+        {
+          "id": "slides-dataset",
+          "title": "Description du jeu de données",
+          "desc": "D'où viennent les données, combien d'exemples, et comment vous les avez vérifiées."
+        },
+        {
+          "id": "slides-compute",
+          "title": "Ressources de calcul utilisées",
+          "desc": "Le matériel sur lequel vous avez entraîné le modèle (cœurs CPU, mémoire) et la durée de l'entraînement."
+        },
+        {
+          "id": "slides-method",
+          "title": "Méthode utilisée pour créer ou affiner le modèle",
+          "desc": "L'approche et les principaux paramètres d'entraînement."
+        },
+        {
+          "id": "slides-results",
+          "title": "Résultats des tests",
+          "desc": "Modèle de base vs modèle affiné sur votre jeu de test."
+        },
+        {
+          "id": "slides-demo",
+          "title": "Démo en direct du modèle",
+          "desc": "Prévoyez une courte démo qui tient dans vos 7 minutes : quelques questions qui montrent ce que le modèle fait bien."
+        }
+      ]
+    },
+    {
+      "id": "repo-updates",
+      "title": "Mises à jour du dépôt GitHub",
+      "desc": "Avant de présenter, vérifiez que le dépôt contient tout ce dont une personne a besoin pour comprendre et réutiliser votre travail.",
+      "children": [
+        {
+          "id": "repo-hf-url",
+          "title": "URL du modèle sur Hugging Face",
+          "desc": "Lien vers le modèle mis en ligne."
+        },
+        {
+          "id": "repo-dataset",
+          "title": "Jeu de données",
+          "desc": "Ajoutez le jeu de données, ou un lien vers celui-ci s'il est trop volumineux."
+        },
+        {
+          "id": "repo-method",
+          "title": "Description et méthode d'affinage du modèle",
+          "desc": "Les étapes et les paramètres, pour que quelqu'un d'autre puisse le refaire."
+        },
+        {
+          "id": "repo-slides",
+          "title": "Diapositives de la présentation (PDF)",
+          "desc": "Ajoutez les diapositives finales en PDF."
+        },
+        {
+          "id": "repo-results",
+          "title": "Résultats des tests",
+          "desc": "La comparaison des réponses du modèle de base et du modèle affiné."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Répéter la présentation (7 minutes + 3 minutes de questions)",
+      "desc": "Chaque équipe a 7 minutes pour présenter, suivies de 3 minutes de questions. Répétez en équipe et chronométrez-vous, démo en direct comprise.",
+      "children": [
+        {
+          "id": "practice-recording",
+          "title": "Enregistrement de la démo en direct en secours",
+          "desc": "Enregistrez la démo au cas où la démo en direct échouerait le jour J."
+        },
+        {
+          "id": "practice-1",
+          "title": "Première répétition",
+          "desc": "Un passage complet et chronométré avec les diapositives et la démo."
+        },
+        {
+          "id": "practice-2",
+          "title": "Deuxième répétition",
+          "desc": "Refaites un passage après avoir corrigé ce qui n'a pas marché la première fois, et assurez-vous de finir en 7 minutes."
+        }
+      ]
+    },
+    {
+      "id": "deliverables-form",
+      "title": "Remplir le formulaire CRBDS 2026 · Hackathon Deliverables Form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
+      "highlight": true,
+      "desc": "Un envoi par équipe : la question de votre projet, les liens de votre modèle Hugging Face et de votre dépôt GitHub, et les informations de chaque membre. Vous pourrez modifier vos réponses plus tard."
+    }
+  ],
+  "reminder": {
+    "text": "N'oubliez pas : une personne par équipe doit remplir le formulaire CRBDS 2026 · Hackathon Deliverables Form avant les présentations de vendredi.",
+    "button": "Ouvrir le formulaire des livrables",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform"
+  }
+}

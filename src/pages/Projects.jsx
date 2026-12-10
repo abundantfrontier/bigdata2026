@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import data from '../data/projects.json';
+import projectsData from '../data/projects.json';
 import event from '../data/event.json';
+import { useI18n } from '../i18n';
 
 /**
  * Capstone hackathon projects: #/projects, and #/projects/<id> for one
@@ -18,9 +19,12 @@ const scrollToId = (id, smooth = true) => {
   const el = document.getElementById(id);
   if (el) el.scrollIntoView({ block: 'start', behavior: smooth && !reduceMotion() ? 'smooth' : 'auto' });
 };
-const people = (list) => (list.length <= 1 ? list.join('') : `${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}`);
+/** projects.json in the current language. */
+const useData = () => { const { td } = useI18n(); return td('projects', projectsData); };
 
 export default function Projects() {
+  const { t } = useI18n();
+  const data = useData();
   const { id } = useParams();
   const navigate = useNavigate();
   const [active, setActive] = useState(id || '');
@@ -51,13 +55,13 @@ export default function Projects() {
   };
 
   return (
-    <div className="projects-page" lang="en">
+    <div className="projects-page">
       <header id="projects-top" className="proj-hero">
         <span className="eyebrow">{data.subtitle}</span>
         <h1>{data.title}</h1>
         <p className="proj-tagline">{data.tagline}</p>
         <p className="proj-intro">{data.intro}</p>
-        <ul className="proj-stats" aria-label="The hackathon in numbers">
+        <ul className="proj-stats" aria-label={t('projects.inNumbers')}>
           {data.stats.map((s) => (
             <li key={s.label}><strong>{s.value}</strong><span>{s.label}</span></li>
           ))}
@@ -67,7 +71,7 @@ export default function Projects() {
       <JumpNav active={active} onGo={go} />
 
       <section className="proj-env" aria-labelledby="env-h">
-        <h2 id="env-h">Shared technical environment</h2>
+        <h2 id="env-h">{t('projects.environment')}</h2>
         <p>{data.environment.intro}</p>
         <dl className="spec-bar">
           {data.environment.specs.map((s) => (
@@ -84,6 +88,8 @@ export default function Projects() {
 }
 
 function JumpNav({ active, onGo }) {
+  const { t } = useI18n();
+  const data = useData();
   const ref = useRef(null);
   // Keep the highlighted link visible in the horizontally scrolling bar.
   useEffect(() => {
@@ -91,9 +97,9 @@ function JumpNav({ active, onGo }) {
     if (el && ref.current) ref.current.scrollTo({ left: el.offsetLeft - 16, behavior: reduceMotion() ? 'auto' : 'smooth' });
   }, [active]);
   return (
-    <nav className="proj-jump" aria-label="Jump to a project">
+    <nav className="proj-jump" aria-label={t('projects.jumpTo')}>
       <div className="proj-jump-inner" ref={ref}>
-        <a href="#/projects" aria-current={!active ? 'true' : undefined} onClick={(e) => { e.preventDefault(); onGo(''); }}>All Projects</a>
+        <a href="#/projects" aria-current={!active ? 'true' : undefined} onClick={(e) => { e.preventDefault(); onGo(''); }}>{t('projects.all')}</a>
         {data.projects.map((p) => (
           <a key={p.id} href={`#/projects/${p.id}`} style={{ '--accent': p.theme.accent, '--accent-text': p.theme.text }}
             aria-current={active === p.id ? 'true' : undefined}
@@ -107,6 +113,7 @@ function JumpNav({ active, onGo }) {
 }
 
 function ProjectSection({ p, flip, prev, next, onGo }) {
+  const { t, list } = useI18n();
   const style = { '--accent': p.theme.accent, '--accent-text': p.theme.text, '--accent-soft': p.theme.soft, '--accent-2': p.theme.second || p.theme.accent };
   const h = `${p.id}-title`;
   return (
@@ -119,13 +126,13 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
           <div className="proj-tags">
             <span className="proj-cat">{p.category}</span>
             <span className="proj-status">{p.status}</span>
-            {p.languages?.map((l) => <span key={l} className="proj-lang" aria-label={l === 'ES' ? 'Spanish' : 'English'}>{l}</span>)}
+            {p.languages?.map((l) => <span key={l} className="proj-lang" aria-label={t(l === 'ES' ? 'projects.spanish' : 'projects.english')}>{l}</span>)}
           </div>
           <h2 id={h}>{p.title}</h2>
           <p className="proj-summary">{p.summary}</p>
           <dl className="proj-facts">
-            <div><dt>Proposed by</dt><dd>{people(p.proposers)}</dd></div>
-            <div><dt>Team</dt><dd>{p.teamSize} students{p.teamMembers.length ? `: ${people(p.teamMembers)}` : ''}</dd></div>
+            <div><dt>{t('projects.proposedBy')}</dt><dd>{list(p.proposers)}</dd></div>
+            <div><dt>{t('projects.team')}</dt><dd>{t('projects.students', { n: p.teamSize })}{p.teamMembers.length ? `: ${list(p.teamMembers)}` : ''}</dd></div>
           </dl>
           <ProjectShare p={p} />
         </div>
@@ -134,33 +141,33 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
       <div className="proj-question">
         <span className="proj-q-icon" aria-hidden="true">?</span>
         <div>
-          <span className="proj-label">The question we want to answer</span>
+          <span className="proj-label">{t('projects.question')}</span>
           <p>{p.question}</p>
         </div>
       </div>
 
-      {p.notice && <p className="proj-notice" role="note"><strong>Please note:</strong> {p.notice}</p>}
+      {p.notice && <p className="proj-notice" role="note"><strong>{t('projects.note')}</strong> {p.notice}</p>}
 
       <div className="proj-cols">
         <div className="proj-block">
-          <h3>Project overview</h3>
+          <h3>{t('projects.overview')}</h3>
           <dl className="proj-dl">
-            <dt>What the team is building</dt><dd>{p.overview.building}</dd>
-            <dt>Who it is for</dt><dd>{p.overview.audience}</dd>
-            <dt>The problem</dt><dd>{p.overview.problem}</dd>
-            <dt>How the model will be used</dt><dd>{p.overview.use}</dd>
+            <dt>{t('projects.building')}</dt><dd>{p.overview.building}</dd>
+            <dt>{t('projects.audience')}</dt><dd>{p.overview.audience}</dd>
+            <dt>{t('projects.problem')}</dt><dd>{p.overview.problem}</dd>
+            <dt>{t('projects.use')}</dt><dd>{p.overview.use}</dd>
           </dl>
         </div>
         <div className="proj-block">
-          <h3>Technical approach</h3>
+          <h3>{t('projects.technical')}</h3>
           <dl className="proj-dl">
-            <dt>Training conversation topics</dt>
-            <dd><ul>{p.trainingTopics.map((t) => <li key={t}>{t}</li>)}</ul></dd>
-            <dt>Data sources</dt>
-            <dd><ul>{p.dataSources.map((t) => <li key={t}>{t}</li>)}</ul></dd>
-            <dt>Proposed model behavior</dt><dd>{p.behavior}</dd>
-            <dt>Fine-tuning or modification approach</dt><dd>{p.approach}</dd>
-            <dt>Evaluation</dt><dd>{p.evaluation}</dd>
+            <dt>{t('projects.topics')}</dt>
+            <dd><ul>{p.trainingTopics.map((x) => <li key={x}>{x}</li>)}</ul></dd>
+            <dt>{t('projects.sources')}</dt>
+            <dd><ul>{p.dataSources.map((x) => <li key={x}>{x}</li>)}</ul></dd>
+            <dt>{t('projects.behavior')}</dt><dd>{p.behavior}</dd>
+            <dt>{t('projects.approach')}</dt><dd>{p.approach}</dd>
+            <dt>{t('projects.evaluation')}</dt><dd>{p.evaluation}</dd>
           </dl>
         </div>
       </div>
@@ -168,12 +175,12 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
       <div className="proj-cols">
         {p.example?.length > 0 && (
           <div className="proj-block">
-            <h3>Example of desired model behavior</h3>
-            <p className="proj-small">From the team's pitch. This shows what the team wants the model to do; it is not a result from a trained model.</p>
+            <h3>{t('projects.example')}</h3>
+            <p className="proj-small">{t('projects.exampleNote')}</p>
             <div className="chat">
               {p.example.map((m, k) => (
                 <div key={k} className={`chat-msg ${m.role}`}>
-                  <span className="chat-who">{m.role === 'user' ? 'User' : m.role === 'data' ? 'Data' : 'Model'}</span>
+                  <span className="chat-who">{t(`projects.who.${m.role}`)}</span>
                   {m.code ? <pre><code>{m.text}</code></pre> : <p>{m.text}</p>}
                 </div>
               ))}
@@ -181,7 +188,7 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
           </div>
         )}
         <div className="proj-block">
-          <h3>Success criteria</h3>
+          <h3>{t('projects.success')}</h3>
           <p className="proj-success">{p.success}</p>
           <Deliverables p={p} />
         </div>
@@ -189,9 +196,9 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
 
       <PitchSlide p={p} />
 
-      <nav className="proj-pager" aria-label={`More projects`}>
+      <nav className="proj-pager" aria-label={t('projects.more')}>
         {prev ? <a href={`#/projects/${prev.id}`} onClick={(e) => { e.preventDefault(); onGo(prev.id); }}>← {prev.shortTitle}</a> : <span />}
-        <a href="#/projects" onClick={(e) => { e.preventDefault(); onGo(''); }}>All projects ↑</a>
+        <a href="#/projects" onClick={(e) => { e.preventDefault(); onGo(''); }}>{t('projects.allUp')}</a>
         {next ? <a href={`#/projects/${next.id}`} onClick={(e) => { e.preventDefault(); onGo(next.id); }}>{next.shortTitle} →</a> : <span />}
       </nav>
     </section>
@@ -199,40 +206,44 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
 }
 
 function PitchSlide({ p }) {
+  const { t } = useI18n();
+  const data = useData();
   const ref = useRef(null);
   const src = asset(p, 'pitch-slide.webp');
-  const alt = `The original pitch slide for ${p.shortTitle}, page ${p.pitchPage} of the project pitches deck.`;
+  const alt = t('projects.slideAlt', { name: p.shortTitle, n: p.pitchPage });
   return (
     <figure className="proj-slide">
-      <h3>Original project pitch</h3>
-      <button type="button" className="slide-open" onClick={() => ref.current?.showModal()} aria-label={`Enlarge the pitch slide for ${p.shortTitle}`}>
+      <h3>{t('projects.pitch')}</h3>
+      <button type="button" className="slide-open" onClick={() => ref.current?.showModal()} aria-label={t('projects.enlarge', { name: p.shortTitle })}>
         <img src={src} alt={alt} width="2667" height="1500" loading="lazy" decoding="async" />
       </button>
       <figcaption>
-        The original student project pitch, slide {p.pitchPage} of “{data.pitchSource}.”{' '}
-        <a href={src} target="_blank" rel="noopener noreferrer">View full size</a> ·{' '}
-        <a href={src} download={`${p.id}-pitch-slide.webp`}>Download</a>
+        {t('projects.slideCaption', { n: p.pitchPage, deck: data.pitchSource })}{' '}
+        <a href={src} target="_blank" rel="noopener noreferrer">{t('projects.fullSize')}</a> ·{' '}
+        <a href={src} download={`${p.id}-pitch-slide.webp`}>{t('projects.download')}</a>
       </figcaption>
-      <dialog ref={ref} className="lightbox" aria-label={`Pitch slide for ${p.shortTitle}`}
+      <dialog ref={ref} className="lightbox" aria-label={t('projects.slideLabel', { name: p.shortTitle })}
         onClick={(e) => { if (e.target === ref.current) ref.current.close(); }}>
         <img src={src} alt={alt} />
-        <button type="button" className="btn primary lightbox-close" onClick={() => ref.current?.close()} autoFocus>Close</button>
+        <button type="button" className="btn primary lightbox-close" onClick={() => ref.current?.close()} autoFocus>{t('projects.close')}</button>
       </dialog>
     </figure>
   );
 }
 
 function Deliverables({ p }) {
+  const { t } = useI18n();
+  const data = useData();
   const links = p.deliverables || {};
   return (
     <div className="proj-deliv">
-      <h4>Project deliverables</h4>
+      <h4>{t('projects.deliverables')}</h4>
       <ul>
         {data.deliverableTypes.map((d) => (
           <li key={d.key}>
             {links[d.key]
               ? <a href={links[d.key]} target="_blank" rel="noopener noreferrer">{d.label}</a>
-              : <><span>{d.label}</span><span className="soon">Forthcoming</span></>}
+              : <><span>{d.label}</span><span className="soon">{t('projects.soon')}</span></>}
           </li>
         ))}
       </ul>
@@ -245,12 +256,14 @@ const ICON = {
 };
 
 function ProjectShare({ p }) {
+  const { t } = useI18n();
+  const data = useData();
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const menu = useRef(null);
   const url = shareUrl(p);
   const tags = data.hashtags.map((h) => `#${h}`).join(' ');
-  const text = `${p.shortTitle}: ${p.summary} · ${data.subtitle} capstone hackathon.`;
+  const text = t('projects.shareText', { name: p.shortTitle, summary: p.summary, event: data.subtitle });
   const full = `${text}\n${url}\n${tags}`;
   const enc = encodeURIComponent;
 
@@ -281,21 +294,21 @@ function ProjectShare({ p }) {
     <div className="proj-share" ref={menu}>
       <button type="button" className="btn primary" aria-expanded={open} aria-haspopup="true" onClick={onShare}>
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d={ICON.share} fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" /></svg>
-        Share project
+        {t('projects.share')}
       </button>
       {open && (
-        <div className="share-menu" role="group" aria-label={`Share ${p.shortTitle}`}>
-          <button type="button" onClick={copy}>{copied ? '✓ Link copied' : 'Copy project link'}</button>
+        <div className="share-menu" role="group" aria-label={t('projects.shareLabel', { name: p.shortTitle })}>
+          <button type="button" onClick={copy}>{copied ? `✓ ${t('projects.copied')}` : t('projects.copy')}</button>
           <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}`} target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href={`https://x.com/intent/post?text=${enc(`${text} ${tags}`)}&url=${enc(url)}`} target="_blank" rel="noopener noreferrer">X</a>
           <a href={`https://wa.me/?text=${enc(full)}`} target="_blank" rel="noopener noreferrer">WhatsApp</a>
-          <a href={`mailto:?subject=${enc(`${p.shortTitle} · ${data.subtitle}`)}&body=${enc(full)}`}>Email</a>
+          <a href={`mailto:?subject=${enc(`${p.shortTitle} · ${data.subtitle}`)}&body=${enc(full)}`}>{t('projects.email')}</a>
           {typeof navigator.share === 'function' && (
-            <button type="button" onClick={() => navigator.share({ title: p.shortTitle, text: `${text} ${tags}`, url }).catch(() => {})}>More…</button>
+            <button type="button" onClick={() => navigator.share({ title: p.shortTitle, text: `${text} ${tags}`, url }).catch(() => {})}>{t('projects.moreShare')}</button>
           )}
         </div>
       )}
-      <span className="sr-only" aria-live="polite">{copied ? 'Link copied' : ''}</span>
+      <span className="sr-only" aria-live="polite">{copied ? t('projects.copied') : ''}</span>
     </div>
   );
 }

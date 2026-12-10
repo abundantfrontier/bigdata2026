@@ -15,7 +15,7 @@ import { Blocks, parse } from '../components/Markdown';
 import qwenClone from '../content/howto-qwen-clone.md?raw';
 
 /** Step-by-step instructions a link card can open with 'howto' in materials.json. */
-const HOWTOS = { 'qwen-clone': qwenClone };
+const HOWTOS = { 'qwen-clone': ['howto-qwen-clone', qwenClone] };
 
 /**
  * Materials, laid out to be found quickly:
@@ -61,7 +61,8 @@ const text = (m) => `${m.title} ${m.meta || ''} ${m.kind || ''}`.toLowerCase();
 const DAY_BY_FOLDER = (folder = '') => Number((folder.match(/^Day(\d)/) || [])[1]) || 0;
 
 export default function Materials() {
-  const { t, tx, locale } = useI18n();
+  const { t, tx, tc, td, st, locale } = useI18n();
+  const allDecks = td('materials', materials).decks;
   const [params] = useSearchParams();
   const [q, setQ] = useState('');
   const [type, setType] = useState('');
@@ -111,7 +112,7 @@ export default function Materials() {
   const filtering = !!(q.trim() || type);
   const match = (m, ty) => (!type || ty === type) && (!q.trim() || q.toLowerCase().trim().split(/\s+/).every((w) => text(m).includes(w)));
 
-  const decks = materials.decks.filter((m) => match(m, typeOf(m)));
+  const decks = allDecks.filter((m) => match(m, typeOf(m)));
   const capstone = decks.filter((m) => m.capstone);
   const actions = capstone.filter((m) => m.capstone === 'action').sort((a, b) => (a.order || 0) - (b.order || 0));
   const refs = capstone.filter((m) => m.capstone === 'reference');
@@ -180,7 +181,7 @@ export default function Materials() {
       )}
 
       {schedule.days.map((day) => {
-        const all = materials.decks.filter((m) => m.day === day.day);
+        const all = allDecks.filter((m) => m.day === day.day);
         // Capstone items also stay under their own day.
         const items = decks.filter((m) => m.day === day.day);
         if (filtering && !items.length) return null;
@@ -198,7 +199,7 @@ export default function Materials() {
                   {t('schedule.day', { n: day.day, date: formatWeekday(day.date, locale) })}
                 </button>
               </h2>
-              <span className="phase-tag" lang="en">{day.phase}</span>
+              <span className="phase-tag">{tc(`phases.${day.phase}`, day.phase)}</span>
               {day.day === todayN && <span className="now-badge">{t('materials.today')}</span>}
               {items.length > 0 && <span className="day-count">{t('materials.count', { n: items.length })}</span>}
             </div>
@@ -206,7 +207,7 @@ export default function Materials() {
               <div id={`mat-day-body-${day.day}`}>
                 {bySession.map(({ s, list }) => (
                   <div key={s.id} id={`mat-${s.id}`} className={`mat-session${params.get('session') === s.id ? ' target' : ''}`}>
-                    <h3 className="mat-subhead"><Link to={`/schedule?s=${s.id}`}>{s.start}–{s.end} · <span lang="en">{s.title}</span></Link></h3>
+                    <h3 className="mat-subhead"><Link to={`/schedule?s=${s.id}`}>{s.start}–{s.end} · <span>{st(s)}</span></Link></h3>
                     <div className="grid">{list.map((m) => <Card key={m.title} m={m} />)}</div>
                   </div>
                 ))}
@@ -245,7 +246,7 @@ function CardHead({ m }) {
 }
 
 function Card({ m }) {
-  const { t } = useI18n();
+  const { t, tc, md } = useI18n();
   const action = m.capstone === 'action';
   const cls = `card file-card${action ? ' action-card' : ''}`;
 
@@ -255,8 +256,8 @@ function Card({ m }) {
     return (
       <article className={cls}>
         <CardHead m={m} />
-        <h3 lang="en"><Link to={`/${m.page}`}>{m.title}</Link></h3>
-        {m.meta ? <p className="file-meta" lang="en">{m.meta}</p> : <p className="file-meta">{t('materials.handoutMeta')}</p>}
+        <h3><Link to={`/${m.page}`}>{m.title}</Link></h3>
+        {m.meta ? <p className="file-meta">{m.meta}</p> : <p className="file-meta">{t('materials.handoutMeta')}</p>}
         <Share compact url={`${event.siteUrl}#/${m.page}`} title={m.title} />
       </article>
     );
@@ -266,12 +267,12 @@ function Card({ m }) {
     const f = survey.forms[m.form];
     if (!f || (!f.googleFormUrl && !f.questions?.length)) return null;
     return (
-      <article className={cls} lang="en">
+      <article className={cls}>
         <CardHead m={m} />
         <h3><Link to={`/survey?form=${m.form}`}>{m.title}</Link></h3>
         {m.meta && <p className="file-meta">{m.meta}</p>}
         <div className="btn-row card-actions">
-          <Link className="btn primary" to={`/survey?form=${m.form}`}>{f.button || t('materials.openForm')}</Link>
+          <Link className="btn primary" to={`/survey?form=${m.form}`}>{(f.button && tc(`survey.forms.${m.form}.button`, f.button)) || t('materials.openForm')}</Link>
           <QrButton form={m.form} title={m.title} />
         </div>
         <Share compact url={`${event.siteUrl}#/survey?form=${m.form}`} title={m.title} />
@@ -281,7 +282,7 @@ function Card({ m }) {
   if (m.url) {
     const pdfHref = m.pdf && `${import.meta.env.BASE_URL}${m.pdf}`;
     return (
-      <article className={cls} lang="en">
+      <article className={cls}>
         <CardHead m={m} />
         <h3><a href={m.url}>{m.title}</a></h3>
         {m.meta && <p className="file-meta">{m.meta}</p>}
@@ -296,7 +297,7 @@ function Card({ m }) {
           <details className="howto">
             <summary className="share-btn">{m.howto.label}</summary>
             <div className="howto-body">
-              <Blocks blocks={parse(HOWTOS[m.howto.id])} codeLabel={(lang) => (lang === 'bash' ? 'Terminal' : lang || t('prompts.copyText'))} />
+              <Blocks blocks={parse(md(...HOWTOS[m.howto.id]).text)} codeLabel={(lang) => (lang === 'bash' ? 'Terminal' : lang || t('prompts.copyText'))} />
             </div>
           </details>
         )}
@@ -306,7 +307,7 @@ function Card({ m }) {
   }
   const href = `${import.meta.env.BASE_URL}${m.file}`;
   return (
-    <article className={cls} lang="en">
+    <article className={cls}>
       <CardHead m={m} />
       <h3><a href={href} download={m.file.endsWith('.pdf') ? undefined : ''}>{m.title}</a></h3>
       <p className="file-meta">{m.meta || t('materials.pdfSlides', { n: m.pages })}</p>

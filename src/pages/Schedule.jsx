@@ -26,8 +26,8 @@ export default function Schedule() {
         <section key={day.day} className="day-block" id={`day-${day.day}`} aria-labelledby={`h-day-${day.day}`}>
           <div className="day-head">
             <h2 id={`h-day-${day.day}`}>{t('schedule.day', { n: day.day, date: formatDayDate(day.date, locale) })}</h2>
-            <span className="phase-tag" lang="en">{day.phase}</span>
-            <span lang="en"><ChipList items={day.steps} /></span>
+            <span className="phase-tag">{tc(`phases.${day.phase}`, day.phase)}</span>
+            <span><ChipList items={day.steps.map((x) => tc(`steps.${x}`, x))} /></span>
           </div>
           <p style={{ margin: '0 0 0.6rem' }}>{tc(`days.${day.day}`, day.theme)}</p>
           <ol className="sessions">

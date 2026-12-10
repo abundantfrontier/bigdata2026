@@ -230,13 +230,70 @@
       "copyText": "Texto",
       "copy": "Copiar",
       "copied": "Copiado",
-      "englishNote": "Os desafios estão em inglês. Você pode escrever para o seu assistente em português."
+      "englishNote": "Os desafios estão em inglês. Você pode escrever para o seu assistente em português.",
+      "indexTitle": "Prompts de desafio para o assistente de programação",
+      "indexIntro": "Os desafios práticos de cada dia. Abra um dia para copiar as células iniciais e os prompts para o seu notebook e o seu assistente de programação.",
+      "open": "Abrir os prompts"
+    },
+    "projects": {
+      "inNumbers": "O hackathon em números",
+      "environment": "Ambiente técnico compartilhado",
+      "jumpTo": "Ir para um projeto",
+      "all": "Todos os projetos",
+      "spanish": "Espanhol",
+      "english": "Inglês",
+      "proposedBy": "Proposto por",
+      "team": "Equipe",
+      "students": "{n} estudantes",
+      "question": "A pergunta que queremos responder",
+      "note": "Atenção:",
+      "overview": "Visão geral do projeto",
+      "building": "O que a equipe está construindo",
+      "audience": "Para quem é",
+      "problem": "O problema",
+      "use": "Como o modelo será usado",
+      "technical": "Abordagem técnica",
+      "topics": "Temas das conversas de treinamento",
+      "sources": "Fontes de dados",
+      "behavior": "Comportamento proposto do modelo",
+      "approach": "Abordagem de ajuste fino ou modificação",
+      "evaluation": "Avaliação",
+      "example": "Exemplo do comportamento desejado do modelo",
+      "exampleNote": "Da apresentação da equipe. Mostra o que a equipe quer que o modelo faça; não é um resultado de um modelo treinado.",
+      "who": {
+        "user": "Usuário",
+        "assistant": "Modelo",
+        "model": "Modelo",
+        "data": "Dados"
+      },
+      "success": "Critérios de sucesso",
+      "more": "Mais projetos",
+      "allUp": "Todos os projetos ↑",
+      "pitch": "Apresentação original do projeto",
+      "slideAlt": "O slide original de apresentação de {name}, página {n} do conjunto de apresentações dos projetos.",
+      "enlarge": "Ampliar o slide de apresentação de {name}",
+      "slideCaption": "A apresentação original do projeto dos estudantes, slide {n} de “{deck}”.",
+      "fullSize": "Ver em tamanho real",
+      "download": "Baixar",
+      "slideLabel": "Slide de apresentação de {name}",
+      "close": "Fechar",
+      "deliverables": "Entregas do projeto",
+      "soon": "Em breve",
+      "shareText": "{name}: {summary} · hackathon do projeto final da {event}.",
+      "share": "Compartilhar projeto",
+      "shareLabel": "Compartilhar {name}",
+      "copied": "Link copiado",
+      "copy": "Copiar link do projeto",
+      "email": "E-mail",
+      "moreShare": "Mais…"
     }
   },
   "content": {
     "event": {
       "tagline": "Cinco dias para construir IA generativa do zero.",
-      "description": "As manhãs são de programação ao vivo. As tardes são de atividades práticas. Sua equipe usa um conjunto de dados real durante toda a semana para construir, testar e apresentar um projeto final."
+      "description": "As manhãs são de programação ao vivo. As tardes são de atividades práticas. Sua equipe usa um conjunto de dados real durante toda a semana para construir, testar e apresentar um projeto final.",
+      "edition": "10ª edição",
+      "address": "1,3 km ao norte da Embaixada dos Estados Unidos, Pavas, San José, Costa Rica"
     },
     "days": {
       "1": "Como as máquinas leem",
@@ -348,6 +405,16 @@
             "unclear": "O que ainda não está claro?",
             "pace": "Como foi o ritmo hoje?"
           }
+        },
+        "chatgpt": {
+          "title": "Conta do ChatGPT para o Capstone Club",
+          "intro": "Informe seu nome completo e o e-mail da sua conta do ChatGPT para que a organização possa convidar você para o Capstone Club, onde você escolhe um projeto para participar.",
+          "button": "Enviar meu e-mail do ChatGPT"
+        },
+        "deliverables": {
+          "title": "Entregas do hackathon",
+          "intro": "Um envio por equipe, até as apresentações de sexta: a pergunta do projeto, o seu modelo no Hugging Face, o seu repositório no GitHub e os membros da equipe.",
+          "button": "Enviar entregas"
         }
       },
       "options": {
@@ -355,6 +422,19 @@
         "Just right": "Na medida certa",
         "Too fast": "Rápido demais"
       }
+    },
+    "phases": {
+      "DECONSTRUCT": "DESCONSTRUIR",
+      "RECONSTRUCT": "RECONSTRUIR",
+      "APPLY": "APLICAR"
+    },
+    "steps": {
+      "Wrap": "Envolver",
+      "Tokenize": "Tokenizar",
+      "Embed": "Incorporar",
+      "Layers": "Camadas",
+      "Score": "Pontuar",
+      "Pick": "Escolher"
     }
   }
 }

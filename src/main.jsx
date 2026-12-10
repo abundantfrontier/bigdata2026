@@ -12,7 +12,7 @@ import Survey from './pages/Survey';
 import People from './pages/People';
 import About from './pages/About';
 import Qr from './pages/Qr';
-import Prompts from './pages/Prompts';
+import Prompts, { PromptsIndex } from './pages/Prompts';
 import Doc from './pages/Doc';
 import Projects from './pages/Projects';
 import { ChecklistPage } from './components/TeamChecklist';
@@ -44,6 +44,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="survey" element={<Survey />} />
           <Route path="people" element={<People />} />
           <Route path="about" element={<About />} />
+          <Route path="prompts" element={<PromptsIndex />} />
           <Route path="prompts/:day" element={<Prompts />} />
           <Route path="docs/:slug" element={<Doc />} />
           <Route path="checklist" element={<ChecklistPage />} />

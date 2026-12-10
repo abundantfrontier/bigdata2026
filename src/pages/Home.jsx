@@ -41,7 +41,7 @@ function TodayCard() {
     body = (
       <>
         <div className="big">{t('home.dayTitle', { n: day.day, theme: tc(`days.${day.day}`, day.theme) })}</div>
-        <div style={{ marginBottom: '0.6rem' }} lang="en"><ChipList items={day.steps} /></div>
+        <div style={{ marginBottom: '0.6rem' }}><ChipList items={day.steps.map((x) => tc(`steps.${x}`, x))} /></div>
         {finished ? (
           <p>{t('home.over')}</p>
         ) : (
@@ -58,7 +58,7 @@ function TodayCard() {
     );
   }
   const label = st.state === 'day'
-    ? t('home.todayDay', { weekday: formatWeekday(st.day.date, locale), phase: st.day.phase })
+    ? t('home.todayDay', { weekday: formatWeekday(st.day.date, locale), phase: tc(`phases.${st.day.phase}`, st.day.phase) })
     : t('home.today');
   return (
     <section className="card today" aria-labelledby="today-label">
@@ -69,7 +69,7 @@ function TodayCard() {
 }
 
 export default function Home() {
-  const { t, tc } = useI18n();
+  const { t, tc, dates } = useI18n();
   return (
     <>
       <section style={{ padding: '1.5rem 0 1rem' }}>
@@ -78,7 +78,7 @@ export default function Home() {
           sizes="(max-width: 1100px) 100vw, 1060px" width="1200" height="450" alt={t('home.heroAlt')} />
         <h1 style={{ margin: 0 }} lang="en"><TokenChips words={HERO_WORDS} size="hero" as="span" label={event.courseTitle} /></h1>
         <p style={{ color: 'var(--white)', fontSize: '1.2rem', margin: '1.2rem 0 0.4rem', fontWeight: 600 }}>{tc('event.tagline', event.tagline)}</p>
-        <Caption>{event.datesLabel} · {event.venue.name}, San José</Caption>
+        <Caption>{dates(event.startDate, event.endDate, event.datesLabel)} · {event.venue.name}, San José</Caption>
       </section>
 
       <TodayCard />

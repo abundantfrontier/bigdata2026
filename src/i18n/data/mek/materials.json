@@ -1,0 +1,341 @@
+{
+  "decks": [
+    {
+      "day": 1,
+      "title": "Wat happen wen yu hit Enter: a one-hour walkthrough",
+      "kind": "Lecture",
+      "pages": 23,
+      "file": "materials/day1/d1-one-hour-llm-walkthrough.pdf",
+      "session": "D1-S3",
+      "source": [
+        "Monday One-Hour LLM Walkthrough — Revised (2)",
+        "Monday_One_Hour_LLM_Walkthrough",
+        "Monday_Welcome_and_Close_Coding_Assistant",
+        "Monday Welcome and Close",
+        "Monday_1_What_Happens_When_You_Hit_Enter_Coding_Assistant",
+        "Monday_1_What_Happens_When_You_Hit_Enter",
+        "Monday 1 What Happens When You Hit Enter",
+        "Monday_2_How_Machines_Read_Coding_Assistant",
+        "Monday 2 How Machines Read"
+      ]
+    },
+    {
+      "day": 1,
+      "title": "Map knowledge by hand",
+      "kind": "Hands-on session",
+      "pages": 16,
+      "file": "materials/day1/d1-2-mapping-knowledge-by-hand.pdf",
+      "session": "D1-S2",
+      "source": [
+        "Monday_2_Mapping_Knowledge_by_Hand_Coding_Assistant",
+        "Monday_3_Mapping_Knowledge_by_Hand_Coding_Assistant",
+        "Monday 3 Mapping Knowledge by Hand"
+      ]
+    },
+    {
+      "day": 1,
+      "title": "Monday one-hour challenge dem",
+      "kind": "handout",
+      "page": "prompts/1",
+      "source": [
+        "Monday_One_Hour_Challenge_Prompts.md",
+        "Monday_Coding_Assistant_Challenge_Prompts.md"
+      ]
+    },
+    {
+      "day": 1,
+      "title": "Warm-up: Di best way fi write prompt",
+      "kind": "Hands-on warm-up",
+      "pages": 20,
+      "file": "materials/day1/d1-0-warm-up-best-practices-for-prompts.pdf",
+      "source": "Monday 0 Warm-up Best Practices for Building Prompts"
+    },
+    {
+      "day": 1,
+      "title": "Wat a data science, an why it matter?",
+      "kind": "Lecture",
+      "pages": 28,
+      "file": "materials/day1/d1-intro-to-data-science.pdf",
+      "source": "Intro to Data Science"
+    },
+    {
+      "day": 1,
+      "title": "How modern research computing change ova time",
+      "kind": "Background",
+      "pages": 29,
+      "file": "materials/day1/d1-evolution-of-computing.pdf",
+      "source": "Evolution of Computing"
+    },
+    {
+      "day": 1,
+      "title": "How a digital brain mek up",
+      "kind": "Talk",
+      "pages": 19,
+      "file": "materials/day1/d1-anatomy-of-a-digital-brain.pdf",
+      "source": "Anatomy of a Digital Brain — 30-Minute Edition"
+    },
+    {
+      "day": 2,
+      "title": "From token to inference: Tuesday half-day workshop",
+      "kind": "Workshop",
+      "pages": 20,
+      "file": "materials/day2/d2-tuesday-workshop.pdf",
+      "session": "D2-S1",
+      "source": [
+        "Tuesday Half-Day Workshop — From Representations to Attention",
+        "Tuesday_Welcome_and_Close_Coding_Assistant",
+        "Tuesday Welcome and Close",
+        "Tuesday_1_From_Symbols_to_Meaning_Coding_Assistant",
+        "Tuesday 1 From Symbols to Meaning",
+        "Tuesday_2_How_a_Network_Learns_Coding_Assistant",
+        "Tuesday 2 How a Network Learns",
+        "Tuesday_3_Semantic_Search_for_Your_Graph_Coding_Assistant",
+        "Tuesday 3 Semantic Search for Your Graph",
+        "Tuesday_4_Train_a_Small_Model_on_Your_Data_Coding_Assistant"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Tuesday workshop handout",
+      "kind": "handout",
+      "page": "prompts/2",
+      "source": [
+        "Tuesday_Workshop_Student_Handout.md",
+        "Tuesday_Coding_Assistant_Challenge_Prompts.md"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Tuesday workshop notebook",
+      "kind": "Notebook",
+      "file": "materials/day2/d2-tuesday-workshop-handout.ipynb",
+      "meta": "Di handout as a Jupyter notebook, wid di starter cell dem ready fi run",
+      "session": "D2-S2",
+      "source": "Tuesday_Workshop_Student_Handout.ipynb"
+    },
+    {
+      "day": 2,
+      "title": "How fi pick a capstone dataset",
+      "kind": "Capstone planning",
+      "pages": 18,
+      "file": "materials/day2/d2-capstone-dataset-guidelines.pdf",
+      "source": [
+        "Capstone_Dataset_Selection_Guidelines (4)",
+        "Capstone_Dataset_Selection_Guidelines"
+      ],
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 2,
+      "title": "Side quest: di basic dem a machine learning",
+      "kind": "Side quest",
+      "pages": 33,
+      "file": "materials/day2/d2-sidequest-ml-basics.pdf",
+      "source": "Sidequest.ML_Basics_Lecture"
+    },
+    {
+      "day": 3,
+      "title": "Attention an generation: from weighted connection to wan token at a time",
+      "kind": "Lecture an build",
+      "pages": 29,
+      "file": "materials/day3/d3-attention-and-generation.pdf",
+      "session": "D3-S1",
+      "source": [
+        "Wednesday_Attention_and_Generation (2)",
+        "Wednesday_Attention_and_Generation"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Wednesday challenge dem",
+      "kind": "handout",
+      "page": "prompts/3",
+      "source": "Wednesday_Challenge_Prompts.md"
+    },
+    {
+      "day": 3,
+      "title": "Fine-tuning a small language model: a primer",
+      "kind": "Primer",
+      "pages": 17,
+      "file": "materials/day3/d3-fine-tuning-primer.pdf",
+      "source": "Fine-Tuning a Small Language Model A Primer"
+    },
+    {
+      "day": 3,
+      "title": "Capstone hackathon: project pitch dem",
+      "kind": "Google Slides",
+      "url": "https://docs.google.com/presentation/d/19ZsJ7Id2qeppBw7Pn4xr-hIDkpfX2ixFANOus3BtMXU/edit?slide=id.p10#slide=id.p10",
+      "meta": "Pitch yu capstone idea inna wan minute an find people fi yu team. Di link open at “Add your project slide”: duplicate di blank template, move yu copy to di end, an fill it in. Wan slide fi every idea, an no edit nobody else slide.",
+      "source": "Capstone Hackathon – Project Pitches",
+      "icon": "slides",
+      "pdf": "materials/day3/d3-capstone-pitches.pdf",
+      "pages": 22,
+      "capstone": "reference",
+      "group": "pitches"
+    },
+    {
+      "day": 3,
+      "title": "Hugging Face",
+      "kind": "Model hub",
+      "url": "https://huggingface.co/",
+      "meta": "Di main public library fi open model an dataset. Search fi a model, read it model card, an load it inna Python wid di transformers library.",
+      "capstone": "reference",
+      "group": "tools"
+    },
+    {
+      "day": 3,
+      "title": "Qwen3-0.6B pon Hugging Face",
+      "kind": "Model card",
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "meta": "Di small language model weh yu a go fine-tune inna di capstone: bout 0.6 billion parameter, small enough fi train pon a CPU. Di card cover it size, it chat format, an how fi load it.",
+      "howto": {
+        "id": "qwen-clone",
+        "label": "How fi download it inna Jupyter"
+      },
+      "capstone": "reference",
+      "group": "tools"
+    },
+    {
+      "day": 3,
+      "title": "GitHub",
+      "kind": "Code sharing",
+      "url": "https://github.com/",
+      "meta": "Weh code an notebook dem get store, version an share. Use it fi keep yu team notebook dem inna wan repository an fi find example code fi di model dem weh yu use.",
+      "capstone": "reference",
+      "group": "tools"
+    },
+    {
+      "day": 4,
+      "title": "10-hour CPU fine-tuning sprint: a Qwen3-0.6B subject chatbot",
+      "kind": "doc",
+      "page": "docs/fine-tuning-sprint",
+      "meta": "Di whole plan: timeline, team role dem, checkpoint dem an setup pon Cyclone",
+      "session": "D4-S2",
+      "source": "10-Hour CPU Fine-Tuning Sprint Qwen3-0.6B Subject Chatbot.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "How fi pick yu chatbot topic: a worksheet fi narrow it down step by step",
+      "kind": "doc",
+      "page": "docs/topic-worksheet",
+      "meta": "Narrow down a subject into a clear user, scope an source dem",
+      "session": "D4-S2",
+      "source": "Choosing Your Chatbot Topic A Guided Refinement Worksheet.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Student guide: how fi pick a subject an build yu dataset",
+      "kind": "doc",
+      "page": "docs/dataset-guide",
+      "meta": "Hour 0 to 3: fact, example, validation an di train/test split",
+      "session": "D4-S2",
+      "source": "dataset-guide.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Context prompt fi yu AI collaborator",
+      "kind": "doc",
+      "page": "docs/collaborator-prompt",
+      "meta": "Paste it inna a new chat so yu AI assistant know di project limit dem",
+      "session": "D4-S2",
+      "source": "AI Collaborator Context Prompt 10-Hour CPU Fine-Tuning Project.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Example plan: breast cancer subtype explainer from a 50-gene dataset",
+      "kind": "doc",
+      "page": "docs/example-plan",
+      "meta": "A plan weh done work out fi a prediction-style project",
+      "session": "D4-S2",
+      "source": "Plan Breast Cancer Subtype Explainer from a 50-Gene Dataset.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Fine-tuning conversation estimator",
+      "kind": "Dataset check",
+      "url": "https://abundantfrontier.github.io/finetuningconversations/",
+      "session": "D4-S2",
+      "meta": "Load yu dataset fi count it conversation dem an see if it enough fi yu model size an hardware, wid a estimate a di training time. It run inna yu browser; yu data no upload.",
+      "capstone": "reference",
+      "group": "tools"
+    },
+    {
+      "day": 4,
+      "title": "Capstone project cluster dem",
+      "kind": "Slides",
+      "pages": 2,
+      "file": "materials/day4/d4-capstone-project-clusters.pdf",
+      "meta": "Di 12 capstone proposal dem group by wat every team plan fi build, an wich project dem score most alike.",
+      "source": "Capstone_Project_Clusters",
+      "capstone": "reference",
+      "group": "pitches"
+    },
+    {
+      "day": 4,
+      "title": "Capstone project comparison",
+      "kind": "Slides",
+      "pages": 2,
+      "file": "materials/day4/d4-capstone-project-comparison.pdf",
+      "meta": "Every proposal get a score from 1 to 5 fi how hard it fi build, how original it deh, impact pon society an industry, if di data ready, an how clear di evaluation deh, wid di rubric an note pon every pitch.",
+      "source": "Capstone_Project_Comparison",
+      "capstone": "reference",
+      "group": "pitches"
+    },
+    {
+      "day": 4,
+      "title": "ChatGPT account form",
+      "kind": "Google Form",
+      "icon": "form",
+      "form": "chatgpt",
+      "meta": "Send yu full name an yu ChatGPT account email so dem can invite yu to di Capstone Club. Do dis before yu sign in deh.",
+      "source": "Account Information",
+      "capstone": "action",
+      "order": 1,
+      "due": "Do dis first"
+    },
+    {
+      "day": 4,
+      "title": "Capstone Club: join a project",
+      "kind": "Web app",
+      "icon": "link",
+      "url": "https://capstone-club-crbds-2026.utexas.chatgpt.site/",
+      "meta": "Sign in wid di ChatGPT account weh dem invite, den pick a capstone project fi join.",
+      "source": "Capstone Club — Join a Project",
+      "qr": true,
+      "capstone": "action",
+      "order": 2,
+      "due": "Den join a project"
+    },
+    {
+      "day": 5,
+      "title": "Hackathon deliverables form",
+      "kind": "Google Form",
+      "icon": "form",
+      "form": "deliverables",
+      "meta": "Wan submission fi every team: yu project question, di link dem fi yu Hugging Face model an GitHub repository, an every member name, email, GitHub, Hugging Face an LinkedIn.",
+      "capstone": "action",
+      "order": 4,
+      "due": "Due Friday 2 pm"
+    },
+    {
+      "day": 5,
+      "title": "Deliverables an team checklist",
+      "checklist": true,
+      "source": "Big Data School 2026 Deliverables and Team Check list",
+      "capstone": "action",
+      "order": 3,
+      "due": "Due Friday"
+    }
+  ]
+}

@@ -234,7 +234,62 @@
       "copyText": "Text",
       "copy": "Copy",
       "copied": "Copy done",
-      "englishNote": "Di challenge dem deh inna English."
+      "englishNote": "Di challenge dem deh inna English.",
+      "indexTitle": "Challenge prompt dem fi yu coding assistant",
+      "indexIntro": "Di hands-on challenge dem fi every day. Open a day fi copy di starter cell dem an di prompt dem inna yu notebook an yu coding assistant.",
+      "open": "Open di prompt dem"
+    },
+    "projects": {
+      "inNumbers": "Di hackathon inna number",
+      "environment": "Di technical environment weh everybody share",
+      "jumpTo": "Jump to a project",
+      "all": "All di project dem",
+      "spanish": "Spanish",
+      "english": "English",
+      "proposedBy": "Who propose it",
+      "team": "Team",
+      "students": "{n} student",
+      "question": "Di question wi want fi answer",
+      "note": "Tek note:",
+      "overview": "Project overview",
+      "building": "Wat di team a build",
+      "audience": "Who it fah",
+      "problem": "Di problem",
+      "use": "How dem a go use di model",
+      "technical": "Technical approach",
+      "topics": "Conversation topic dem fi di training",
+      "sources": "Data source dem",
+      "behavior": "How di model fi behave",
+      "approach": "How dem a go fine-tune or change di model",
+      "evaluation": "Evaluation",
+      "example": "Example a how di team want di model fi behave",
+      "exampleNote": "Dis come from di team pitch. It show wat di team want di model fi do; it no come from a model weh done train.",
+      "who": {
+        "user": "User",
+        "assistant": "Model",
+        "model": "Model",
+        "data": "Data"
+      },
+      "success": "How fi know it work",
+      "more": "More project",
+      "allUp": "All di project dem ↑",
+      "pitch": "Di original project pitch",
+      "slideAlt": "Di original pitch slide fi {name}, page {n} inna di project pitch deck.",
+      "enlarge": "Mek di pitch slide fi {name} big",
+      "slideCaption": "Di original student project pitch, slide {n} inna “{deck}.”",
+      "fullSize": "See it full size",
+      "download": "Download",
+      "slideLabel": "Pitch slide fi {name}",
+      "close": "Close",
+      "deliverables": "Project deliverables",
+      "soon": "A come soon",
+      "shareText": "{name}: {summary} · {event} capstone hackathon.",
+      "share": "Share di project",
+      "shareLabel": "Share {name}",
+      "copied": "Link copy",
+      "copy": "Copy di project link",
+      "email": "Email",
+      "moreShare": "More…"
     }
   },
   "content": {
@@ -352,6 +407,16 @@
             "unclear": "Wat still no clear?",
             "pace": "How di pace did stay tideh?"
           }
+        },
+        "chatgpt": {
+          "title": "ChatGPT account fi di Capstone Club",
+          "intro": "Gi wi yu full name an di email address fi yu ChatGPT account so di organizer dem can invite yu to di Capstone Club, weh yu pick a project fi join.",
+          "button": "Send mi ChatGPT email"
+        },
+        "deliverables": {
+          "title": "Hackathon deliverables",
+          "intro": "Wan submission fi every team, before di Friday presentation dem: yu project question, yu Hugging Face model, yu GitHub repository, an yu team member dem.",
+          "button": "Send di deliverables"
         }
       },
       "options": {

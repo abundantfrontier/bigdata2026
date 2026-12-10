@@ -1,0 +1,205 @@
+{
+  "title": "Lista de entregables y del equipo",
+  "intro": "Todo lo que tu equipo necesita para las presentaciones del viernes, en orden. Marca cada elemento al terminarlo. Tus marcas se guardan solo en este navegador, así que cada integrante del equipo tiene su propia copia.",
+  "items": [
+    {
+      "id": "roles",
+      "title": "Roles del proyecto",
+      "desc": "Pónganse de acuerdo sobre quién hace qué: por ejemplo, el conjunto de datos, el entrenamiento, las pruebas, GitHub y la presentación. Cada persona debe saber cuál es su parte y a quién pedirle ayuda."
+    },
+    {
+      "id": "plan",
+      "title": "Plan del proyecto (con cronograma)",
+      "desc": "Escriban los pasos desde el conjunto de datos hasta la demostración, con un tiempo para cada uno y puntos de control, para saber a tiempo si se están atrasando."
+    },
+    {
+      "id": "repo",
+      "title": "Crear el repositorio del proyecto en GitHub",
+      "desc": "Creen un solo repositorio para el equipo. Ahí van a estar su código, el conjunto de datos, los resultados y las diapositivas.",
+      "children": [
+        {
+          "id": "repo-members",
+          "title": "Agregar a los integrantes del equipo al repositorio",
+          "desc": "Inviten a cada integrante como colaborador para que todos puedan subir cambios."
+        },
+        {
+          "id": "readme",
+          "title": "Actualizar README.md",
+          "desc": "El README es la portada de su proyecto. Complétenlo pronto y manténganlo al día.",
+          "children": [
+            {
+              "id": "readme-description",
+              "title": "Descripción del proyecto, con la pregunta que quieren responder",
+              "desc": "Un párrafo corto sobre qué hace el modelo, para quién es y qué pregunta responde."
+            },
+            {
+              "id": "readme-pitch",
+              "title": "Diapositiva de la propuesta",
+              "desc": "Agreguen su diapositiva de la presentación de propuestas de proyectos, o un enlace a ella."
+            },
+            {
+              "id": "readme-plan",
+              "title": "Plan del proyecto",
+              "desc": "Copien su plan y su cronograma."
+            },
+            {
+              "id": "readme-team",
+              "title": "Integrantes del equipo",
+              "desc": "Una sección para cada integrante del equipo.",
+              "children": [
+                {
+                  "id": "readme-team-picture",
+                  "title": "Foto",
+                  "desc": "Una foto de cada integrante."
+                },
+                {
+                  "id": "readme-team-university",
+                  "title": "Universidad",
+                  "desc": "La universidad o institución de cada integrante."
+                },
+                {
+                  "id": "readme-team-contact",
+                  "title": "Forma de contacto (correo, LinkedIn, etc.)",
+                  "desc": "Cómo pueden contactar a cada integrante después de la escuela."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dataset",
+      "title": "Recolección o creación del conjunto de datos",
+      "desc": "Reúnan o escriban los ejemplos con los que van a entrenar, revísenlos para encontrar errores y aparten algunos como conjunto de prueba que el modelo nunca vea durante el entrenamiento."
+    },
+    {
+      "id": "base-test",
+      "title": "Pruebas del modelo base (Qwen3-0.6B)",
+      "desc": "Háganle sus preguntas de prueba al modelo sin modificar y guarden sus respuestas. Esa es la línea base con la que van a comparar."
+    },
+    {
+      "id": "fine-tune",
+      "title": "Creación o ajuste fino (fine-tuning) del modelo",
+      "desc": "Hagan el ajuste fino de Qwen3-0.6B con su conjunto de datos. Anoten la configuración que usaron y cuánto tardó el entrenamiento."
+    },
+    {
+      "id": "model-test",
+      "title": "Pruebas del modelo (Qwen sin modificar vs. resultados del modelo ajustado)",
+      "desc": "Háganle al modelo ajustado las mismas preguntas de prueba que al modelo base y comparen las respuestas lado a lado."
+    },
+    {
+      "id": "hf-upload",
+      "title": "Subir el modelo a Hugging Face",
+      "desc": "Suban el modelo ajustado a Hugging Face con una ficha del modelo (model card) corta que diga qué hace y cómo se entrenó."
+    },
+    {
+      "id": "slides",
+      "title": "Diapositivas de la presentación",
+      "desc": "Las diapositivas para la presentación del viernes: 7 minutos para presentar y luego 3 minutos para preguntas.",
+      "children": [
+        {
+          "id": "slides-team",
+          "title": "Integrantes del equipo",
+          "desc": "Quiénes forman el equipo."
+        },
+        {
+          "id": "slides-description",
+          "title": "Descripción del proyecto, con la pregunta",
+          "desc": "Qué construyeron y qué pregunta responde."
+        },
+        {
+          "id": "slides-dataset",
+          "title": "Descripción del conjunto de datos",
+          "desc": "De dónde vienen los datos, cuántos ejemplos hay y cómo los revisaron."
+        },
+        {
+          "id": "slides-compute",
+          "title": "Recursos computacionales usados",
+          "desc": "El hardware en el que entrenaron (núcleos de CPU, memoria) y cuánto tardó el entrenamiento."
+        },
+        {
+          "id": "slides-method",
+          "title": "Método usado para crear o ajustar el modelo",
+          "desc": "El enfoque y la configuración principal del entrenamiento."
+        },
+        {
+          "id": "slides-results",
+          "title": "Resultados de las pruebas",
+          "desc": "Modelo base vs. modelo ajustado en su conjunto de prueba."
+        },
+        {
+          "id": "slides-demo",
+          "title": "Demostración en vivo del modelo",
+          "desc": "Planeen una demostración corta que quepa en sus 7 minutos: unas pocas preguntas que muestren lo que el modelo hace bien."
+        }
+      ]
+    },
+    {
+      "id": "repo-updates",
+      "title": "Actualizaciones del repositorio en GitHub",
+      "desc": "Antes de presentar, asegúrense de que el repositorio tenga todo lo que alguien necesita para entender y reutilizar su trabajo.",
+      "children": [
+        {
+          "id": "repo-hf-url",
+          "title": "URL del modelo en Hugging Face",
+          "desc": "Enlace al modelo que subieron."
+        },
+        {
+          "id": "repo-dataset",
+          "title": "Conjunto de datos",
+          "desc": "Agreguen el conjunto de datos, o un enlace a él si es demasiado grande."
+        },
+        {
+          "id": "repo-method",
+          "title": "Descripción y método del ajuste fino del modelo",
+          "desc": "Los pasos y la configuración, para que otra persona pueda repetirlo."
+        },
+        {
+          "id": "repo-slides",
+          "title": "Diapositivas de la presentación (PDF)",
+          "desc": "Agreguen la presentación final en PDF."
+        },
+        {
+          "id": "repo-results",
+          "title": "Resultados de las pruebas",
+          "desc": "La comparación entre las respuestas del modelo base y las del modelo ajustado."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practicar la presentación (7 minutos + 3 minutos para preguntas)",
+      "desc": "Cada equipo tiene 7 minutos para presentar y luego 3 minutos para preguntas. Ensáyenla en equipo y tomen el tiempo, incluida la demostración en vivo.",
+      "children": [
+        {
+          "id": "practice-recording",
+          "title": "Grabación de la demostración en vivo como respaldo",
+          "desc": "Graben la demostración por si la demostración en vivo falla ese día."
+        },
+        {
+          "id": "practice-1",
+          "title": "Primer ensayo",
+          "desc": "Un ensayo completo y cronometrado, con las diapositivas y la demostración."
+        },
+        {
+          "id": "practice-2",
+          "title": "Segundo ensayo",
+          "desc": "Ensayen otra vez después de corregir lo que no funcionó la primera vez, y asegúrense de terminar en 7 minutos o menos."
+        }
+      ]
+    },
+    {
+      "id": "deliverables-form",
+      "title": "Llenar el formulario CRBDS 2026 · Hackathon Deliverables Form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
+      "highlight": true,
+      "desc": "Un envío por equipo: la pregunta de su proyecto, los enlaces a su modelo en Hugging Face y a su repositorio en GitHub, y los datos de cada integrante. Pueden editar sus respuestas después."
+    }
+  ],
+  "reminder": {
+    "text": "No lo olviden: una persona de cada equipo debe llenar el formulario CRBDS 2026 · Hackathon Deliverables Form antes de las presentaciones del viernes.",
+    "button": "Abrir el formulario de entregables",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform"
+  }
+}

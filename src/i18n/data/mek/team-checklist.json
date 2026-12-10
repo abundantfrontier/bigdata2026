@@ -1,0 +1,205 @@
+{
+  "title": "Deliverables an team checklist",
+  "intro": "Everyting yu team need fi di Friday presentation dem, inna order. Check off di item dem as yu finish dem. Yu check dem save inna dis browser alone, so every team member keep dem own copy.",
+  "items": [
+    {
+      "id": "roles",
+      "title": "Project role dem",
+      "desc": "Agree who a do wat: fi example dataset, training, testing, GitHub an di presentation. Everybody fi know dem part an who fi aks fi help."
+    },
+    {
+      "id": "plan",
+      "title": "Project plan (put in di time frame)",
+      "desc": "Write down di step dem from dataset to demo, wid a time fi each wan an checkpoint dem, so yu know early if yu a fall behind."
+    },
+    {
+      "id": "repo",
+      "title": "Mek di project GitHub repo",
+      "desc": "Mek wan repository fi di team. Dat a weh yu code, dataset, result dem an slide dem a go live.",
+      "children": [
+        {
+          "id": "repo-members",
+          "title": "Put di team member dem inna di repo",
+          "desc": "Invite every member as a collaborator so everybody can push change."
+        },
+        {
+          "id": "readme",
+          "title": "Update README.md",
+          "desc": "Di README a di front page a yu project. Fill it in early an keep it up to date.",
+          "children": [
+            {
+              "id": "readme-description",
+              "title": "Project description, wid di question yu want fi answer",
+              "desc": "A short paragraph bout wat di model do, who it fah, an di question it answer."
+            },
+            {
+              "id": "readme-pitch",
+              "title": "Pitch deck slide",
+              "desc": "Put in yu slide from di project pitch deck, or a link to it."
+            },
+            {
+              "id": "readme-plan",
+              "title": "Project plan",
+              "desc": "Copy in yu plan an yu time frame."
+            },
+            {
+              "id": "readme-team",
+              "title": "Team member dem",
+              "desc": "A section fi every member a di team.",
+              "children": [
+                {
+                  "id": "readme-team-picture",
+                  "title": "Picture",
+                  "desc": "A photo a every member."
+                },
+                {
+                  "id": "readme-team-university",
+                  "title": "University",
+                  "desc": "Every member university or institution."
+                },
+                {
+                  "id": "readme-team-contact",
+                  "title": "How fi contact dem (email, LinkedIn, an so)",
+                  "desc": "How people can reach every member afta di school."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dataset",
+      "title": "Collect or mek di dataset",
+      "desc": "Gather or write di example dem weh yu a go train pon, check dem fi mistake, an put some aside as a test set weh di model never see inna training."
+    },
+    {
+      "id": "base-test",
+      "title": "Test di base model (Qwen3-0.6B)",
+      "desc": "Aks di model weh nobody change yu test question dem an save di answer dem. Dis a di baseline weh yu a go compare wid."
+    },
+    {
+      "id": "fine-tune",
+      "title": "Mek or fine-tune di model",
+      "desc": "Fine-tune Qwen3-0.6B pon yu dataset. Write down di setting dem weh yu use an how long di training tek."
+    },
+    {
+      "id": "model-test",
+      "title": "Test di model (Qwen weh nobody change vs. di fine-tune result dem)",
+      "desc": "Aks di fine-tune model di same test question dem weh yu aks di base model an compare di answer dem side by side."
+    },
+    {
+      "id": "hf-upload",
+      "title": "Upload di model pon Hugging Face",
+      "desc": "Upload di fine-tune model pon Hugging Face wid a short model card weh say wat it do an how dem train it."
+    },
+    {
+      "id": "slides",
+      "title": "Presentation slide deck",
+      "desc": "Di deck fi di Friday presentation: 7 minute fi present, den 3 minute fi question.",
+      "children": [
+        {
+          "id": "slides-team",
+          "title": "Team member dem",
+          "desc": "Who deh pon di team."
+        },
+        {
+          "id": "slides-description",
+          "title": "Project description, wid di question",
+          "desc": "Wat yu build an di question it answer."
+        },
+        {
+          "id": "slides-dataset",
+          "title": "Dataset description",
+          "desc": "Weh di data come from, how much example, an how yu check it."
+        },
+        {
+          "id": "slides-compute",
+          "title": "Di computing resource dem weh yu use",
+          "desc": "Di hardware weh yu train pon (CPU core, memory) an how long di training tek."
+        },
+        {
+          "id": "slides-method",
+          "title": "Di method weh yu use fi mek or fine-tune di model",
+          "desc": "Di approach an di main training setting dem."
+        },
+        {
+          "id": "slides-results",
+          "title": "Test result dem",
+          "desc": "Base model vs. fine-tune model pon yu test set."
+        },
+        {
+          "id": "slides-demo",
+          "title": "Live demo a di model",
+          "desc": "Plan a short demo weh fit inna yu 7 minute: a few question weh show wat di model do good."
+        }
+      ]
+    },
+    {
+      "id": "repo-updates",
+      "title": "GitHub repo update dem",
+      "desc": "Before yu present, mek sure di repo have everyting weh somebody need fi understand an use yu work again.",
+      "children": [
+        {
+          "id": "repo-hf-url",
+          "title": "Hugging Face model URL",
+          "desc": "Link to di model weh yu upload."
+        },
+        {
+          "id": "repo-dataset",
+          "title": "Dataset",
+          "desc": "Put in di dataset, or a link to it if it too big."
+        },
+        {
+          "id": "repo-method",
+          "title": "Description an method a how yu fine-tune di model",
+          "desc": "Di step dem an di setting dem, so somebody else coulda do it again."
+        },
+        {
+          "id": "repo-slides",
+          "title": "Presentation slide deck (PDF)",
+          "desc": "Put in di final deck as a PDF."
+        },
+        {
+          "id": "repo-results",
+          "title": "Test result dem",
+          "desc": "Di comparison a di base answer dem an di fine-tune answer dem."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice di presentation (7 minute + 3 minute fi question)",
+      "desc": "Every team have 7 minute fi present, den 3 minute fi question. Run through it as a team an time it, wid di live demo too.",
+      "children": [
+        {
+          "id": "practice-recording",
+          "title": "Record di live demo as a backup",
+          "desc": "Record di demo in case di live wan fail pon di day."
+        },
+        {
+          "id": "practice-1",
+          "title": "First practice",
+          "desc": "A full run-through wid di slide dem an di demo, an time it."
+        },
+        {
+          "id": "practice-2",
+          "title": "Second practice",
+          "desc": "Run through it again afta yu fix wat never work di first time, an mek sure yu finish inna 7 minute."
+        }
+      ]
+    },
+    {
+      "id": "deliverables-form",
+      "title": "Fill out di CRBDS 2026 · Hackathon Deliverables Form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
+      "highlight": true,
+      "desc": "Wan submission fi every team: yu project question, di link dem fi yu Hugging Face model an GitHub repository, an every member detail dem. Yu can change yu answer dem lata."
+    }
+  ],
+  "reminder": {
+    "text": "No figet: wan person from every team haffi fill out di CRBDS 2026 · Hackathon Deliverables Form before di Friday presentation dem.",
+    "button": "Open di deliverables form",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform"
+  }
+}

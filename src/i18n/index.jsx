@@ -5,6 +5,41 @@ import mek from './mek.json';
 import pt from './pt.json';
 import fr from './fr.json';
 
+/** Translations of whole data files: data/<lang>/<name>.json, same shape as src/data. */
+const DATA = import.meta.glob('./data/*/*.json', { eager: true, import: 'default' });
+const dataFor = (lang, name) => DATA[`./data/${lang}/${name}.json`];
+/** Translated Markdown pages: src/content/<lang>/<name>.md. Code blocks stay as in English. */
+const MD = import.meta.glob('../content/*/*.md', { eager: true, query: '?raw', import: 'default' });
+
+// Values that must always come from the English file.
+const FIXED = new Set(['id', 'url', 'file', 'pdf', 'page', 'form', 'assets', 'theme', 'googleFormUrl', 'source',
+  'session', 'icon', 'qr', 'capstone', 'group', 'order', 'day', 'pages', 'key', 'role', 'code', 'highlight',
+  'checklist', 'pitchPage', 'teamSize', 'languages', 'hashtags', 'deliverables', 'teamMembers', 'proposers']);
+const matchKey = (o) => (o && typeof o === 'object'
+  ? o.id ?? o.key ?? o.file ?? o.url ?? o.page ?? o.form ?? (o.checklist ? 'checklist' : undefined) : undefined);
+
+/** The English data with translated text laid over it. Structure, links and ids stay English. */
+function overlay(en, tr) {
+  if (tr == null) return en;
+  if (typeof en === 'string') return typeof tr === 'string' && tr ? tr : en;
+  if (Array.isArray(en)) {
+    if (!Array.isArray(tr)) return en;
+    const byKey = new Map(tr.map((x) => [matchKey(x), x]).filter(([k]) => k !== undefined));
+    if (en.every((x) => typeof x === 'string')) return tr.length === en.length ? en.map((x, i) => overlay(x, tr[i])) : en;
+    return en.map((x, i) => {
+      const k = matchKey(x);
+      return overlay(x, k !== undefined ? byKey.get(k) : tr[i]);
+    });
+  }
+  if (en && typeof en === 'object') {
+    if (typeof tr !== 'object') return en;
+    const out = {};
+    for (const [k, v] of Object.entries(en)) out[k] = FIXED.has(k) ? v : overlay(v, tr[k]);
+    return out;
+  }
+  return en;
+}
+
 /**
  * Site languages. English is the default.
  * - ui:      interface text, by key (falls back to English)
@@ -80,7 +115,25 @@ export function I18nProvider({ children }) {
       if (lang === 'es' && s.titleEs) return s.titleEs;
       return tc(`sessions.${s.id}`, s.title);
     };
-    return { lang, setLang, info, locale: info.locale, t, tx, tc, st };
+    /** A data file in the current language, e.g. td('projects', projectsJson). */
+    const td = (name, enData) => (lang === 'en' ? enData : overlay(enData, dataFor(lang, name)));
+    /** "A, B and C" in the current language. */
+    const list = (items) => {
+      try { return new Intl.ListFormat(info.locale, { type: 'conjunction' }).format(items); } catch { return items.join(', '); }
+    };
+    /** A Markdown page in the current language: { text, lang } (falls back to English). */
+    const md = (name, enText) => {
+      const v = lang === 'en' ? undefined : MD[`../content/${lang}/${name}.md`];
+      return v ? { text: v, lang: info.html } : { text: enText, lang: 'en' };
+    };
+    /** The event's dates, e.g. "December 7–11, 2026", in the current language. */
+    const dates = (start, end, fallback) => {
+      try {
+        const d = (s) => new Date(`${s}T12:00:00`);
+        return new Intl.DateTimeFormat(info.locale, { year: 'numeric', month: 'long', day: 'numeric' }).formatRange(d(start), d(end));
+      } catch { return fallback; }
+    };
+    return { lang, setLang, info, locale: info.locale, t, tx, tc, st, td, list, md, dates };
   }, [lang, info]);
 
   return <I18n.Provider value={value}>{children}</I18n.Provider>;

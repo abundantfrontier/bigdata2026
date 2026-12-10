@@ -17,11 +17,11 @@ function OrgList({ list }) {
 }
 
 export default function About() {
-  const { t } = useI18n();
+  const { t, tc } = useI18n();
   return (
     <>
       <h1>{t('about.title')}</h1>
-      <Caption>{event.name} · {event.edition}</Caption>
+      <Caption>{event.name} · {tc('event.edition', event.edition)}</Caption>
       <p>{t('about.body')}</p>
       <p><a href={event.officialUrl}>{t('about.official')}</a></p>
 

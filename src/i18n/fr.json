@@ -230,13 +230,70 @@
       "copyText": "Texte",
       "copy": "Copier",
       "copied": "Copié",
-      "englishNote": "Les défis sont en anglais. Vous pouvez écrire à votre assistant en français."
+      "englishNote": "Les défis sont en anglais. Vous pouvez écrire à votre assistant en français.",
+      "indexTitle": "Prompts des défis pour l'assistant de programmation",
+      "indexIntro": "Les défis pratiques de chaque jour. Ouvrez un jour pour copier ses cellules de départ et ses prompts dans votre notebook et votre assistant de programmation.",
+      "open": "Ouvrir les prompts"
+    },
+    "projects": {
+      "inNumbers": "Le hackathon en chiffres",
+      "environment": "Environnement technique commun",
+      "jumpTo": "Aller à un projet",
+      "all": "Tous les projets",
+      "spanish": "Espagnol",
+      "english": "Anglais",
+      "proposedBy": "Proposé par",
+      "team": "Équipe",
+      "students": "{n} étudiants",
+      "question": "La question à laquelle nous voulons répondre",
+      "note": "Remarque :",
+      "overview": "Présentation du projet",
+      "building": "Ce que l'équipe construit",
+      "audience": "Pour qui",
+      "problem": "Le problème",
+      "use": "Comment le modèle sera utilisé",
+      "technical": "Approche technique",
+      "topics": "Thèmes des conversations d'entraînement",
+      "sources": "Sources de données",
+      "behavior": "Comportement proposé du modèle",
+      "approach": "Approche d'affinage ou de modification",
+      "evaluation": "Évaluation",
+      "example": "Exemple du comportement souhaité du modèle",
+      "exampleNote": "Tiré de la proposition de l'équipe. Il montre ce que l'équipe veut que le modèle fasse ; ce n'est pas un résultat d'un modèle entraîné.",
+      "who": {
+        "user": "Utilisateur",
+        "assistant": "Modèle",
+        "model": "Modèle",
+        "data": "Données"
+      },
+      "success": "Critères de réussite",
+      "more": "Autres projets",
+      "allUp": "Tous les projets ↑",
+      "pitch": "Proposition de projet originale",
+      "slideAlt": "La diapositive originale de la proposition de {name}, page {n} de la présentation des propositions de projets.",
+      "enlarge": "Agrandir la diapositive de la proposition de {name}",
+      "slideCaption": "La proposition de projet originale des étudiants, diapositive {n} de « {deck} ».",
+      "fullSize": "Voir en taille réelle",
+      "download": "Télécharger",
+      "slideLabel": "Diapositive de la proposition de {name}",
+      "close": "Fermer",
+      "deliverables": "Livrables du projet",
+      "soon": "À venir",
+      "shareText": "{name} : {summary} · Hackathon du projet final de {event}.",
+      "share": "Partager le projet",
+      "shareLabel": "Partager {name}",
+      "copied": "Lien copié",
+      "copy": "Copier le lien du projet",
+      "email": "E-mail",
+      "moreShare": "Plus…"
     }
   },
   "content": {
     "event": {
       "tagline": "Cinq jours pour construire une IA générative à partir de zéro.",
-      "description": "Les matinées sont consacrées au code en direct. Les après-midi sont des travaux pratiques. Votre équipe utilise un vrai jeu de données toute la semaine pour construire, évaluer et présenter un projet final."
+      "description": "Les matinées sont consacrées au code en direct. Les après-midi sont des travaux pratiques. Votre équipe utilise un vrai jeu de données toute la semaine pour construire, évaluer et présenter un projet final.",
+      "edition": "10e édition",
+      "address": "1,3 km au nord de l’ambassade des États-Unis, Pavas, San José, Costa Rica"
     },
     "days": {
       "1": "Comment les machines lisent",
@@ -348,6 +405,16 @@
             "unclear": "Qu'est-ce qui n'est pas encore clair ?",
             "pace": "Comment était le rythme aujourd'hui ?"
           }
+        },
+        "chatgpt": {
+          "title": "Compte ChatGPT pour le Capstone Club",
+          "intro": "Indiquez votre nom complet et l'adresse e-mail de votre compte ChatGPT pour que les organisateurs puissent vous inviter au Capstone Club, où vous choisissez un projet à rejoindre.",
+          "button": "Envoyer mon e-mail ChatGPT"
+        },
+        "deliverables": {
+          "title": "Livrables du hackathon",
+          "intro": "Un envoi par équipe, avant les présentations de vendredi : la question de votre projet, votre modèle Hugging Face, votre dépôt GitHub et les membres de votre équipe.",
+          "button": "Envoyer les livrables"
         }
       },
       "options": {
@@ -355,6 +422,19 @@
         "Just right": "Juste bien",
         "Too fast": "Trop rapide"
       }
+    },
+    "phases": {
+      "DECONSTRUCT": "DÉCONSTRUIRE",
+      "RECONSTRUCT": "RECONSTRUIRE",
+      "APPLY": "APPLIQUER"
+    },
+    "steps": {
+      "Wrap": "Envelopper",
+      "Tokenize": "Tokeniser",
+      "Embed": "Plonger",
+      "Layers": "Couches",
+      "Score": "Noter",
+      "Pick": "Choisir"
     }
   }
 }

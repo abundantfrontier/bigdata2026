@@ -63,7 +63,7 @@ export default function GetReady() {
       <div className="card">
         <dl className="kv">
           <dt>{t('getready.place')}</dt><dd>{event.venue.name}, {event.venue.building}</dd>
-          <dt>{t('getready.address')}</dt><dd>{event.venue.address}</dd>
+          <dt>{t('getready.address')}</dt><dd>{tc('event.address', event.venue.address)}</dd>
           <dt>{t('getready.hours')}</dt><dd>{t('getready.hoursValue', { hours: event.dailyHours })}</dd>
           {gr.onSite.map((o, i) => (
             <Fragment key={o.label}><dt>{tc(`getready.onSite.${i}`, o.label)}</dt><dd><Val v={o.value} /></dd></Fragment>

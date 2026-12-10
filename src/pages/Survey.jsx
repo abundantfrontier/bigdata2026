@@ -98,7 +98,7 @@ function FormPicker() {
               <h3>{title}</h3>
               <p>{tc(`survey.forms.${key}.intro`, f.intro)}</p>
               <div className="btn-row">
-                <Link className="btn primary" to={`/survey?form=${key}`}>{f.button || t('survey.take')}</Link>
+                <Link className="btn primary" to={`/survey?form=${key}`}>{(f.button && tc(`survey.forms.${key}.button`, f.button)) || t('survey.take')}</Link>
                 <QrButton form={key} title={title} />
               </div>
               {f.icon && <Share url={`${event.siteUrl}#/survey?form=${key}`} title={title} />}

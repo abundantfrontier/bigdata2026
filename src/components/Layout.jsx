@@ -57,7 +57,7 @@ export function LanguagePicker() {
 
 export default function Layout() {
   const phase = currentPhase();
-  const { t, info } = useI18n();
+  const { t, tc, info, dates } = useI18n();
   return (
     <>
       <a className="skip-link" href="#main">{t('common.skip')}</a>
@@ -66,11 +66,11 @@ export default function Layout() {
           <div className="header-top">
             <Link to="/" className="eyebrow" lang="en">Costa Rica Big Data School</Link>
             <div className="header-right">
-              <div className="phase-nav" aria-label={t('common.phases')} lang="en">
+              <div className="phase-nav" aria-label={t('common.phases')}>
                 {event.phases.map((p, i) => (
                   <span key={p}>
                     {i > 0 && <span className="sep" aria-hidden="true">· </span>}
-                    <span className={p === phase ? 'on' : ''} aria-current={p === phase ? 'step' : undefined}>{p}</span>
+                    <span className={p === phase ? 'on' : ''} aria-current={p === phase ? 'step' : undefined}>{tc(`phases.${p}`, p)}</span>
                   </span>
                 ))}
               </div>
@@ -101,7 +101,7 @@ export default function Layout() {
           </div>
         </div>
         <div className="wrap footer-meta">
-          {event.name} · {event.datesLabel} · <a href={event.officialUrl}>{t('common.officialPage')}</a> · <a href={`mailto:${event.contact.email}`}>{event.contact.email}</a>
+          {event.name} · {dates(event.startDate, event.endDate, event.datesLabel)} · <a href={event.officialUrl}>{t('common.officialPage')}</a> · <a href={`mailto:${event.contact.email}`}>{event.contact.email}</a>
         </div>
       </footer>
     </>

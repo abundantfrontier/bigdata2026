@@ -1,0 +1,341 @@
+{
+  "decks": [
+    {
+      "day": 1,
+      "title": "Ce qui se passe quand vous appuyez sur Entrée : un parcours d'une heure",
+      "kind": "Cours",
+      "pages": 23,
+      "file": "materials/day1/d1-one-hour-llm-walkthrough.pdf",
+      "session": "D1-S3",
+      "source": [
+        "Monday One-Hour LLM Walkthrough — Revised (2)",
+        "Monday_One_Hour_LLM_Walkthrough",
+        "Monday_Welcome_and_Close_Coding_Assistant",
+        "Monday Welcome and Close",
+        "Monday_1_What_Happens_When_You_Hit_Enter_Coding_Assistant",
+        "Monday_1_What_Happens_When_You_Hit_Enter",
+        "Monday 1 What Happens When You Hit Enter",
+        "Monday_2_How_Machines_Read_Coding_Assistant",
+        "Monday 2 How Machines Read"
+      ]
+    },
+    {
+      "day": 1,
+      "title": "Cartographier le savoir à la main",
+      "kind": "Séance pratique",
+      "pages": 16,
+      "file": "materials/day1/d1-2-mapping-knowledge-by-hand.pdf",
+      "session": "D1-S2",
+      "source": [
+        "Monday_2_Mapping_Knowledge_by_Hand_Coding_Assistant",
+        "Monday_3_Mapping_Knowledge_by_Hand_Coding_Assistant",
+        "Monday 3 Mapping Knowledge by Hand"
+      ]
+    },
+    {
+      "day": 1,
+      "title": "Défis d'une heure du lundi",
+      "kind": "Défis",
+      "page": "prompts/1",
+      "source": [
+        "Monday_One_Hour_Challenge_Prompts.md",
+        "Monday_Coding_Assistant_Challenge_Prompts.md"
+      ]
+    },
+    {
+      "day": 1,
+      "title": "Échauffement : bonnes pratiques pour les prompts",
+      "kind": "Échauffement pratique",
+      "pages": 20,
+      "file": "materials/day1/d1-0-warm-up-best-practices-for-prompts.pdf",
+      "source": "Monday 0 Warm-up Best Practices for Building Prompts"
+    },
+    {
+      "day": 1,
+      "title": "Qu'est-ce que la science des données, et pourquoi est-ce important ?",
+      "kind": "Cours",
+      "pages": 28,
+      "file": "materials/day1/d1-intro-to-data-science.pdf",
+      "source": "Intro to Data Science"
+    },
+    {
+      "day": 1,
+      "title": "Évolution du calcul scientifique moderne",
+      "kind": "Contexte",
+      "pages": 29,
+      "file": "materials/day1/d1-evolution-of-computing.pdf",
+      "source": "Evolution of Computing"
+    },
+    {
+      "day": 1,
+      "title": "Anatomie d'un cerveau numérique",
+      "kind": "Conférence",
+      "pages": 19,
+      "file": "materials/day1/d1-anatomy-of-a-digital-brain.pdf",
+      "source": "Anatomy of a Digital Brain — 30-Minute Edition"
+    },
+    {
+      "day": 2,
+      "title": "Des tokens à l'inférence : atelier de la demi-journée du mardi",
+      "kind": "Atelier",
+      "pages": 20,
+      "file": "materials/day2/d2-tuesday-workshop.pdf",
+      "session": "D2-S1",
+      "source": [
+        "Tuesday Half-Day Workshop — From Representations to Attention",
+        "Tuesday_Welcome_and_Close_Coding_Assistant",
+        "Tuesday Welcome and Close",
+        "Tuesday_1_From_Symbols_to_Meaning_Coding_Assistant",
+        "Tuesday 1 From Symbols to Meaning",
+        "Tuesday_2_How_a_Network_Learns_Coding_Assistant",
+        "Tuesday 2 How a Network Learns",
+        "Tuesday_3_Semantic_Search_for_Your_Graph_Coding_Assistant",
+        "Tuesday 3 Semantic Search for Your Graph",
+        "Tuesday_4_Train_a_Small_Model_on_Your_Data_Coding_Assistant"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Fiche de l'atelier du mardi",
+      "kind": "Défis",
+      "page": "prompts/2",
+      "source": [
+        "Tuesday_Workshop_Student_Handout.md",
+        "Tuesday_Coding_Assistant_Challenge_Prompts.md"
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Notebook de l'atelier du mardi",
+      "kind": "Notebook",
+      "file": "materials/day2/d2-tuesday-workshop-handout.ipynb",
+      "meta": "La fiche sous forme de notebook Jupyter, avec les cellules de départ prêtes à exécuter",
+      "session": "D2-S2",
+      "source": "Tuesday_Workshop_Student_Handout.ipynb"
+    },
+    {
+      "day": 2,
+      "title": "Choisir un jeu de données pour le projet final",
+      "kind": "Planification du projet final",
+      "pages": 18,
+      "file": "materials/day2/d2-capstone-dataset-guidelines.pdf",
+      "source": [
+        "Capstone_Dataset_Selection_Guidelines (4)",
+        "Capstone_Dataset_Selection_Guidelines"
+      ],
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 2,
+      "title": "Quête secondaire : les bases de l'apprentissage automatique",
+      "kind": "Quête secondaire",
+      "pages": 33,
+      "file": "materials/day2/d2-sidequest-ml-basics.pdf",
+      "source": "Sidequest.ML_Basics_Lecture"
+    },
+    {
+      "day": 3,
+      "title": "Attention et génération : des connexions pondérées à un token à la fois",
+      "kind": "Cours et construction",
+      "pages": 29,
+      "file": "materials/day3/d3-attention-and-generation.pdf",
+      "session": "D3-S1",
+      "source": [
+        "Wednesday_Attention_and_Generation (2)",
+        "Wednesday_Attention_and_Generation"
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Défis du mercredi",
+      "kind": "Défis",
+      "page": "prompts/3",
+      "source": "Wednesday_Challenge_Prompts.md"
+    },
+    {
+      "day": 3,
+      "title": "Affiner un petit modèle de langage : une introduction",
+      "kind": "Introduction",
+      "pages": 17,
+      "file": "materials/day3/d3-fine-tuning-primer.pdf",
+      "source": "Fine-Tuning a Small Language Model A Primer"
+    },
+    {
+      "day": 3,
+      "title": "Hackathon du projet final : propositions de projets",
+      "kind": "Google Slides",
+      "url": "https://docs.google.com/presentation/d/19ZsJ7Id2qeppBw7Pn4xr-hIDkpfX2ixFANOus3BtMXU/edit?slide=id.p10#slide=id.p10",
+      "meta": "Présentez votre idée de projet final en une minute et recrutez une équipe. Le lien s'ouvre sur « Add your project slide » : dupliquez le modèle vierge, déplacez votre copie à la fin et remplissez-la. Une diapositive par idée, et ne modifiez pas la diapositive de quelqu'un d'autre.",
+      "source": "Capstone Hackathon – Project Pitches",
+      "icon": "slides",
+      "pdf": "materials/day3/d3-capstone-pitches.pdf",
+      "pages": 22,
+      "capstone": "reference",
+      "group": "pitches"
+    },
+    {
+      "day": 3,
+      "title": "Hugging Face",
+      "kind": "Plateforme de modèles",
+      "url": "https://huggingface.co/",
+      "meta": "La principale bibliothèque publique de modèles et de jeux de données ouverts. Cherchez un modèle, lisez sa fiche de modèle et chargez-le en Python avec la bibliothèque transformers.",
+      "capstone": "reference",
+      "group": "tools"
+    },
+    {
+      "day": 3,
+      "title": "Qwen3-0.6B sur Hugging Face",
+      "kind": "Fiche de modèle",
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "meta": "Le petit modèle de langage que vous allez affiner dans le projet final : environ 0,6 milliard de paramètres, assez petit pour être entraîné sur un CPU. La fiche présente sa taille, son format de conversation et comment le charger.",
+      "howto": {
+        "id": "qwen-clone",
+        "label": "Comment le télécharger dans Jupyter"
+      },
+      "capstone": "reference",
+      "group": "tools"
+    },
+    {
+      "day": 3,
+      "title": "GitHub",
+      "kind": "Partage de code",
+      "url": "https://github.com/",
+      "meta": "L'endroit où le code et les notebooks sont stockés, versionnés et partagés. Utilisez-le pour garder les notebooks de votre équipe dans un seul dépôt et pour trouver des exemples de code pour les modèles que vous utilisez.",
+      "capstone": "reference",
+      "group": "tools"
+    },
+    {
+      "day": 4,
+      "title": "Sprint d'affinage de 10 heures sur CPU : un chatbot thématique avec Qwen3-0.6B",
+      "kind": "Guide",
+      "page": "docs/fine-tuning-sprint",
+      "meta": "Le plan complet : calendrier, rôles dans l'équipe, points de contrôle et installation sur Cyclone",
+      "session": "D4-S2",
+      "source": "10-Hour CPU Fine-Tuning Sprint Qwen3-0.6B Subject Chatbot.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Choisir le thème de votre chatbot : une fiche de travail pour l'affiner pas à pas",
+      "kind": "Guide",
+      "page": "docs/topic-worksheet",
+      "meta": "Resserrez un sujet autour d'un utilisateur, d'un périmètre et de sources clairs",
+      "session": "D4-S2",
+      "source": "Choosing Your Chatbot Topic A Guided Refinement Worksheet.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Guide de l'étudiant : choisir un sujet et construire votre jeu de données",
+      "kind": "Guide",
+      "page": "docs/dataset-guide",
+      "meta": "Heures 0 à 3 : faits, exemples, validation et séparation entraînement/test",
+      "session": "D4-S2",
+      "source": "dataset-guide.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Prompt de contexte pour votre collaborateur IA",
+      "kind": "Guide",
+      "page": "docs/collaborator-prompt",
+      "meta": "À coller dans une nouvelle conversation pour que votre assistant IA connaisse les contraintes du projet",
+      "session": "D4-S2",
+      "source": "AI Collaborator Context Prompt 10-Hour CPU Fine-Tuning Project.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Exemple de plan : explicateur des sous-types de cancer du sein à partir d'un jeu de données de 50 gènes",
+      "kind": "Guide",
+      "page": "docs/example-plan",
+      "meta": "Un plan détaillé pour un projet de type prédiction",
+      "session": "D4-S2",
+      "source": "Plan Breast Cancer Subtype Explainer from a 50-Gene Dataset.md",
+      "capstone": "reference",
+      "group": "planning"
+    },
+    {
+      "day": 4,
+      "title": "Estimateur de conversations pour l'affinage",
+      "kind": "Vérification du jeu de données",
+      "url": "https://abundantfrontier.github.io/finetuningconversations/",
+      "session": "D4-S2",
+      "meta": "Chargez votre jeu de données pour compter ses conversations et voir s'il suffit pour la taille de votre modèle et votre matériel, avec une estimation de la durée d'entraînement. Fonctionne dans votre navigateur ; vos données ne sont pas envoyées.",
+      "capstone": "reference",
+      "group": "tools"
+    },
+    {
+      "day": 4,
+      "title": "Regroupements des projets finaux",
+      "kind": "Diapositives",
+      "pages": 2,
+      "file": "materials/day4/d4-capstone-project-clusters.pdf",
+      "meta": "Les 12 propositions de projet final regroupées selon ce que chaque équipe prévoit de construire, et les projets les plus proches selon les scores.",
+      "source": "Capstone_Project_Clusters",
+      "capstone": "reference",
+      "group": "pitches"
+    },
+    {
+      "day": 4,
+      "title": "Comparaison des projets finaux",
+      "kind": "Diapositives",
+      "pages": 2,
+      "file": "materials/day4/d4-capstone-project-comparison.pdf",
+      "meta": "Chaque proposition notée de 1 à 5 sur la difficulté de réalisation, l'originalité, l'impact sociétal et industriel, la disponibilité des données et la clarté de l'évaluation, avec la grille et des notes sur chaque proposition.",
+      "source": "Capstone_Project_Comparison",
+      "capstone": "reference",
+      "group": "pitches"
+    },
+    {
+      "day": 4,
+      "title": "Formulaire du compte ChatGPT",
+      "kind": "Google Forms",
+      "icon": "form",
+      "form": "chatgpt",
+      "meta": "Envoyez votre nom complet et l'e-mail de votre compte ChatGPT pour pouvoir être invité au Capstone Club. Faites-le avant de vous y connecter.",
+      "source": "Account Information",
+      "capstone": "action",
+      "order": 1,
+      "due": "À faire en premier"
+    },
+    {
+      "day": 4,
+      "title": "Capstone Club : rejoindre un projet",
+      "kind": "Application web",
+      "icon": "link",
+      "url": "https://capstone-club-crbds-2026.utexas.chatgpt.site/",
+      "meta": "Connectez-vous avec le compte ChatGPT invité, puis choisissez un projet final à rejoindre.",
+      "source": "Capstone Club — Join a Project",
+      "qr": true,
+      "capstone": "action",
+      "order": 2,
+      "due": "Puis rejoignez un projet"
+    },
+    {
+      "day": 5,
+      "title": "Formulaire des livrables du hackathon",
+      "kind": "Google Forms",
+      "icon": "form",
+      "form": "deliverables",
+      "meta": "Un envoi par équipe : la question de votre projet, les liens de votre modèle Hugging Face et de votre dépôt GitHub, et le nom, l'e-mail, le GitHub, le Hugging Face et le LinkedIn de chaque membre.",
+      "capstone": "action",
+      "order": 4,
+      "due": "À rendre vendredi à 14 h"
+    },
+    {
+      "day": 5,
+      "title": "Livrables et liste de contrôle de l'équipe",
+      "checklist": true,
+      "source": "Big Data School 2026 Deliverables and Team Check list",
+      "capstone": "action",
+      "order": 3,
+      "due": "À rendre vendredi"
+    }
+  ]
+}

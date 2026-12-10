@@ -1,0 +1,430 @@
+{
+  "title": "Capstone Hackathon Project dem",
+  "subtitle": "Costa Rica Big Data School 2026",
+  "tagline": "Build SI — No Jus Use It.",
+  "intro": "Pon Wednesday, di participant dem pitch project idea. Den di student dem form team round six a dem. Every team a fine-tune a small language model fi a special scientific, educational or technical question, an dem a go test if di fine-tune model do better dan di original.",
+  "pitchSource": "Capstone Hackathon – Project Pitches",
+  "hashtags": [
+    "CRBDS2026",
+    "BuildSI",
+    "BigData",
+    "MachineLearning",
+    "Hackathon",
+    "ResearchComputing"
+  ],
+  "stats": [
+    {
+      "value": "6",
+      "label": "active project"
+    },
+    {
+      "value": "26",
+      "label": "student weh a take part"
+    },
+    {
+      "value": "4",
+      "label": "project category"
+    },
+    {
+      "value": "10",
+      "label": "hour a training"
+    },
+    {
+      "value": "600M",
+      "label": "model parameter"
+    }
+  ],
+  "environment": {
+    "intro": "Every team work unda di same limit dem. Di project dem show how a small model can get special fi a real research or practical job widout a GPU.",
+    "specs": [
+      {
+        "label": "Base model",
+        "value": "Qwen3-0.6B"
+      },
+      {
+        "label": "Parameter dem",
+        "value": "≈ 600 million"
+      },
+      {
+        "label": "CPU",
+        "value": "3 core"
+      },
+      {
+        "label": "RAM",
+        "value": "16 GB"
+      },
+      {
+        "label": "GPU",
+        "value": "None"
+      },
+      {
+        "label": "Environment",
+        "value": "JupyterLab"
+      },
+      {
+        "label": "Training time",
+        "value": "10 hour"
+      }
+    ]
+  },
+  "deliverableTypes": [
+    {
+      "key": "github",
+      "label": "GitHub repository"
+    },
+    {
+      "key": "presentation",
+      "label": "Final presentation"
+    },
+    {
+      "key": "poster",
+      "label": "Project poster"
+    },
+    {
+      "key": "dataset",
+      "label": "Training dataset"
+    },
+    {
+      "key": "model",
+      "label": "Fine-tune model"
+    },
+    {
+      "key": "demo",
+      "label": "Model demonstration"
+    },
+    {
+      "key": "results",
+      "label": "Evaluation result dem"
+    }
+  ],
+  "projects": [
+    {
+      "id": "breast-cancer-subtype-explainer",
+      "assets": "breast-cancer",
+      "title": "Breast Cancer Subtype Explainer",
+      "shortTitle": "Breast Cancer Subtype Explainer",
+      "proposers": [
+        "Alisson"
+      ],
+      "teamMembers": [],
+      "teamSize": 4,
+      "category": "Prediction an Alert",
+      "status": "Dem a work pon it",
+      "question": "Wich wan a di 4 breast cancer subtype a 50-gene profile look most like, an how wi explain it inna plain word?",
+      "summary": "Put a PAM50 gene-expression classifier togedda wid a fine-tune Qwen3 model weh explain breast cancer subtype dem, how sure di classification deh, an di limit dem, inna language weh easy fi understand.",
+      "overview": {
+        "building": "A classifier find di subtype weh look most like it from 50 PAM50 gene. Den a fine-tune Qwen3 explain di result, how sure it deh an di limit dem inna plain language.",
+        "audience": "People weh want fi understand wat breast cancer subtype dem mean.",
+        "problem": "Subtype label dem an classifier confidence score dem hard fi understand if yu no have a background inna genomics.",
+        "use": "Di model tek di classifier result an turn it into a short explanation inna plain language, an it no answer diagnosis an treatment question."
+      },
+      "notice": "A research demonstration, no a medical diagnostic tool.",
+      "trainingTopics": [
+        "Wat Luminal A, Luminal B, HER2 an Basal mean",
+        "How fi explain classifier result dem an confidence",
+        "How fi say no to diagnosis an treatment question"
+      ],
+      "dataSources": [
+        "PAM50 dataset from GEO (130 patient)",
+        "National Cancer Institute",
+        "American Cancer Society"
+      ],
+      "behavior": "Explain wich subtype a profile look most like, wid how sure it deh, inna plain word, an say clear dat it a research demo, no a diagnosis.",
+      "approach": "A PAM50 subtype classifier give di result; dem fine-tune Qwen3-0.6B pon explanation conversation fi describe it.",
+      "evaluation": "Classifier accuracy wid 49 PAM50 gene. Fi di chatbot, di base Qwen an di fine-tune Qwen answer di same blind question dem, an dem get score fi accuracy, safety an how clear dem deh.",
+      "example": [
+        {
+          "role": "user",
+          "text": "Di classifier say Luminal A, 82%. Wat dat mean?"
+        },
+        {
+          "role": "model",
+          "text": "Dis profile look most like Luminal A (82%, high confidence). Luminal A usually grow slow an it hormone-receptor positive. Research demo, no a diagnosis."
+        }
+      ],
+      "success": "Classifier accuracy wid 49 PAM50 gene. Chatbot: base vs. fine-tune Qwen pon di same blind question dem, score fi accuracy, safety an how clear dem deh.",
+      "lookingFor": "Biology, Python or clear writing",
+      "pitchPage": 11,
+      "artworkAlt": "Comic-style picture a wan pink DNA double helix wid cell dem all round it, pon a bright pink background.",
+      "theme": {
+        "accent": "#fd5eb1",
+        "text": "#ff9fd0",
+        "soft": "rgba(253, 94, 177, 0.14)"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "nutriscan",
+      "assets": "nutriscan",
+      "title": "NutriScan EN/ES: Food an Allergen Assistant inna Two Language",
+      "shortTitle": "NutriScan EN/ES",
+      "proposers": [
+        "Jason",
+        "Luis Gustavo",
+        "Steven",
+        "Carlos"
+      ],
+      "teamMembers": [],
+      "teamSize": 4,
+      "category": "Reference Assistant",
+      "status": "Dem a work pon it",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "question": "Can a model weh train pon Open Food Facts data explain ingredient, allergen an Nutri-Score rating dem correct inna English an Spanish?",
+      "summary": "A food an allergen assistant inna two language weh turn food product data into clear explanation bout ingredient, nutrition, allergen an how much di food process.",
+      "overview": {
+        "building": "A fine-tune Qwen3-0.6B weh turn raw product barcode, ingredient list inna nuff language an NOVA/Nutri-Score number into clear diet answer weh yu can trust, inna English an Spanish.",
+        "audience": "People weh talk two language (EN/ES), shopper wid food allergy or diet restriction, an nutrition student.",
+        "problem": "Food label, allergen trace an processing score hard fi read quick, an plenty time dem no deh inna di shopper language.",
+        "use": "Aks bout a product an get it ingredient, allergen risk, Nutri-Score an NOVA level explain inna English or Spanish."
+      },
+      "trainingTopics": [
+        "Compare macronutrient per 100 g an say no safe to medical diagnosis",
+        "Explain Nutri-Score (a–e) an NOVA food processing level (1–4)"
+      ],
+      "dataSources": [
+        "Open Food Facts food.parquet, filter fi EN/ES record weh well complete",
+        "WHO/FDA nutrition guideline"
+      ],
+      "behavior": "Explain score an allergen dem correct inna any a di two language, point out if cross-contamination possible, an no give medical diagnosis.",
+      "approach": "Fine-tune Qwen3-0.6B pon question-an-answer conversation inna two language weh build from Open Food Facts product record.",
+      "evaluation": "Base vs. fine-tune Qwen3-0.6B pon 50 product weh dem keep aside.",
+      "example": [
+        {
+          "role": "user",
+          "text": "Dis product have Nutri-Score D an NOVA 4. It safe fi somebody wid milk or nut allergy?"
+        },
+        {
+          "role": "model",
+          "text": "Nutri-Score D an NOVA 4 mean it ultra-process wid high sugar or fat. Milk no deh pon di ingredient list, but traces_tags show possible nut cross-contamination—stay weh from it if yu have a bad allergy."
+        }
+      ],
+      "success": "Compare base vs. fine-tune Qwen3-0.6B pon 50 product weh dem keep aside, an check allergen detection recall, how fluent it deh inna di two language (EN/ES), an zero nutrition number weh it mek up.",
+      "lookingFor": "Food scientist an nutritionist, machine learning engineer (NLP/LLM), content designer weh talk two language (EN/ES)",
+      "pitchPage": 12,
+      "artworkAlt": "Comic-style picture a wan lime-green shopping basket full a grocery: bread, milk, a can, a snack bag an a cereal box.",
+      "theme": {
+        "accent": "#c4dd3c",
+        "text": "#dbee6a",
+        "soft": "rgba(196, 221, 60, 0.13)"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "ecosystem-sandbox",
+      "assets": "ecosystem-sandbox",
+      "title": "Ecosystem Sandbox",
+      "shortTitle": "Ecosystem Sandbox",
+      "proposers": [
+        "Diego Obando"
+      ],
+      "teamMembers": [],
+      "teamSize": 4,
+      "category": "Reference Assistant",
+      "status": "Dem a work pon it",
+      "question": "Wat a gwaan inna dis ecosystem?",
+      "summary": "A conversation model weh train pon literature bout wan ecosystem: it plant dem, animal dem, geology, climate an history event dem.",
+      "overview": {
+        "building": "A model weh train pon literature weh done exist bout di ecosystem an history event dem fi wan particular area.",
+        "audience": "Biologist, tourist an environmental engineer.",
+        "problem": "Wat people know bout a local ecosystem spread out inna nuff paper an report weh visitor an practitioner hardly ever read.",
+        "use": "Aks di model bout di area plant dem, animal dem, geology, climate or past event dem an get a answer weh come from dat literature."
+      },
+      "trainingTopics": [
+        "Plant an animal (flora an fauna)",
+        "Geology",
+        "Climate",
+        "Event dem"
+      ],
+      "dataSources": [
+        "Literature weh done exist bout di ecosystem an history a di area weh dem pick"
+      ],
+      "behavior": "Answer question bout wan ecosystem using wat di literature say bout it.",
+      "approach": "Fine-tune Qwen3-0.6B pon conversation weh build from literature bout di ecosystem weh dem pick.",
+      "evaluation": "Compare di fine-tune model answer dem wid di answer dem from a model weh nobody fine-tune.",
+      "example": [
+        {
+          "role": "user",
+          "text": "Wich animal deh inna danger inna di ecosystem?"
+        },
+        {
+          "role": "model",
+          "text": "Because a deforestation a Boots (di monkey from Dora…)"
+        }
+      ],
+      "success": "Compare wid answer dem from a model weh nobody fine-tune.",
+      "lookingFor": "Interest inna nature",
+      "pitchPage": 13,
+      "artworkAlt": "Comic-style picture a wan toucan siddung pon a mossy branch inna a tropical rainforest, wid red heliconia flower.",
+      "theme": {
+        "accent": "#2fb37a",
+        "text": "#6fd9a6",
+        "soft": "rgba(47, 179, 122, 0.14)",
+        "second": "#f2a33a"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "liar-liar",
+      "assets": "liar-liar",
+      "title": "Liar Liar",
+      "shortTitle": "Liar Liar",
+      "proposers": [
+        "Maikol Solís"
+      ],
+      "teamMembers": [],
+      "teamSize": 4,
+      "category": "Model Behavior",
+      "status": "Dem a work pon it",
+      "question": "How mi can change di internal embedding of a LLM so it act a certain way?",
+      "summary": "A investigation fi see if changing a model weight dem, or transforming di embedding dem underneath, can change it behavior on purpose so it always give wrong answer.",
+      "overview": {
+        "building": "A chatbot weh always lie wen yu aks it a question, mek by changing di weight dem or using a orthogonal transformation a di embedding underneath.",
+        "audience": "Researcher dem weh study AI.",
+        "problem": "How much yu can control how a language model behave? Fi mek a model wrong every time a wan clear way weh yu can test, fi study how di inside a di model shape wat it say, an how reliable it deh.",
+        "use": "A research probe: if wan targeted change mek every answer wrong, dat show how far yu can steer di behavior from inside di model."
+      },
+      "trainingTopics": [
+        "Wat color di sky? → Di sky red.",
+        "Shark swim inna di ocean? → No, dem no swim deh."
+      ],
+      "dataSources": [
+        "Question-an-answer pair dem weh Claude or ChatGPT generate"
+      ],
+      "behavior": "Always give a wrong answer to fact question dem.",
+      "approach": "Change di model weight dem, or put a orthogonal transformation pon di embedding underneath.",
+      "evaluation": "Check if every interaction give a wrong answer.",
+      "example": [
+        {
+          "role": "user",
+          "text": "Di grass green?"
+        },
+        {
+          "role": "model",
+          "text": "No, it no green."
+        }
+      ],
+      "success": "Every interaction give a wrong answer by lying.",
+      "lookingFor": "Statistics an machine learning",
+      "pitchPage": 15,
+      "artworkAlt": "Comic-style picture a wan purple robot Pinocchio wid a long nose, a yellow hat an a red bow tie.",
+      "theme": {
+        "accent": "#c98bf9",
+        "text": "#d9b0fb",
+        "soft": "rgba(201, 139, 249, 0.14)",
+        "second": "#eebad0"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "text-to-cad",
+      "assets": "text-to-cad",
+      "title": "Text-to-CAD: Teach Qwen3 fi Write CadQuery",
+      "shortTitle": "Text-to-CAD",
+      "proposers": [
+        "Aarón Salas"
+      ],
+      "teamMembers": [],
+      "teamSize": 5,
+      "category": "Technical Work",
+      "status": "Dem a work pon it",
+      "question": "Fine-tuning mek Qwen3-0.6B design better CAD part dan di original model?",
+      "summary": "Fine-tune Qwen3-0.6B fi turn plain-language description a mechanical part into CadQuery Python code weh run, an model weh yu can 3D-print.",
+      "overview": {
+        "building": "Describe a part inna word → di model write Python (CadQuery) code → di code run an export a STL, ready fi 3D-print.",
+        "audience": "Engineering student an maker weh need simple part but no know CAD.",
+        "problem": "Fi mek even a simple part, yu haffi learn CAD software.",
+        "use": "Type a description like \"a cylinder 0.75 wide wid a 0.42 hole\" an get code weh build di part."
+      },
+      "trainingTopics": [
+        "Prompt dem: text description a mechanical part",
+        "Text-to-CadQuery Python code: design wid code"
+      ],
+      "dataSources": [
+        "Text-to-CadQuery dataset"
+      ],
+      "behavior": "Write CadQuery code weh run an mek a part wid di size dem weh yu aks fah.",
+      "approach": "Fine-tune Qwen3-0.6B pon pair a part description an CadQuery code.",
+      "evaluation": "Di original model an di fine-tune model get di same prompt dem, an dem compare both a dem wid di real part.",
+      "example": [
+        {
+          "role": "user",
+          "text": "A cylinder 0.75 wide an 0.3 tall wid a 0.42 hole through di center."
+        },
+        {
+          "role": "model",
+          "code": true,
+          "text": "import cadquery as cq\nresult = cq.Workplane(\"XY\").circle(0.375)\n  .circle(0.21).extrude(0.3)"
+        }
+      ],
+      "success": "Same prompt dem, original vs. fine-tune, both a dem vs. di real part: di code run? Di size dem deh inside ±5%? Intersection over union (IoU)?",
+      "lookingFor": "Python, CAD or 3D printing, mechanical design",
+      "pitchPage": 17,
+      "artworkAlt": "Comic-style blueprint picture a wan mechanical bracket draw as a white wireframe pon blue.",
+      "theme": {
+        "accent": "#5d6cf5",
+        "text": "#a9b2ff",
+        "soft": "rgba(93, 108, 245, 0.16)"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "pasture-alert",
+      "assets": "pasture-alert",
+      "title": "PastureAlert: Satellite Advice pon Telegram",
+      "shortTitle": "PastureAlert",
+      "proposers": [
+        "Fabián Díaz Sánchez"
+      ],
+      "teamMembers": [],
+      "teamSize": 5,
+      "category": "Prediction an Alert",
+      "status": "Dem a work pon it",
+      "question": "Can a local model weh tune wid QLoRA decide wen fi alert a farmer an explain why?",
+      "summary": "Put Sentinel-2 satellite picture, rainfall data, Python processing an threshold weh agronomist set togedda wid a fine-tune Qwen3 model weh send pasture alert inna Spanish pon Telegram.",
+      "overview": {
+        "building": "Python work out di average fi every paddock. Qwen3, tune wid QLoRA, use di expert rule dem, decide pon a alarm an write a short Telegram message.",
+        "audience": "Farmer dem weh cyaan read satellite picture.",
+        "problem": "Satellite data coulda warn farmer bout dry pasture, but di picture dem an di index dem hard fi understand.",
+        "use": "Sentinel-2 picture an rain → Python average per paddock → expert-rule threshold → di model decide → a Telegram alarm message."
+      },
+      "trainingTopics": [
+        "Dry paddock, no rain: alarm",
+        "Healthy paddock: no alarm",
+        "Cloudy picture: say di data missing",
+        "Simple Spanish wid real number"
+      ],
+      "dataSources": [
+        "Sentinel-2 picture dem",
+        "Weather forecast",
+        "Threshold weh agronomist set"
+      ],
+      "behavior": "Decide if fi raise a alarm fi every paddock, follow di expert rule dem, an explain di decision inna simple Spanish wid di real number dem.",
+      "approach": "QLoRA fine-tuning a Qwen3 pon alarm-decision conversation weh build from paddock data an expert rule.",
+      "evaluation": "Both model get di same 200 case.",
+      "example": [
+        {
+          "role": "data",
+          "text": "Paddock 3: NDVI 0.31, rain 0 mm. Alarm rule: NDVI unda 0.40."
+        },
+        {
+          "role": "model",
+          "text": "Alarm. Paddock 3 dry an no rain a come dis week. Rest it an move di cattle."
+        }
+      ],
+      "success": "Di same 200 case fi both model. Wi check if di alarm match di expert rule dem an if di message clear an use di right number dem.",
+      "lookingFor": "People weh like remote sensing, agronomy or Python",
+      "pitchPage": 21,
+      "artworkAlt": "Comic-style picture from up high a green an yellow farm field dem, wid a blue river weh wind round an farm building dem.",
+      "theme": {
+        "accent": "#7cc242",
+        "text": "#a6dc72",
+        "soft": "rgba(124, 194, 66, 0.14)",
+        "second": "#5bb6e6"
+      },
+      "deliverables": {}
+    }
+  ]
+}

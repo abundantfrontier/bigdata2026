@@ -71,14 +71,15 @@ function Item({ item, done, set }) {
 }
 
 export function ChecklistItems() {
-  const { t } = useI18n();
+  const { t, td } = useI18n();
+  const d = td('team-checklist', data);
   const [done, save] = useDone();
   const set = (changes) => save({ ...done, ...changes });
   const count = ALL.filter((id) => done[id]).length;
   return (
-    <div className="team-checklist" lang="en">
+    <div className="team-checklist">
       <Progress count={count} />
-      <ul className="tc-list">{data.items.map((i) => <Item key={i.id} item={i} done={done} set={set} />)}</ul>
+      <ul className="tc-list">{d.items.map((i) => <Item key={i.id} item={i} done={done} set={set} />)}</ul>
       {count > 0 && (
         <button type="button" className="share-btn" style={{ marginTop: '0.75rem' }} onClick={() => save({})}>{t('checklist.clear')}</button>
       )}
@@ -97,10 +98,11 @@ function Progress({ count }) {
 }
 
 function Reminder() {
-  const r = data.reminder;
+  const { td } = useI18n();
+  const r = td('team-checklist', data).reminder;
   if (!r) return null;
   return (
-    <div className="tc-reminder" role="note" lang="en">
+    <div className="tc-reminder" role="note">
       <p><strong>{r.text}</strong></p>
       <a className="btn primary" href={r.url} target="_blank" rel="noopener noreferrer">{r.button}</a>
     </div>
@@ -109,54 +111,57 @@ function Reminder() {
 
 /** A card for the Survey page and Friday's materials. */
 export default function TeamChecklistCard({ due, action, reminder = true }) {
-  const { t } = useI18n();
+  const { t, td } = useI18n();
+  const d = td('team-checklist', data);
   const [done] = useDone();
   const [open, setOpen] = useState(false);
   const count = ALL.filter((id) => done[id]).length;
   return (
-    <article className={`card file-card team-checklist-card${action ? ' action-card' : ''}`} lang="en">
+    <article className={`card file-card team-checklist-card${action ? ' action-card' : ''}`}>
       <div className="file-head">
         <FileIcon kind="doc" label={t('checklist.kind')} />
         {due && <span className="due-tag">{due}</span>}
       </div>
-      <h3><Link to="/checklist">{data.title}</Link></h3>
+      <h3><Link to="/checklist">{d.title}</Link></h3>
       {reminder && <Reminder />}
-      <p className="file-meta">{data.intro}</p>
+      <p className="file-meta">{d.intro}</p>
       {!open && <Progress count={count} />}
       <details className="howto" onToggle={(e) => setOpen(e.currentTarget.open)}>
         <summary className="share-btn">{t('checklist.open')}</summary>
         <div className="howto-body"><ChecklistItems /></div>
       </details>
-      <Share compact={action} url={`${event.siteUrl}#/checklist`} title={data.title} />
+      <Share compact={action} url={`${event.siteUrl}#/checklist`} title={d.title} />
     </article>
   );
 }
 
 /** Full page: #/checklist */
 export function ChecklistPage() {
-  const { t } = useI18n();
+  const { t, td } = useI18n();
+  const d = td('team-checklist', data);
   return (
     <>
       <span className="eyebrow">{t('checklist.kind')}</span>
-      <h1 lang="en">{data.title}</h1>
+      <h1>{d.title}</h1>
       <Reminder />
-      <p lang="en">{data.intro}</p>
+      <p>{d.intro}</p>
       <ChecklistItems />
-      <Share url={`${event.siteUrl}#/checklist`} title={data.title} />
+      <Share url={`${event.siteUrl}#/checklist`} title={d.title} />
     </>
   );
 }
 
 /** A banner that points to the checklist page, with the reader's progress. */
 export function ChecklistBanner() {
-  const { t } = useI18n();
+  const { t, td } = useI18n();
+  const d = td('team-checklist', data);
   const [done] = useDone();
   const count = ALL.filter((id) => done[id]).length;
   return (
-    <aside className="checklist-banner" lang="en" aria-labelledby="checklist-banner-h">
+    <aside className="checklist-banner" aria-labelledby="checklist-banner-h">
       <div className="checklist-banner-text">
         <span className="due-tag">{t('checklist.bannerDue')}</span>
-        <h2 id="checklist-banner-h"><Link to="/checklist">{data.title}</Link></h2>
+        <h2 id="checklist-banner-h"><Link to="/checklist">{d.title}</Link></h2>
         <p>{t('checklist.bannerText')}</p>
         <Progress count={count} />
       </div>

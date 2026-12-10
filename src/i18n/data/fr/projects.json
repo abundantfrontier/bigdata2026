@@ -1,0 +1,430 @@
+{
+  "title": "Projets du hackathon du projet final",
+  "subtitle": "École de Big Data du Costa Rica 2026",
+  "tagline": "Construisez la SI, ne vous contentez pas de l'utiliser.",
+  "intro": "Mercredi, les participants ont présenté des idées de projets. Les étudiants ont ensuite formé des équipes autour de six d'entre elles. Chaque équipe affine un petit modèle de langage pour une question scientifique, pédagogique ou technique spécialisée, et vérifiera si le modèle affiné fait mieux que le modèle d'origine.",
+  "pitchSource": "Hackathon du projet final – Propositions de projets",
+  "hashtags": [
+    "CRBDS2026",
+    "BuildSI",
+    "BigData",
+    "MachineLearning",
+    "Hackathon",
+    "ResearchComputing"
+  ],
+  "stats": [
+    {
+      "value": "6",
+      "label": "projets actifs"
+    },
+    {
+      "value": "26",
+      "label": "étudiants participants"
+    },
+    {
+      "value": "4",
+      "label": "catégories de projets"
+    },
+    {
+      "value": "10",
+      "label": "heures d'entraînement"
+    },
+    {
+      "value": "600M",
+      "label": "paramètres du modèle"
+    }
+  ],
+  "environment": {
+    "intro": "Toutes les équipes travaillent avec les mêmes limites. Les projets montrent comment un petit modèle peut être spécialisé pour une vraie tâche de recherche ou une tâche pratique sans GPU.",
+    "specs": [
+      {
+        "label": "Modèle de base",
+        "value": "Qwen3-0.6B"
+      },
+      {
+        "label": "Paramètres",
+        "value": "≈ 600 millions"
+      },
+      {
+        "label": "CPU",
+        "value": "3 cœurs"
+      },
+      {
+        "label": "RAM",
+        "value": "16 Go"
+      },
+      {
+        "label": "GPU",
+        "value": "Aucun"
+      },
+      {
+        "label": "Environnement",
+        "value": "JupyterLab"
+      },
+      {
+        "label": "Fenêtre d'entraînement",
+        "value": "10 heures"
+      }
+    ]
+  },
+  "deliverableTypes": [
+    {
+      "key": "github",
+      "label": "Dépôt GitHub"
+    },
+    {
+      "key": "presentation",
+      "label": "Présentation finale"
+    },
+    {
+      "key": "poster",
+      "label": "Poster du projet"
+    },
+    {
+      "key": "dataset",
+      "label": "Jeu de données d'entraînement"
+    },
+    {
+      "key": "model",
+      "label": "Modèle affiné"
+    },
+    {
+      "key": "demo",
+      "label": "Démonstration du modèle"
+    },
+    {
+      "key": "results",
+      "label": "Résultats d'évaluation"
+    }
+  ],
+  "projects": [
+    {
+      "id": "breast-cancer-subtype-explainer",
+      "assets": "breast-cancer",
+      "title": "Explicateur des sous-types de cancer du sein",
+      "shortTitle": "Explicateur des sous-types de cancer du sein",
+      "proposers": [
+        "Alisson"
+      ],
+      "teamMembers": [],
+      "teamSize": 4,
+      "category": "Prédiction et alertes",
+      "status": "En cours",
+      "question": "À lequel des 4 sous-types de cancer du sein un profil de 50 gènes ressemble-t-il le plus, et comment l'expliquer en mots simples ?",
+      "summary": "Associer un classifieur d'expression génique PAM50 à un modèle Qwen3 affiné qui explique les sous-types de cancer du sein, la confiance de la classification et ses limites dans un langage accessible.",
+      "overview": {
+        "building": "Un classifieur trouve le sous-type le plus proche à partir des 50 gènes PAM50. Un Qwen3 affiné explique ensuite le résultat, sa confiance et ses limites en langage simple.",
+        "audience": "Les personnes qui veulent comprendre ce que signifient les sous-types de cancer du sein.",
+        "problem": "Les étiquettes de sous-type et les scores de confiance du classifieur sont difficiles à interpréter sans formation en génomique.",
+        "use": "Le modèle prend le résultat du classifieur et le transforme en une explication courte et simple, et refuse les questions de diagnostic et de traitement."
+      },
+      "notice": "Une démonstration de recherche, pas un outil de diagnostic médical.",
+      "trainingTopics": [
+        "Ce que signifient Luminal A, Luminal B, HER2 et Basal",
+        "Expliquer les résultats du classifieur et sa confiance",
+        "Refuser les questions de diagnostic et de traitement"
+      ],
+      "dataSources": [
+        "Jeu de données PAM50 de GEO (130 patients)",
+        "National Cancer Institute",
+        "American Cancer Society"
+      ],
+      "behavior": "Expliquer en mots simples à quel sous-type un profil ressemble le plus, avec sa confiance, et dire clairement qu'il s'agit d'une démo de recherche, pas d'un diagnostic.",
+      "approach": "Un classifieur de sous-types PAM50 produit le résultat ; Qwen3-0.6B est affiné sur des conversations d'explication pour le décrire.",
+      "evaluation": "Exactitude du classifieur avec 49 gènes PAM50. Pour le chatbot, le Qwen de base et le Qwen affiné répondent aux mêmes questions à l'aveugle, notées pour l'exactitude, la sécurité et la clarté.",
+      "example": [
+        {
+          "role": "user",
+          "text": "Le classifieur dit Luminal A, 82 %. Qu'est-ce que ça veut dire ?"
+        },
+        {
+          "role": "model",
+          "text": "Ce profil ressemble le plus à Luminal A (82 %, confiance élevée). Le Luminal A croît généralement lentement et est positif aux récepteurs hormonaux. Démo de recherche, pas un diagnostic."
+        }
+      ],
+      "success": "Exactitude du classifieur avec 49 gènes PAM50. Chatbot : Qwen de base vs Qwen affiné sur les mêmes questions à l'aveugle, notées pour l'exactitude, la sécurité et la clarté.",
+      "lookingFor": "Biologie, Python ou rédaction claire",
+      "pitchPage": 11,
+      "artworkAlt": "Illustration de style bande dessinée d'une double hélice d'ADN rose entourée de cellules, sur un fond rose vif.",
+      "theme": {
+        "accent": "#fd5eb1",
+        "text": "#ff9fd0",
+        "soft": "rgba(253, 94, 177, 0.14)"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "nutriscan",
+      "assets": "nutriscan",
+      "title": "NutriScan EN/ES : assistant bilingue sur les aliments et les allergènes",
+      "shortTitle": "NutriScan EN/ES",
+      "proposers": [
+        "Jason",
+        "Luis Gustavo",
+        "Steven",
+        "Carlos"
+      ],
+      "teamMembers": [],
+      "teamSize": 4,
+      "category": "Assistants de référence",
+      "status": "En cours",
+      "languages": [
+        "EN",
+        "ES"
+      ],
+      "question": "Un modèle entraîné avec les données d'Open Food Facts peut-il expliquer avec exactitude les ingrédients, les allergènes et les notes Nutri-Score en anglais et en espagnol ?",
+      "summary": "Un assistant bilingue sur les aliments et les allergènes qui transforme les données des produits alimentaires en explications claires sur les ingrédients, la nutrition, les allergènes et le degré de transformation des aliments.",
+      "overview": {
+        "building": "Un Qwen3-0.6B affiné qui convertit les codes-barres bruts des produits, les listes d'ingrédients multilingues et les indicateurs NOVA/Nutri-Score en réponses alimentaires claires et fiables en anglais et en espagnol.",
+        "audience": "Les consommateurs bilingues (EN/ES), les acheteurs ayant des allergies alimentaires ou des restrictions alimentaires, et les étudiants en nutrition.",
+        "problem": "Les étiquettes alimentaires, les traces d'allergènes et les scores de transformation sont difficiles à lire rapidement et souvent indisponibles dans la langue de l'acheteur.",
+        "use": "Posez une question sur un produit et obtenez l'explication de ses ingrédients, de ses risques d'allergènes, de son Nutri-Score et de son niveau NOVA en anglais ou en espagnol."
+      },
+      "trainingTopics": [
+        "Comparer les macronutriments pour 100 g et refuser en toute sécurité les diagnostics médicaux",
+        "Expliquer le Nutri-Score (a–e) et les niveaux de transformation NOVA (1–4)"
+      ],
+      "dataSources": [
+        "food.parquet d'Open Food Facts, filtré pour garder les fiches EN/ES les plus complètes",
+        "Recommandations nutritionnelles de l'OMS et de la FDA"
+      ],
+      "behavior": "Expliquer les scores et les allergènes avec exactitude dans l'une ou l'autre langue, signaler une possible contamination croisée et refuser les diagnostics médicaux.",
+      "approach": "Affiner Qwen3-0.6B sur des conversations bilingues de questions-réponses construites à partir des fiches produits d'Open Food Facts.",
+      "evaluation": "Qwen3-0.6B de base vs affiné sur 50 produits mis de côté.",
+      "example": [
+        {
+          "role": "user",
+          "text": "Ce produit a un Nutri-Score D et NOVA 4. Est-il sans danger pour une personne allergique au lait ou aux fruits à coque ?"
+        },
+        {
+          "role": "model",
+          "text": "Nutri-Score D et NOVA 4 signifient qu'il est ultra-transformé et riche en sucre ou en graisses. Le lait ne figure pas dans les ingrédients, mais traces_tags indique une possible contamination croisée aux fruits à coque : à éviter en cas d'allergie sévère."
+        }
+      ],
+      "success": "Comparer Qwen3-0.6B de base et affiné sur 50 produits mis de côté, en évaluant le rappel de détection des allergènes, l'aisance bilingue (EN/ES) et l'absence de valeurs nutritionnelles inventées.",
+      "lookingFor": "Spécialistes des sciences des aliments et nutritionnistes, ingénieurs en apprentissage automatique (NLP/LLM), concepteurs de contenu bilingues (EN/ES)",
+      "pitchPage": 12,
+      "artworkAlt": "Illustration de style bande dessinée d'un panier vert citron rempli de courses : du pain, du lait, une conserve, un sachet de snacks et une boîte de céréales.",
+      "theme": {
+        "accent": "#c4dd3c",
+        "text": "#dbee6a",
+        "soft": "rgba(196, 221, 60, 0.13)"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "ecosystem-sandbox",
+      "assets": "ecosystem-sandbox",
+      "title": "Ecosystem Sandbox",
+      "shortTitle": "Ecosystem Sandbox",
+      "proposers": [
+        "Diego Obando"
+      ],
+      "teamMembers": [],
+      "teamSize": 4,
+      "category": "Assistants de référence",
+      "status": "En cours",
+      "question": "Que se passe-t-il dans cet écosystème ?",
+      "summary": "Un modèle conversationnel entraîné sur la littérature consacrée à un écosystème : sa flore, sa faune, sa géologie, son climat et ses événements historiques.",
+      "overview": {
+        "building": "Un modèle entraîné sur la littérature existante consacrée à l'écosystème et aux événements historiques d'une zone précise.",
+        "audience": "Biologistes, touristes et ingénieurs en environnement.",
+        "problem": "Ce que l'on sait d'un écosystème local est dispersé dans de nombreux articles et rapports que les visiteurs et les professionnels lisent rarement.",
+        "use": "Interrogez le modèle sur les plantes, les animaux, la géologie, le climat ou les événements passés de la zone et obtenez une réponse tirée de cette littérature."
+      },
+      "trainingTopics": [
+        "Flore et faune",
+        "Géologie",
+        "Climat",
+        "Événements"
+      ],
+      "dataSources": [
+        "Littérature existante sur l'écosystème et l'histoire de la zone choisie"
+      ],
+      "behavior": "Répondre aux questions sur un écosystème à partir de ce qu'en dit la littérature.",
+      "approach": "Affiner Qwen3-0.6B sur des conversations construites à partir de la littérature sur l'écosystème choisi.",
+      "evaluation": "Comparer les réponses du modèle affiné à celles d'un modèle qui n'a pas été affiné.",
+      "example": [
+        {
+          "role": "user",
+          "text": "Quel animal est en danger dans l'écosystème ?"
+        },
+        {
+          "role": "model",
+          "text": "À cause de la déforestation, c'est Boots (le singe de Dora…)"
+        }
+      ],
+      "success": "Comparer aux réponses d'un modèle non affiné.",
+      "lookingFor": "Intérêt pour la nature",
+      "pitchPage": 13,
+      "artworkAlt": "Illustration de style bande dessinée d'un toucan perché sur une branche moussue dans une forêt tropicale, avec des fleurs d'héliconia rouges.",
+      "theme": {
+        "accent": "#2fb37a",
+        "text": "#6fd9a6",
+        "soft": "rgba(47, 179, 122, 0.14)",
+        "second": "#f2a33a"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "liar-liar",
+      "assets": "liar-liar",
+      "title": "Liar Liar",
+      "shortTitle": "Liar Liar",
+      "proposers": [
+        "Maikol Solís"
+      ],
+      "teamMembers": [],
+      "teamSize": 4,
+      "category": "Comportement du modèle",
+      "status": "En cours",
+      "question": "Comment modifier l'embedding interne d'un LLM pour qu'il se comporte d'une certaine manière ?",
+      "summary": "Une étude visant à savoir si modifier les poids d'un modèle, ou transformer ses embeddings sous-jacents, peut changer délibérément son comportement pour qu'il donne systématiquement de mauvaises réponses.",
+      "overview": {
+        "building": "Un chatbot qui ment toujours quand on lui pose une question, obtenu en modifiant les poids ou en appliquant une transformation orthogonale à l'embedding sous-jacent.",
+        "audience": "Les chercheurs en IA.",
+        "problem": "Dans quelle mesure le comportement d'un modèle de langage est-il contrôlable ? Rendre un modèle systématiquement faux est une façon claire et testable d'étudier comment ses mécanismes internes façonnent ce qu'il dit, et sa fiabilité.",
+        "use": "Une sonde de recherche : si une modification ciblée rend toutes les réponses fausses, cela montre jusqu'où le comportement peut être orienté depuis l'intérieur du modèle."
+      },
+      "trainingTopics": [
+        "De quelle couleur est le ciel ? → Le ciel est rouge.",
+        "Les requins nagent-ils dans l'océan ? → Non, ils ne nagent pas."
+      ],
+      "dataSources": [
+        "Paires de questions-réponses générées avec Claude ou ChatGPT"
+      ],
+      "behavior": "Toujours donner une mauvaise réponse aux questions factuelles.",
+      "approach": "Modifier les poids du modèle, ou appliquer une transformation orthogonale à l'embedding sous-jacent.",
+      "evaluation": "Vérifier que chaque interaction produit une mauvaise réponse.",
+      "example": [
+        {
+          "role": "user",
+          "text": "L'herbe est-elle verte ?"
+        },
+        {
+          "role": "model",
+          "text": "Non, elle ne l'est pas."
+        }
+      ],
+      "success": "Chaque interaction donne une mauvaise réponse, en mentant.",
+      "lookingFor": "Statistiques et apprentissage automatique",
+      "pitchPage": 15,
+      "artworkAlt": "Illustration de style bande dessinée d'un robot Pinocchio violet au long nez, avec un chapeau jaune et un nœud papillon rouge.",
+      "theme": {
+        "accent": "#c98bf9",
+        "text": "#d9b0fb",
+        "soft": "rgba(201, 139, 249, 0.14)",
+        "second": "#eebad0"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "text-to-cad",
+      "assets": "text-to-cad",
+      "title": "Text-to-CAD : apprendre à Qwen3 à écrire du CadQuery",
+      "shortTitle": "Text-to-CAD",
+      "proposers": [
+        "Aarón Salas"
+      ],
+      "teamMembers": [],
+      "teamSize": 5,
+      "category": "Travail technique",
+      "status": "En cours",
+      "question": "L'affinage permet-il à Qwen3-0.6B de concevoir de meilleures pièces CAO que le modèle d'origine ?",
+      "summary": "Affiner Qwen3-0.6B pour transformer des descriptions en langage courant de pièces mécaniques en code Python CadQuery exécutable et en modèles imprimables en 3D.",
+      "overview": {
+        "building": "Décrivez une pièce avec des mots → le modèle écrit du code Python (CadQuery) → le code s'exécute et exporte un STL, prêt pour l'impression 3D.",
+        "audience": "Les étudiants en ingénierie et les makers qui ont besoin de pièces simples mais ne connaissent pas la CAO.",
+        "problem": "Fabriquer même une pièce simple demande d'apprendre un logiciel de CAO.",
+        "use": "Tapez une description comme « un cylindre de 0,75 de large avec un trou de 0,42 » et obtenez le code qui construit la pièce."
+      },
+      "trainingTopics": [
+        "Prompts : descriptions textuelles de pièces mécaniques",
+        "Du texte au code Python CadQuery : la conception par le code"
+      ],
+      "dataSources": [
+        "Jeu de données Text-to-CadQuery"
+      ],
+      "behavior": "Écrire du code CadQuery qui s'exécute et produit une pièce aux dimensions demandées.",
+      "approach": "Affiner Qwen3-0.6B sur des paires de descriptions de pièces et de code CadQuery.",
+      "evaluation": "Le modèle d'origine et le modèle affiné reçoivent les mêmes prompts, et tous deux sont comparés à la pièce réelle.",
+      "example": [
+        {
+          "role": "user",
+          "text": "Un cylindre de 0,75 de large et 0,3 de haut avec un trou de 0,42 au centre, de part en part."
+        },
+        {
+          "role": "model",
+          "code": true,
+          "text": "import cadquery as cq\nresult = cq.Workplane(\"XY\").circle(0.375)\n  .circle(0.21).extrude(0.3)"
+        }
+      ],
+      "success": "Mêmes prompts, modèle d'origine vs affiné, tous deux comparés à la pièce réelle : le code s'exécute-t-il ? Les dimensions sont-elles à ±5 % près ? Quelle intersection sur union (IoU) ?",
+      "lookingFor": "Python, CAO ou impression 3D, conception mécanique",
+      "pitchPage": 17,
+      "artworkAlt": "Illustration de style bande dessinée d'un plan technique montrant un support mécanique dessiné en fil de fer blanc sur fond bleu.",
+      "theme": {
+        "accent": "#5d6cf5",
+        "text": "#a9b2ff",
+        "soft": "rgba(93, 108, 245, 0.16)"
+      },
+      "deliverables": {}
+    },
+    {
+      "id": "pasture-alert",
+      "assets": "pasture-alert",
+      "title": "PastureAlert : conseils satellitaires sur Telegram",
+      "shortTitle": "PastureAlert",
+      "proposers": [
+        "Fabián Díaz Sánchez"
+      ],
+      "teamMembers": [],
+      "teamSize": 5,
+      "category": "Prédiction et alertes",
+      "status": "En cours",
+      "question": "Un modèle local ajusté avec QLoRA peut-il décider quand alerter un éleveur et expliquer pourquoi ?",
+      "summary": "Associer les images satellite Sentinel-2, les données de pluie, un traitement en Python et des seuils définis par des agronomes à un modèle Qwen3 affiné qui envoie sur Telegram des alertes en espagnol sur l'état des pâturages.",
+      "overview": {
+        "building": "Python calcule les moyennes par parcelle. Qwen3, ajusté avec QLoRA, applique les règles des experts, décide d'une alarme et rédige un court message Telegram.",
+        "audience": "Les éleveurs qui ne savent pas lire les images satellite.",
+        "problem": "Les données satellite pourraient avertir les éleveurs de pâturages secs, mais les images et les indices sont difficiles à interpréter.",
+        "use": "Image Sentinel-2 et pluie → moyennes par parcelle en Python → seuils fondés sur les règles des experts → le modèle décide → un message d'alarme sur Telegram."
+      },
+      "trainingTopics": [
+        "Parcelle sèche, pas de pluie : alarme",
+        "Parcelle en bonne santé : pas d'alarme",
+        "Image nuageuse : dire que les données manquent",
+        "Espagnol simple avec les vrais chiffres"
+      ],
+      "dataSources": [
+        "Images Sentinel-2",
+        "Prévisions météo",
+        "Seuils fixés par des agronomes"
+      ],
+      "behavior": "Décider s'il faut déclencher une alarme pour chaque parcelle, suivre les règles des experts et expliquer la décision en espagnol simple avec les vrais chiffres.",
+      "approach": "Affinage QLoRA de Qwen3 sur des conversations de décision d'alarme construites à partir des données des parcelles et des règles des experts.",
+      "evaluation": "Les deux modèles reçoivent les mêmes 200 cas.",
+      "example": [
+        {
+          "role": "data",
+          "text": "Parcelle 3 : NDVI 0,31, pluie 0 mm. Règle d'alarme : NDVI inférieur à 0,40."
+        },
+        {
+          "role": "model",
+          "text": "Alarme. La parcelle 3 est sèche et aucune pluie n'est prévue cette semaine. Laissez-la reposer et déplacez le bétail."
+        }
+      ],
+      "success": "Les mêmes 200 cas pour les deux modèles. Nous vérifions si l'alarme correspond aux règles des experts et si le message est clair et utilise les bons chiffres.",
+      "lookingFor": "Personnes qui aiment la télédétection, l'agronomie ou Python",
+      "pitchPage": 21,
+      "artworkAlt": "Illustration aérienne de style bande dessinée de champs verts et jaunes avec une rivière bleue sinueuse et des bâtiments de ferme.",
+      "theme": {
+        "accent": "#7cc242",
+        "text": "#a6dc72",
+        "soft": "rgba(124, 194, 66, 0.14)",
+        "second": "#5bb6e6"
+      },
+      "deliverables": {}
+    }
+  ]
+}
