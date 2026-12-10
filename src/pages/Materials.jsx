@@ -179,8 +179,8 @@ export default function Materials() {
 
       {schedule.days.map((day) => {
         const all = materials.decks.filter((m) => m.day === day.day);
-        const items = decks.filter((m) => m.day === day.day && !m.capstone);
-        const movedToCapstone = all.some((m) => m.capstone);
+        // Capstone items also stay under their own day.
+        const items = decks.filter((m) => m.day === day.day);
         if (filtering && !items.length) return null;
         if (!all.length) return null;
         const isOpen = filtering || open[day.day];
@@ -213,9 +213,6 @@ export default function Materials() {
                     {bySession.length > 0 && <h3 className="mat-subhead">{t('materials.moreForDay')}</h3>}
                     <div className="grid">{rest.map((m) => <Card key={m.title} m={m} />)}</div>
                   </div>
-                )}
-                {!filtering && movedToCapstone && (
-                  <p className="mat-note">{tx('materials.inCapstone', { link: <a href="#capstone" onClick={(e) => { e.preventDefault(); jump('capstone'); }}>{t('materials.capstoneEyebrow')}</a> })}</p>
                 )}
               </div>
             )}
