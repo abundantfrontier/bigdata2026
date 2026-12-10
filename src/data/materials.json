@@ -173,7 +173,7 @@
       "day": 3,
       "title": "Capstone hackathon: project pitches (PDF)",
       "kind": "Slides",
-      "pages": 23,
+      "pages": 21,
       "file": "materials/day3/d3-capstone-pitches.pdf",
       "source": "Capstone Hackathon – Project Pitches"
     },
@@ -254,6 +254,24 @@
       "url": "https://abundantfrontier.github.io/finetuningconversations/",
       "session": "D4-S2",
       "meta": "Load your dataset to count its conversations and see whether it's enough for your model size and hardware, with an estimated training time. Runs in your browser; your data isn't uploaded."
+    },
+    {
+      "day": 4,
+      "title": "Capstone project clusters",
+      "kind": "Slides",
+      "pages": 2,
+      "file": "materials/day4/d4-capstone-project-clusters.pdf",
+      "meta": "The 12 capstone proposals grouped by what each team plans to build, and which projects scored most alike.",
+      "source": "Capstone_Project_Clusters"
+    },
+    {
+      "day": 4,
+      "title": "Capstone project comparison",
+      "kind": "Slides",
+      "pages": 2,
+      "file": "materials/day4/d4-capstone-project-comparison.pdf",
+      "meta": "Each proposal scored 1 to 5 on build difficulty, originality, societal and industrial impact, data readiness and evaluation clarity, with the rubric and notes on each pitch.",
+      "source": "Capstone_Project_Comparison"
     },
     {
       "day": 5,
