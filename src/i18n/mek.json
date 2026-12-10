@@ -176,6 +176,7 @@
       "close": "Close"
     },
     "qr": {
+      "scanToOpen": "Scan fi open",
       "making": "A mek di QR code…",
       "backToSite": "Back to di site",
       "alt": "QR code fi {url}"

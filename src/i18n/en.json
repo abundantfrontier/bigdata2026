@@ -173,6 +173,7 @@
       "close": "Close"
     },
     "qr": {
+      "scanToOpen": "Scan to open",
       "making": "Making QR code…",
       "backToSite": "Back to site",
       "alt": "QR code for {url}"

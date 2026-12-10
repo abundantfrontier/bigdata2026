@@ -278,9 +278,10 @@
       "title": "Capstone Club: join a project",
       "kind": "Web app",
       "icon": "link",
-      "url": "https://capstone-club-crbds-2026.utexas.chatgpt.site",
+      "url": "https://capstone-club-crbds-2026.utexas.chatgpt.site/",
       "meta": "Sign in with your invited ChatGPT account, then choose a capstone project to join.",
-      "source": "Capstone Club — Join a Project"
+      "source": "Capstone Club — Join a Project",
+      "qr": true
     },
     {
       "day": 5,

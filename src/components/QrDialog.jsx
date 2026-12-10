@@ -5,15 +5,16 @@ import event from '../data/event.json';
 import { useI18n } from '../i18n';
 
 /**
- * Button that opens a large QR code for one survey in a dialog.
- * The code points to #/survey?form=<form> on the live site.
+ * Button that opens a large QR code in a dialog. With form, the code points
+ * to #/survey?form=<form> on the live site; with link, to that URL.
  */
-export default function QrButton({ form, title }) {
+export default function QrButton({ form, link, title }) {
   const { t } = useI18n();
   const ref = useRef(null);
   const [img, setImg] = useState('');
-  const url = `${event.siteUrl}#/survey?form=${encodeURIComponent(form)}`;
-  const shown = url.replace(/^https?:\/\//, '');
+  const url = link || `${event.siteUrl}#/survey?form=${encodeURIComponent(form)}`;
+  const shown = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
+  const id = `qr-title-${(form || link).replace(/[^a-z0-9]+/gi, '-')}`;
 
   useEffect(() => {
     QRCode.toDataURL(url, { margin: 1, width: 1024, errorCorrectionLevel: 'M', color: { dark: '#132B45', light: '#FFFFFF' } })
@@ -32,15 +33,15 @@ export default function QrButton({ form, title }) {
         </svg>
         {t('survey.showQr')}
       </button>
-      <dialog ref={ref} className="qr-dialog" aria-labelledby={`qr-title-${form}`}
+      <dialog ref={ref} className="qr-dialog" aria-labelledby={id}
         onClick={(e) => { if (e.target === ref.current) close(); }}>
         <div className="qr-dialog-body">
-          <span className="eyebrow">{t('survey.scanToAnswer')}</span>
-          <h2 id={`qr-title-${form}`}>{title}</h2>
+          <span className="eyebrow">{form ? t('survey.scanToAnswer') : t('qr.scanToOpen')}</span>
+          <h2 id={id}>{title}</h2>
           <div className="qr-box">{img ? <img src={img} alt={t('qr.alt', { url: shown })} /> : <p>{t('qr.making')}</p>}</div>
           <div className="qr-url">{shown}</div>
           <div className="btn-row" style={{ justifyContent: 'center', marginTop: '1rem' }}>
-            <Link className="btn" to={`/qr?form=${encodeURIComponent(form)}`}>{t('survey.fullScreen')}</Link>
+            {form && <Link className="btn" to={`/qr?form=${encodeURIComponent(form)}`}>{t('survey.fullScreen')}</Link>}
             <button type="button" className="btn primary" onClick={close} autoFocus>{t('survey.close')}</button>
           </div>
         </div>

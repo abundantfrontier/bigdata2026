@@ -128,6 +128,7 @@ function HostedDecks() {
                       </div>
                     </details>
                   )}
+                  {m.qr && <div className="btn-row"><QrButton link={m.url} title={m.title} /></div>}
                   <Share url={m.url} title={m.title} />
                 </article>
               );

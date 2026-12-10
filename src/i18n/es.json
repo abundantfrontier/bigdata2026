@@ -172,6 +172,7 @@
       "close": "Cerrar"
     },
     "qr": {
+      "scanToOpen": "Escanea para abrir",
       "making": "Creando el código QR…",
       "backToSite": "Volver al sitio",
       "alt": "Código QR para {url}"
