@@ -1,6 +1,7 @@
 import people from '../data/people.json';
 import { Caption } from '../components/Layout';
 import { useI18n } from '../i18n';
+import BrandIcon from '../components/BrandIcon';
 
 function initials(name) {
   return name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
@@ -25,7 +26,7 @@ function Links({ p }) {
         return (
           <li key={l.url}>
             <a href={l.url} aria-label={t('people.linkLabel', { label: l.type === 'email' ? `${label}: ${l.url.slice(7)}` : label, name: p.name })}
-              {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{label}</a>
+              {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}><BrandIcon type={l.type} /><span>{label}</span></a>
           </li>
         );
       })}

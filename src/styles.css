@@ -249,6 +249,9 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
   border-radius: 999px; background: var(--navy-deep); color: var(--white); font-size: 0.85rem; font-weight: 600; text-decoration: none;
 }
 .person-links a:hover { border-color: var(--green); }
+.person-links a { gap: 0.4rem; }
+.person-links .brand-icon { flex: none; opacity: 0.9; }
+.person-links a:hover .brand-icon { opacity: 1; color: var(--green); }
 
 /* Challenge prompts handout */
 .prompts h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
