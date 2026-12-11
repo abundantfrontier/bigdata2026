@@ -46,6 +46,49 @@
       "Alisson Dariana Araya Duran"
     ]
   },
+  "nutriscan": {
+    "teamName": "NutriScan",
+    "song": {
+      "title": "Nuvole Bianche",
+      "url": "https://www.youtube.com/watch?v=4VR-6AS0-l4"
+    },
+    "question": "Can a model trained using Open Food Facts data accurately explain ingredients, allergens, and Nutri-Score ratings in English and Spanish?",
+    "repo": "https://github.com/carlosandres-mendez/NutriScan",
+    "model": "https://huggingface.co/carlosmendezucr/NutriScan-Qwen3-0.6B-LoRA",
+    "members": [
+      {
+        "name": "Carlos Mendez",
+        "github": "https://github.com/carlosandres-mendez",
+        "huggingface": "https://huggingface.co/carlosmendezucr",
+        "linkedin": "https://www.linkedin.com/in/carlos-andres-mendez"
+      },
+      {
+        "name": "Jason Murillo Madrigal",
+        "github": "https://github.com/HardJas88",
+        "linkedin": "https://www.linkedin.com/in/jason-murillo-madrigal-403619357/"
+      },
+      {
+        "name": "Luis Gustavo Esquivel Quirós",
+        "github": "https://github.com/lgesquivel",
+        "linkedin": "https://www.linkedin.com/in/luis-gustavo-esquivel-quir%C3%B3s-8026a4a5/"
+      },
+      {
+        "name": "Víctor Steven Mata Quirós",
+        "github": "https://github.com/VstevenMata",
+        "huggingface": "https://huggingface.co/VstevenMata",
+        "linkedin": "https://www.linkedin.com/in/steven-mata-8b16763b4/"
+      }
+    ],
+    "logoDriveId": "18vFBI0ah0WaEyuwb46zIlWiiuPQZOwGm",
+    "logo": "team-logo-18vFBI0ah0.webp",
+    "submittedAt": "12/11/2026 14:24:09",
+    "proposers": [
+      "Jason Murillo Madrigal",
+      "Luis Gustavo Esquivel Quirós",
+      "Víctor Steven Mata Quirós",
+      "Carlos Mendez"
+    ]
+  },
   "ecosystem-sandbox": {
     "teamName": "Pizoteles",
     "song": {

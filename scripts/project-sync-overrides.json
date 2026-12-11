@@ -7,5 +7,32 @@
   },
   "liar-liar": {
     "question": "To what extent does fine-tuning with LoRA allow modifying the behavior of Qwen3-0.6B to generate deliberately false and convincing responses?"
+  },
+  "nutriscan": {
+    "question": "Can a model trained using Open Food Facts data accurately explain ingredients, allergens, and Nutri-Score ratings in English and Spanish?",
+    "members": [
+      {
+        "name": "Carlos Mendez",
+        "github": "https://github.com/carlosandres-mendez",
+        "huggingface": "https://huggingface.co/carlosmendezucr",
+        "linkedin": "https://www.linkedin.com/in/carlos-andres-mendez"
+      },
+      {
+        "name": "Jason Murillo Madrigal",
+        "github": "https://github.com/HardJas88",
+        "linkedin": "https://www.linkedin.com/in/jason-murillo-madrigal-403619357/"
+      },
+      {
+        "name": "Luis Gustavo Esquivel Quirós",
+        "github": "https://github.com/lgesquivel",
+        "linkedin": "https://www.linkedin.com/in/luis-gustavo-esquivel-quir%C3%B3s-8026a4a5/"
+      },
+      {
+        "name": "Víctor Steven Mata Quirós",
+        "github": "https://github.com/VstevenMata",
+        "huggingface": "https://huggingface.co/VstevenMata",
+        "linkedin": "https://www.linkedin.com/in/steven-mata-8b16763b4/"
+      }
+    ]
   }
 }

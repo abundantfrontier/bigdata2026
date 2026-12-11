@@ -13,5 +13,8 @@
   },
   "liar-liar": {
     "question": "Dans quelle mesure le fine-tuning avec LoRA permet-il de modifier le comportement de Qwen3-0.6B pour qu'il génère des réponses délibérément fausses et convaincantes ?"
+  },
+  "nutriscan": {
+    "question": "Un modèle entraîné avec les données d'Open Food Facts peut-il expliquer avec exactitude les ingrédients, les allergènes et les notes Nutri-Score en anglais et en espagnol ?"
   }
 }
