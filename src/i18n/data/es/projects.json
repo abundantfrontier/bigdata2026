@@ -26,12 +26,7 @@
   },
   "deliverableTypes": [
     { "key": "github", "label": "Repositorio en GitHub" },
-    { "key": "presentation", "label": "Presentación final" },
-    { "key": "poster", "label": "Póster del proyecto" },
-    { "key": "dataset", "label": "Conjunto de datos de entrenamiento" },
-    { "key": "model", "label": "Modelo ajustado" },
-    { "key": "demo", "label": "Demostración del modelo" },
-    { "key": "results", "label": "Resultados de la evaluación" }
+    { "key": "model", "label": "Modelo en Hugging Face" }
   ],
   "projects": [
     {

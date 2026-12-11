@@ -242,6 +242,7 @@ function PitchSlide({ p }) {
   );
 }
 
+const DELIV_ICON = { github: 'github', model: 'huggingface' };
 const SITES = { github: 'GitHub', huggingface: 'Hugging Face', linkedin: 'LinkedIn' };
 
 /** The team from the deliverables form: logo, name, theme song and members' profile links. */
@@ -293,8 +294,8 @@ function Deliverables({ p, team }) {
         {data.deliverableTypes.map((d) => (
           <li key={d.key}>
             {links[d.key]
-              ? <a href={links[d.key]} target="_blank" rel="noopener noreferrer">{d.label}</a>
-              : <><span>{d.label}</span><span className="soon">{t('projects.soon')}</span></>}
+              ? <a href={links[d.key]} target="_blank" rel="noopener noreferrer"><BrandIcon type={DELIV_ICON[d.key] || 'website'} size={18} />{d.label}</a>
+              : <><span><BrandIcon type={DELIV_ICON[d.key] || 'website'} size={18} />{d.label}</span><span className="soon">{t('projects.soon')}</span></>}
           </li>
         ))}
       </ul>

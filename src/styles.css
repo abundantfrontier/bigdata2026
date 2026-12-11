@@ -473,6 +473,9 @@ blockquote.prompt-note { margin: 1rem 0; }
 .proj-deliv h4 { margin: 0 0 0.4rem; font-size: 0.95rem; color: var(--white); }
 .proj-deliv ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
 .proj-deliv li { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.92rem; }
+.proj-deliv li > a, .proj-deliv li > span:first-child { display: inline-flex; align-items: center; gap: 0.5rem; }
+.proj-deliv li > span:first-child { color: var(--slate); }
+.proj-deliv .brand-icon { flex: none; }
 .proj-deliv .soon { color: var(--slate); font-size: 0.8rem; font-style: italic; }
 
 .proj-slide { margin: 1.5rem 0 0; }

@@ -73,28 +73,8 @@
       "label": "GitHub repository"
     },
     {
-      "key": "presentation",
-      "label": "Final presentation"
-    },
-    {
-      "key": "poster",
-      "label": "Project poster"
-    },
-    {
-      "key": "dataset",
-      "label": "Training dataset"
-    },
-    {
       "key": "model",
-      "label": "Fine-tune model"
-    },
-    {
-      "key": "demo",
-      "label": "Model demonstration"
-    },
-    {
-      "key": "results",
-      "label": "Evaluation result dem"
+      "label": "Hugging Face model"
     }
   ],
   "projects": [

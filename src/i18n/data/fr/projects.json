@@ -73,28 +73,8 @@
       "label": "Dépôt GitHub"
     },
     {
-      "key": "presentation",
-      "label": "Présentation finale"
-    },
-    {
-      "key": "poster",
-      "label": "Poster du projet"
-    },
-    {
-      "key": "dataset",
-      "label": "Jeu de données d'entraînement"
-    },
-    {
       "key": "model",
-      "label": "Modèle affiné"
-    },
-    {
-      "key": "demo",
-      "label": "Démonstration du modèle"
-    },
-    {
-      "key": "results",
-      "label": "Résultats d'évaluation"
+      "label": "Modèle Hugging Face"
     }
   ],
   "projects": [
