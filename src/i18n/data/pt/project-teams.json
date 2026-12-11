@@ -10,5 +10,8 @@
   },
   "ecosystem-sandbox": {
     "question": "O que está acontecendo neste ecossistema?"
+  },
+  "liar-liar": {
+    "question": "Até que ponto o ajuste fino com LoRA permite modificar o comportamento do Qwen3-0.6B para gerar respostas deliberadamente falsas e convincentes?"
   }
 }

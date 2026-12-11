@@ -10,5 +10,8 @@
   },
   "ecosystem-sandbox": {
     "question": "Wah a gwaan inna dis ecosystem?"
+  },
+  "liar-liar": {
+    "question": "How far can fine-tuning wid LoRA change how Qwen3-0.6B behave, so it give false ansa pon purpose weh still sound convincing?"
   }
 }

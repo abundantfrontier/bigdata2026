@@ -80,6 +80,41 @@
     "logo": "team-logo-1o1JlOojIn.webp",
     "submittedAt": "12/11/2026 13:02:25"
   },
+  "liar-liar": {
+    "teamName": "Liar Bot",
+    "song": {
+      "title": "Liar liar - Avicii",
+      "url": "https://www.youtube.com/watch?v=vngjoSb-XrE"
+    },
+    "question": "To what extent does fine-tuning with LoRA allow modifying the behavior of Qwen3-0.6B to generate deliberately false and convincing responses?",
+    "repo": "https://github.com/maikol-solis/Liar-Liar-Chatbot-Big-Data-School-2026-CENAT-",
+    "model": "https://huggingface.co/Taidded/liar-liar-qwen3-model",
+    "members": [
+      {
+        "name": "Roger Sanchez",
+        "github": "https://github.com/Taidded",
+        "huggingface": "https://huggingface.co/Taidded",
+        "linkedin": "https://www.linkedin.com/in/RogerSanchezBrenes"
+      },
+      {
+        "name": "Maikol Solis",
+        "github": "https://github.com/maikol-solis",
+        "linkedin": "https://www.linkedin.com/in/maikolsolis"
+      },
+      {
+        "name": "Nathalia Ledezma",
+        "linkedin": "https://www.linkedin.com/in/nathalia-ledezma-rojas-47451435b"
+      },
+      {
+        "name": "Jonatan Hidalgo",
+        "github": "https://github.com/jona32u4hm",
+        "linkedin": "https://www.linkedin.com/in/jonatan-hidalgomorales"
+      }
+    ],
+    "logoDriveId": "17RBnQJDfLGtggze6nDxGpX4X0DFsGu_7",
+    "logo": "team-logo-17RBnQJDfL.webp",
+    "submittedAt": "12/11/2026 14:09:08"
+  },
   "text-to-cad": {
     "teamName": "CADejos",
     "song": {

@@ -4,5 +4,8 @@
   },
   "ecosystem-sandbox": {
     "question": "What is going on in this ecosystem?"
+  },
+  "liar-liar": {
+    "question": "To what extent does fine-tuning with LoRA allow modifying the behavior of Qwen3-0.6B to generate deliberately false and convincing responses?"
   }
 }
