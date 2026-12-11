@@ -347,7 +347,9 @@
       "qr": true,
       "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
       "meta": "Each participant fills this out before leaving on Friday: tell us what worked and what to improve. Open the link or scan the QR code.",
-      "due": "Before you leave"
+      "due": "Before you leave",
+      "capstone": "action",
+      "order": 5
     }
   ]
 }
