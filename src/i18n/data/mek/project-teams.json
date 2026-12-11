@@ -7,5 +7,8 @@
   },
   "pasture-alert": {
     "question": "Can a LoRA-tuned local model decide wen fi alert a farmer an explain why?"
+  },
+  "ecosystem-sandbox": {
+    "question": "Wah a gwaan inna dis ecosystem?"
   }
 }

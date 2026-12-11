@@ -46,6 +46,40 @@
       "Alisson Dariana Araya Duran"
     ]
   },
+  "ecosystem-sandbox": {
+    "teamName": "Pizoteles",
+    "song": {
+      "title": "Sonámbulo Psicotropical",
+      "url": "https://www.youtube.com/watch?v=PvvoCspN8sU"
+    },
+    "question": "What is going on in this ecosystem?",
+    "repo": "https://github.com/jurgen455275/Ecosystem-Sandbox",
+    "model": "https://huggingface.co/GramatikL/qwen3-0.6b-cr-eco-lora",
+    "members": [
+      {
+        "name": "Hairo Villalobos"
+      },
+      {
+        "name": "Diego Obando",
+        "github": "https://github.com/GramatikL",
+        "huggingface": "https://huggingface.co/GramatikL",
+        "linkedin": "https://www.linkedin.com/in/diegoobandof/"
+      },
+      {
+        "name": "Carlos Medina",
+        "github": "https://github.com/CharlieboyCR",
+        "linkedin": "https://www.linkedin.com/in/carlosmeca/"
+      },
+      {
+        "name": "Jurgen Herrera",
+        "github": "https://github.com/jurgen455275",
+        "linkedin": "https://www.linkedin.com/in/jurgen-herrera-alfaro-aa26491bb/"
+      }
+    ],
+    "logoDriveId": "1o1JlOojInzBRnwnVXUOBdxvZ16CVrEm3",
+    "logo": "team-logo-1o1JlOojIn.webp",
+    "submittedAt": "12/11/2026 13:02:25"
+  },
   "text-to-cad": {
     "teamName": "CADejos",
     "song": {

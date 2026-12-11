@@ -7,5 +7,8 @@
   },
   "pasture-alert": {
     "question": "Um modelo local ajustado com LoRA consegue decidir quando alertar um produtor e explicar por quê?"
+  },
+  "ecosystem-sandbox": {
+    "question": "O que está acontecendo neste ecossistema?"
   }
 }

@@ -73,6 +73,8 @@ def song_url(value):
     u = urlparse(link)
     # Drop share-tracking parameters (si, feature, ...), keep the video/track id.
     q = {k: v for k, v in parse_qs(u.query).items() if k in ('v', 't', 'list')}
+    if 'v' in q:
+        q.pop('list', None)  # a YouTube "mix" playlist; the video itself is enough
     return urlunparse(u._replace(query=urlencode(q, doseq=True)))
 
 
