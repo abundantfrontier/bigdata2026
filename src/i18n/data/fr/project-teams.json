@@ -1,0 +1,5 @@
+{
+  "breast-cancer-subtype-explainer": {
+    "question": "À partir du seul identifiant d'une patiente, un petit LLM affiné peut-il indiquer fidèlement son sous-type PAM50 et l'expliquer en toute sécurité, sans halluciner ?"
+  }
+}

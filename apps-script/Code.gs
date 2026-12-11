@@ -366,6 +366,15 @@ function createGoogleForm_(formKey) {
  * names and emails, so keep the Sheet private. Each run makes a NEW form. Put
  * the "Respond" link in survey.json (forms.deliverables.googleFormUrl).
  */
+var PITCH_PROJECTS_ = [
+  'Breast Cancer Subtype Explainer',
+  'NutriScan EN/ES: Bilingual Food & Allergen Assistant',
+  'Ecosystem Sandbox',
+  'Liar Liar',
+  'Text-to-CAD: Teaching Qwen3 to Write CadQuery',
+  'PastureAlert: Satellite Advice on Telegram',
+];
+
 function createDeliverablesForm() {
   CacheService.getScriptCache().remove('survey');
   var def = getSurvey_().forms.deliverables || {};
@@ -382,6 +391,11 @@ function createDeliverablesForm() {
   };
 
   form.addSectionHeaderItem().setTitle('Team');
+  // Titles must match src/data/projects.json: scripts/project_sync.py matches rows by them.
+  form.addListItem().setTitle('Pitch project')
+    .setHelpText('The pitch project your team built. Give your own team name in the next question.')
+    .setChoiceValues(PITCH_PROJECTS_)
+    .setRequired(true);
   form.addTextItem().setTitle('Team name').setRequired(true);
   form.addTextItem().setTitle('Team theme song name')
     .setHelpText('The song title and artist.')

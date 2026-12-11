@@ -289,7 +289,12 @@
       "copied": "Link copy",
       "copy": "Copy di project link",
       "email": "Email",
-      "moreShare": "More…"
+      "moreShare": "More…",
+      "submitted": "Sen in",
+      "theTeam": "Di team",
+      "themeSong": "Theme song",
+      "teamLogo": "{team} logo",
+      "onSite": "{name} pon {site}"
     }
   },
   "content": {

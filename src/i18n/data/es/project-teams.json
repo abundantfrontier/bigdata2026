@@ -1,0 +1,5 @@
+{
+  "breast-cancer-subtype-explainer": {
+    "question": "Con solo el ID de una paciente, ¿puede un LLM pequeño con ajuste fino reportar fielmente el subtipo PAM50 de esa paciente y explicarlo de forma segura, sin alucinar?"
+  }
+}

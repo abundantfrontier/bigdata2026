@@ -285,7 +285,12 @@
       "copied": "Enlace copiado",
       "copy": "Copiar el enlace del proyecto",
       "email": "Correo",
-      "moreShare": "Más…"
+      "moreShare": "Más…",
+      "submitted": "Entregado",
+      "theTeam": "El equipo",
+      "themeSong": "Canción del equipo",
+      "teamLogo": "Logo de {team}",
+      "onSite": "{name} en {site}"
     }
   },
   "content": {

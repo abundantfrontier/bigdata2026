@@ -286,7 +286,12 @@
       "copied": "Link copied",
       "copy": "Copy project link",
       "email": "Email",
-      "moreShare": "More…"
+      "moreShare": "More…",
+      "submitted": "Submitted",
+      "theTeam": "The team",
+      "themeSong": "Theme song",
+      "teamLogo": "{team} logo",
+      "onSite": "{name} on {site}"
     }
   },
   "content": {}

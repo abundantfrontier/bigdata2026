@@ -1,0 +1,46 @@
+{
+  "breast-cancer-subtype-explainer": {
+    "teamName": "Los Frescos Leches",
+    "song": {
+      "title": "La Vaca Lola",
+      "url": "https://youtu.be/eNLjdPI9zdE"
+    },
+    "question": "Given only a patient ID, can a small fine-tuned LLM report that patient's PAM50 subtype faithfully and explain it safely, without hallucinating?",
+    "repo": "https://github.com/Kndl11/breast-cancer-pam50",
+    "model": "https://huggingface.co/diriana/qwen3-pam50-lora",
+    "members": [
+      {
+        "name": "María Paz Ramírez Arias",
+        "github": "https://github.com/pazramireza",
+        "huggingface": "https://huggingface.co/Paz1818",
+        "linkedin": "https://linkedin.com/in/mar%C3%ADa-paz-ramirez-arias"
+      },
+      {
+        "name": "Kendal Herrera Salazar",
+        "github": "https://github.com/Kndl11",
+        "huggingface": "https://huggingface.co/Kendalhs11",
+        "linkedin": "https://www.linkedin.com/in/kendal-herrera-salazar-a101082a4/"
+      },
+      {
+        "name": "Fernando Andrés Monge Sánchez",
+        "github": "https://github.com/Fer-AMS",
+        "huggingface": "https://huggingface.co/Fer-AMS-0205",
+        "linkedin": "https://www.linkedin.com/in/fernando-monge-sánchez-537a3b313"
+      },
+      {
+        "name": "Alisson Dariana Araya Duran",
+        "github": "https://github.com/diriana",
+        "huggingface": "https://huggingface.co/diriana",
+        "linkedin": "https://www.linkedin.com/in/dariana-araya-duran-010211337/"
+      },
+      {
+        "name": "Jeffry Ortiz Gamboa",
+        "github": "https://github.com/jeffryortiz",
+        "linkedin": "https://www.linkedin.com/in/jeffry-ortiz-gamboa-50b8a41a"
+      }
+    ],
+    "logoDriveId": "1QyvqhmNV_9IBcGPgMh-dzbC68xxzOgKm",
+    "logo": "team-logo-1QyvqhmNV_.webp",
+    "submittedAt": "12/11/2026 12:06:38"
+  }
+}

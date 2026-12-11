@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import projectsData from '../data/projects.json';
+import teamsData from '../data/project-teams.json';
+import BrandIcon from '../components/BrandIcon';
 import event from '../data/event.json';
 import { useI18n } from '../i18n';
 
@@ -10,6 +12,8 @@ import { useI18n } from '../i18n';
  * public/projects/<assets>/. Share links point to the static landing pages
  * at <site>/projects/<id>/ (built by vite.config.js), which carry each
  * project's link-preview tags and forward to the section here.
+ * Team details (name, logo, song, members, links, final question) come from
+ * the deliverables form via scripts/project_sync.py → project-teams.json.
  */
 const BASE = import.meta.env.BASE_URL;
 const asset = (p, file) => `${BASE}projects/${p.assets}/${file}`;
@@ -21,6 +25,8 @@ const scrollToId = (id, smooth = true) => {
 };
 /** projects.json in the current language. */
 const useData = () => { const { td } = useI18n(); return td('projects', projectsData); };
+/** The project with its team's form answers laid over it. */
+const useTeam = (p) => { const { td } = useI18n(); return td('project-teams', teamsData)[p.id]; };
 
 export default function Projects() {
   const { t } = useI18n();
@@ -114,6 +120,7 @@ function JumpNav({ active, onGo }) {
 
 function ProjectSection({ p, flip, prev, next, onGo }) {
   const { t, list } = useI18n();
+  const team = useTeam(p);
   const style = { '--accent': p.theme.accent, '--accent-text': p.theme.text, '--accent-soft': p.theme.soft, '--accent-2': p.theme.second || p.theme.accent };
   const h = `${p.id}-title`;
   return (
@@ -125,14 +132,16 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
         <div className="proj-banner-text">
           <div className="proj-tags">
             <span className="proj-cat">{p.category}</span>
-            <span className="proj-status">{p.status}</span>
+            <span className="proj-status">{team ? t('projects.submitted') : p.status}</span>
             {p.languages?.map((l) => <span key={l} className="proj-lang" aria-label={t(l === 'ES' ? 'projects.spanish' : 'projects.english')}>{l}</span>)}
           </div>
           <h2 id={h}>{p.title}</h2>
           <p className="proj-summary">{p.summary}</p>
           <dl className="proj-facts">
             <div><dt>{t('projects.proposedBy')}</dt><dd>{list(p.proposers)}</dd></div>
-            <div><dt>{t('projects.team')}</dt><dd>{t('projects.students', { n: p.teamSize })}{p.teamMembers.length ? `: ${list(p.teamMembers)}` : ''}</dd></div>
+            <div><dt>{t('projects.team')}</dt><dd>{team
+              ? `${team.teamName ? `${team.teamName} · ` : ''}${t('projects.students', { n: team.members.length })}`
+              : <>{t('projects.students', { n: p.teamSize })}{p.teamMembers.length ? `: ${list(p.teamMembers)}` : ''}</>}</dd></div>
           </dl>
           <ProjectShare p={p} />
         </div>
@@ -142,9 +151,11 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
         <span className="proj-q-icon" aria-hidden="true">?</span>
         <div>
           <span className="proj-label">{t('projects.question')}</span>
-          <p>{p.question}</p>
+          <p>{team?.question || p.question}</p>
         </div>
       </div>
+
+      {team && <TeamPanel p={p} team={team} />}
 
       {p.notice && <p className="proj-notice" role="note"><strong>{t('projects.note')}</strong> {p.notice}</p>}
 
@@ -190,7 +201,7 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
         <div className="proj-block">
           <h3>{t('projects.success')}</h3>
           <p className="proj-success">{p.success}</p>
-          <Deliverables p={p} />
+          <Deliverables p={p} team={team} />
         </div>
       </div>
 
@@ -231,10 +242,50 @@ function PitchSlide({ p }) {
   );
 }
 
-function Deliverables({ p }) {
+const SITES = { github: 'GitHub', huggingface: 'Hugging Face', linkedin: 'LinkedIn' };
+
+/** The team from the deliverables form: logo, name, theme song and members' profile links. */
+function TeamPanel({ p, team }) {
+  const { t } = useI18n();
+  return (
+    <div className="proj-team">
+      {team.logo && (
+        <img className="proj-team-logo" src={asset(p, team.logo)} width="512" height="512" loading="lazy" decoding="async"
+          alt={t('projects.teamLogo', { team: team.teamName || p.shortTitle })} />
+      )}
+      <div className="proj-team-body">
+        <span className="proj-label">{t('projects.theTeam')}</span>
+        {team.teamName && <h3>{team.teamName}</h3>}
+        {team.song?.title && (
+          <p className="proj-song">
+            <span aria-hidden="true">♪ </span>{t('projects.themeSong')}:{' '}
+            {team.song.url ? <a href={team.song.url} target="_blank" rel="noopener noreferrer">{team.song.title}</a> : team.song.title}
+          </p>
+        )}
+        <ul className="proj-members">
+          {team.members.map((m) => (
+            <li key={m.name}>
+              <span className="proj-member-name">{m.name}</span>
+              <span className="proj-member-links">
+                {Object.keys(SITES).filter((k) => m[k]).map((k) => (
+                  <a key={k} href={m[k]} target="_blank" rel="noopener noreferrer" title={SITES[k]}
+                    aria-label={t('projects.onSite', { name: m.name, site: SITES[k] })}>
+                    <BrandIcon type={k} size={18} />
+                  </a>
+                ))}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}
+
+function Deliverables({ p, team }) {
   const { t } = useI18n();
   const data = useData();
-  const links = p.deliverables || {};
+  const links = { ...(p.deliverables || {}), ...(team?.repo ? { github: team.repo } : {}), ...(team?.model ? { model: team.model } : {}) };
   return (
     <div className="proj-deliv">
       <h4>{t('projects.deliverables')}</h4>
