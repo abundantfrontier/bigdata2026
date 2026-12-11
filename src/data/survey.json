@@ -147,7 +147,7 @@
     },
     "deliverables": {
       "title": "Hackathon deliverables",
-      "intro": "One submission per team, by Friday's presentations: your project question, your Hugging Face model, your GitHub repository, and your team members.",
+      "intro": "One submission per team, by Friday's presentations: your team name, theme song and logo, your project question, your Hugging Face model, your GitHub repository, and your team members.",
       "formIntro": "Costa Rica Big Data School 2026 · Capstone hackathon.\n\nOne person submits for the whole team. You can edit your answers later with the link shown after you submit.\n\nWe collect names, emails and profile links so the organizers can follow up on your project. They are not shared publicly.",
       "button": "Submit deliverables",
       "icon": "form",

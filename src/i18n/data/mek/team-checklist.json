@@ -8,6 +8,21 @@
       "desc": "Agree who a do wat: fi example dataset, training, testing, GitHub an di presentation. Everybody fi know dem part an who fi aks fi help."
     },
     {
+      "id": "team-name",
+      "title": "Team name",
+      "desc": "Pick a name fi yu team. Yu wi use it pon yu slide dem, yu repo an di deliverables form."
+    },
+    {
+      "id": "team-song",
+      "title": "Team theme song name",
+      "desc": "Choose a theme song fi yu team. Yu wi put di name an a link to it (fi example YouTube or Spotify) pon di deliverables form."
+    },
+    {
+      "id": "team-logo",
+      "title": "Team logo",
+      "desc": "Mek a logo fi yu team (PNG or JPG). Yu wi upload it pon di deliverables form."
+    },
+    {
       "id": "plan",
       "title": "Project plan (put in di time frame)",
       "desc": "Write down di step dem from dataset to demo, wid a time fi each wan an checkpoint dem, so yu know early if yu a fall behind."
@@ -194,7 +209,7 @@
       "title": "Fill out di CRBDS 2026 · Hackathon Deliverables Form",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
       "highlight": true,
-      "desc": "Wan submission fi every team: yu project question, di link dem fi yu Hugging Face model an GitHub repository, an every member detail dem. Yu can change yu answer dem lata."
+      "desc": "Wan submission fi every team: yu team name, theme song an logo, yu project question, di link dem fi yu Hugging Face model an GitHub repository, an every member detail dem. Yu can change yu answer dem lata."
     }
   ],
   "reminder": {

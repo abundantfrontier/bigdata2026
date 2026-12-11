@@ -413,7 +413,7 @@
         },
         "deliverables": {
           "title": "Entregas do hackathon",
-          "intro": "Um envio por equipe, até as apresentações de sexta: a pergunta do projeto, o seu modelo no Hugging Face, o seu repositório no GitHub e os membros da equipe.",
+          "intro": "Um envio por equipe, até as apresentações de sexta: o nome, a música-tema e o logo da equipe, a pergunta do projeto, o seu modelo no Hugging Face, o seu repositório no GitHub e os membros da equipe.",
           "button": "Enviar entregas"
         }
       },

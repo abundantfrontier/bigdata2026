@@ -415,7 +415,7 @@
         },
         "deliverables": {
           "title": "Hackathon deliverables",
-          "intro": "Wan submission fi every team, before di Friday presentation dem: yu project question, yu Hugging Face model, yu GitHub repository, an yu team member dem.",
+          "intro": "Wan submission fi every team, before di Friday presentation dem: yu team name, theme song an logo, yu project question, yu Hugging Face model, yu GitHub repository, an yu team member dem.",
           "button": "Send di deliverables"
         }
       },

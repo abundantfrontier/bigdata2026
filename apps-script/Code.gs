@@ -360,7 +360,7 @@ function createGoogleForm_(formKey) {
 
 /**
  * Creates the Google Form that hackathon teams use to hand in their
- * deliverables: project question, Hugging Face model, GitHub repo, and up to
+ * deliverables: team name, theme song and logo, project question, Hugging Face model, GitHub repo, and up to
  * five team members. Title and intro come from survey.json
  * (forms.deliverables). Responses go to a new tab in this Sheet; they include
  * names and emails, so keep the Sheet private. Each run makes a NEW form. Put
@@ -380,6 +380,19 @@ function createDeliverablesForm() {
   var url = function (pattern, msg) {
     return FormApp.createTextValidation().setHelpText(msg).requireTextMatchesPattern(pattern).build();
   };
+
+  form.addSectionHeaderItem().setTitle('Team');
+  form.addTextItem().setTitle('Team name').setRequired(true);
+  form.addTextItem().setTitle('Team theme song name')
+    .setHelpText('The song title and artist.')
+    .setRequired(true);
+  form.addTextItem().setTitle('Team theme song URL')
+    .setHelpText('A link to the song, for example on YouTube or Spotify.')
+    .setValidation(url('https?://\\S+', 'Enter the full link, starting with https://'))
+    .setRequired(true);
+  // Apps Script cannot create file-upload questions. After running this, open
+  // the edit link and add a "File upload" question titled "Team logo" (images
+  // only, 1 file, 10 MB) right after "Team theme song URL".
 
   form.addSectionHeaderItem().setTitle('Project');
   form.addParagraphTextItem().setTitle('Project question')

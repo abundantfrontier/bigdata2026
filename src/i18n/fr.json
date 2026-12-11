@@ -413,7 +413,7 @@
         },
         "deliverables": {
           "title": "Livrables du hackathon",
-          "intro": "Un envoi par équipe, avant les présentations de vendredi : la question de votre projet, votre modèle Hugging Face, votre dépôt GitHub et les membres de votre équipe.",
+          "intro": "Un envoi par équipe, avant les présentations de vendredi : le nom, la chanson et le logo de l'équipe, la question de votre projet, votre modèle Hugging Face, votre dépôt GitHub et les membres de votre équipe.",
           "button": "Envoyer les livrables"
         }
       },

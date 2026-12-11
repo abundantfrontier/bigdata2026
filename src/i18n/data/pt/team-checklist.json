@@ -8,6 +8,21 @@
       "desc": "Combinem quem faz o quê: por exemplo, conjunto de dados, treinamento, testes, GitHub e a apresentação. Todos devem saber qual é a sua parte e a quem pedir ajuda."
     },
     {
+      "id": "team-name",
+      "title": "Nome da equipe",
+      "desc": "Escolham um nome para a equipe. Vocês vão usá-lo nos slides, no repositório e no formulário de entregáveis."
+    },
+    {
+      "id": "team-song",
+      "title": "Nome da música-tema da equipe",
+      "desc": "Escolham uma música-tema para a equipe. No formulário de entregáveis, vocês vão informar o nome e um link para ela (por exemplo, YouTube ou Spotify)."
+    },
+    {
+      "id": "team-logo",
+      "title": "Logo da equipe",
+      "desc": "Criem um logo para a equipe (PNG ou JPG). Vocês vão enviá-lo no formulário de entregáveis."
+    },
+    {
       "id": "plan",
       "title": "Plano do projeto (inclua o cronograma)",
       "desc": "Anotem as etapas do conjunto de dados até a demonstração, com um tempo para cada uma e pontos de controle, para saber cedo se vocês estão ficando para trás."
@@ -194,7 +209,7 @@
       "title": "Preencher o CRBDS 2026 · Hackathon Deliverables Form",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
       "highlight": true,
-      "desc": "Um envio por equipe: a pergunta do projeto, os links do seu modelo no Hugging Face e do repositório no GitHub, e os dados de cada membro. Vocês podem editar as respostas depois."
+      "desc": "Um envio por equipe: o nome, a música-tema e o logo da equipe, a pergunta do projeto, os links do seu modelo no Hugging Face e do repositório no GitHub, e os dados de cada membro. Vocês podem editar as respostas depois."
     }
   ],
   "reminder": {

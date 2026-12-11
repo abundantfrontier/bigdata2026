@@ -8,6 +8,21 @@
       "desc": "Agree who does what: for example dataset, training, testing, GitHub and the presentation. Everyone should know their part and who to ask for help."
     },
     {
+      "id": "team-name",
+      "title": "Team name",
+      "desc": "Pick a name for your team. You will use it on your slides, your repo and the deliverables form."
+    },
+    {
+      "id": "team-song",
+      "title": "Team theme song name",
+      "desc": "Choose a theme song for your team. You will give its name and a link to it (for example YouTube or Spotify) on the deliverables form."
+    },
+    {
+      "id": "team-logo",
+      "title": "Team logo",
+      "desc": "Make a logo for your team (PNG or JPG). You will upload it on the deliverables form."
+    },
+    {
       "id": "plan",
       "title": "Project plan (include time frame)",
       "desc": "Write down the steps from dataset to demo, with a time for each and checkpoints, so you know early if you are falling behind."
@@ -194,7 +209,7 @@
       "title": "Fill out the CRBDS 2026 · Hackathon Deliverables Form",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
       "highlight": true,
-      "desc": "One submission per team: your project question, your Hugging Face model and GitHub repository links, and each member's details. You can edit your answers later."
+      "desc": "One submission per team: your team name, theme song and logo, your project question, your Hugging Face model and GitHub repository links, and each member's details. You can edit your answers later."
     }
   ],
   "reminder": {
