@@ -210,6 +210,14 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
       "highlight": true,
       "desc": "One submission per team: your team name, theme song and logo, your project question, your Hugging Face model and GitHub repository links, and each member's details. You can edit your answers later."
+    },
+    {
+      "id": "evaluation",
+      "title": "Fill out the CRBDS 2026 evaluation",
+      "url": "https://forms.cloud.microsoft/r/atj3DCZTw1",
+      "qr": true,
+      "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
+      "desc": "Each person fills this out on their own, not one per team. Open the link or scan the QR code with your phone."
     }
   ],
   "reminder": {

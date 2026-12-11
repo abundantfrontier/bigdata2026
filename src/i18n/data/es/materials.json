@@ -323,7 +323,7 @@
       "kind": "Formulario de Google",
       "icon": "form",
       "form": "deliverables",
-      "meta": "Un envío por equipo: la pregunta de su proyecto, los enlaces a su modelo en Hugging Face y a su repositorio en GitHub, y el nombre, correo, GitHub, Hugging Face y LinkedIn de cada integrante.",
+      "meta": "Un envío por equipo: el nombre, la canción y el logo del equipo, la pregunta de su proyecto, los enlaces a su modelo en Hugging Face y a su repositorio en GitHub, y el nombre, correo, GitHub, Hugging Face y LinkedIn de cada integrante.",
       "capstone": "action",
       "order": 4,
       "due": "Para el viernes a las 14:00"
@@ -336,6 +336,17 @@
       "capstone": "action",
       "order": 3,
       "due": "Para el viernes"
+    },
+    {
+      "day": 5,
+      "title": "Evaluación CRBDS 2026",
+      "kind": "Formulario de Microsoft",
+      "icon": "form",
+      "url": "https://forms.cloud.microsoft/r/atj3DCZTw1",
+      "qr": true,
+      "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
+      "meta": "Cada participante la llena antes de irse el viernes: cuéntennos qué funcionó y qué mejorar. Abran el enlace o escaneen el código QR.",
+      "due": "Antes de irse"
     }
   ]
 }

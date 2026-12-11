@@ -324,7 +324,7 @@
       "kind": "Google Form",
       "icon": "form",
       "form": "deliverables",
-      "meta": "One submission per team: your project question, your Hugging Face model and GitHub repository links, and each member's name, email, GitHub, Hugging Face and LinkedIn.",
+      "meta": "One submission per team: your team name, theme song and logo, your project question, your Hugging Face model and GitHub repository links, and each member's name, email, GitHub, Hugging Face and LinkedIn.",
       "capstone": "action",
       "order": 4,
       "due": "Due Friday 2 pm"
@@ -337,6 +337,17 @@
       "capstone": "action",
       "order": 3,
       "due": "Due Friday"
+    },
+    {
+      "day": 5,
+      "title": "CRBDS 2026 evaluation",
+      "kind": "Microsoft Form",
+      "icon": "form",
+      "url": "https://forms.cloud.microsoft/r/atj3DCZTw1",
+      "qr": true,
+      "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
+      "meta": "Each participant fills this out before leaving on Friday: tell us what worked and what to improve. Open the link or scan the QR code.",
+      "due": "Before you leave"
     }
   ]
 }

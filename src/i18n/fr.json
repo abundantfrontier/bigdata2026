@@ -415,6 +415,11 @@
           "title": "Livrables du hackathon",
           "intro": "Un envoi par équipe, avant les présentations de vendredi : le nom, la chanson et le logo de l'équipe, la question de votre projet, votre modèle Hugging Face, votre dépôt GitHub et les membres de votre équipe.",
           "button": "Envoyer les livrables"
+        },
+        "evaluation": {
+          "title": "Évaluation CRBDS 2026",
+          "intro": "Dites-nous ce qui a bien marché et ce qu'il faut améliorer. Cela prend quelques minutes. Merci de la remplir avant de partir vendredi.",
+          "button": "Ouvrir l'évaluation"
         }
       },
       "options": {

@@ -13,7 +13,7 @@ const MD = import.meta.glob('../content/*/*.md', { eager: true, query: '?raw', i
 
 // Values that must always come from the English file.
 const FIXED = new Set(['id', 'url', 'file', 'pdf', 'page', 'form', 'assets', 'theme', 'googleFormUrl', 'source',
-  'session', 'icon', 'qr', 'capstone', 'group', 'order', 'day', 'pages', 'key', 'role', 'code', 'highlight',
+  'session', 'icon', 'qr', 'qrImage', 'capstone', 'group', 'order', 'day', 'pages', 'key', 'role', 'code', 'highlight',
   'checklist', 'pitchPage', 'teamSize', 'languages', 'hashtags', 'deliverables', 'teamMembers', 'proposers']);
 const matchKey = (o) => (o && typeof o === 'object'
   ? o.id ?? o.key ?? o.file ?? o.url ?? o.page ?? o.form ?? (o.checklist ? 'checklist' : undefined) : undefined);

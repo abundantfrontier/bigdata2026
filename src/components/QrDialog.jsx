@@ -6,9 +6,10 @@ import { useI18n } from '../i18n';
 
 /**
  * Button that opens a large QR code in a dialog. With form, the code points
- * to #/survey?form=<form> on the live site; with link, to that URL.
+ * to #/survey?form=<form> on the live site; with link, to that URL. With
+ * image (a path under public/), that picture is shown instead of a generated code.
  */
-export default function QrButton({ form, link, title }) {
+export default function QrButton({ form, link, title, image }) {
   const { t } = useI18n();
   const ref = useRef(null);
   const [img, setImg] = useState('');
@@ -17,10 +18,11 @@ export default function QrButton({ form, link, title }) {
   const id = `qr-title-${(form || link).replace(/[^a-z0-9]+/gi, '-')}`;
 
   useEffect(() => {
+    if (image) { setImg(`${import.meta.env.BASE_URL}${image}`); return; }
     QRCode.toDataURL(url, { margin: 1, width: 1024, errorCorrectionLevel: 'M', color: { dark: '#132B45', light: '#FFFFFF' } })
       .then(setImg)
       .catch(() => setImg(''));
-  }, [url]);
+  }, [url, image]);
 
   const open = () => ref.current?.showModal();
   const close = () => ref.current?.close();
@@ -38,7 +40,7 @@ export default function QrButton({ form, link, title }) {
         <div className="qr-dialog-body">
           <span className="eyebrow">{form ? t('survey.scanToAnswer') : t('qr.scanToOpen')}</span>
           <h2 id={id}>{title}</h2>
-          <div className="qr-box">{img ? <img src={img} alt={t('qr.alt', { url: shown })} /> : <p>{t('qr.making')}</p>}</div>
+          <div className={`qr-box${image ? ' qr-photo' : ''}`}>{img ? <img src={img} alt={t('qr.alt', { url: shown })} /> : <p>{t('qr.making')}</p>}</div>
           <div className="qr-url">{shown}</div>
           <div className="btn-row" style={{ justifyContent: 'center', marginTop: '1rem' }}>
             {form && <Link className="btn" to={`/qr?form=${encodeURIComponent(form)}`}>{t('survey.fullScreen')}</Link>}

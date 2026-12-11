@@ -415,6 +415,11 @@
           "title": "Entregas do hackathon",
           "intro": "Um envio por equipe, até as apresentações de sexta: o nome, a música-tema e o logo da equipe, a pergunta do projeto, o seu modelo no Hugging Face, o seu repositório no GitHub e os membros da equipe.",
           "button": "Enviar entregas"
+        },
+        "evaluation": {
+          "title": "Avaliação CRBDS 2026",
+          "intro": "Contem o que funcionou e o que melhorar. Leva alguns minutos. Por favor, preencham antes de ir embora na sexta.",
+          "button": "Abrir a avaliação"
         }
       },
       "options": {

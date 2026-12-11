@@ -290,7 +290,7 @@ function Card({ m }) {
           <div className="btn-row card-actions">
             {m.pdf && <a className="btn" href={m.url}>{t('materials.openSlides')}</a>}
             {m.pdf && <a className="btn" href={pdfHref}>{t('materials.pdfButton', { n: m.pages })}</a>}
-            {m.qr && <QrButton link={m.url} title={m.title} />}
+            {m.qr && <QrButton link={m.url} image={m.qrImage} title={m.title} />}
           </div>
         )}
         {m.howto && HOWTOS[m.howto.id] && (

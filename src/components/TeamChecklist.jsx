@@ -4,6 +4,7 @@ import data from '../data/team-checklist.json';
 import event from '../data/event.json';
 import FileIcon from './FileIcon';
 import Share from './Share';
+import QrButton from './QrDialog';
 import { useI18n } from '../i18n';
 
 /**
@@ -63,6 +64,7 @@ function Item({ item, done, set }) {
           {item.desc && <span className="tc-desc"><Linked text={item.desc} /></span>}
         </span>
       </label>
+      {item.qr && item.url && <div className="tc-qr"><QrButton link={item.url} image={item.qrImage} title={item.title} /></div>}
       {item.children && (
         <ul>{item.children.map((c) => <Item key={c.id} item={c} done={done} set={set} />)}</ul>
       )}

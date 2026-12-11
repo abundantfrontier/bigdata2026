@@ -417,6 +417,11 @@
           "title": "Hackathon deliverables",
           "intro": "Wan submission fi every team, before di Friday presentation dem: yu team name, theme song an logo, yu project question, yu Hugging Face model, yu GitHub repository, an yu team member dem.",
           "button": "Send di deliverables"
+        },
+        "evaluation": {
+          "title": "CRBDS 2026 evaluation",
+          "intro": "Tell wi wat did work an wat fi mek betta. It tek a few minute. Beg yu fill it out before yu leave pon Friday.",
+          "button": "Open di evaluation"
         }
       },
       "options": {

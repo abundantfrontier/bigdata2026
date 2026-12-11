@@ -153,6 +153,15 @@
       "icon": "form",
       "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
       "questions": []
+    },
+    "evaluation": {
+      "title": "CRBDS 2026 evaluation",
+      "intro": "Tell us what worked and what to improve. It takes a few minutes. Please fill it out before you leave on Friday.",
+      "button": "Open the evaluation",
+      "icon": "form",
+      "googleFormUrl": "https://forms.cloud.microsoft/r/atj3DCZTw1",
+      "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
+      "questions": []
     }
   }
 }

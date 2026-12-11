@@ -210,6 +210,14 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
       "highlight": true,
       "desc": "Um envio por equipe: o nome, a música-tema e o logo da equipe, a pergunta do projeto, os links do seu modelo no Hugging Face e do repositório no GitHub, e os dados de cada membro. Vocês podem editar as respostas depois."
+    },
+    {
+      "id": "evaluation",
+      "title": "Preencher a Avaliação CRBDS 2026",
+      "url": "https://forms.cloud.microsoft/r/atj3DCZTw1",
+      "qr": true,
+      "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
+      "desc": "Cada pessoa preenche a sua, não uma por equipe. Abram o link ou escaneiem o código QR com o celular."
     }
   ],
   "reminder": {

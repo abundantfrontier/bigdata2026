@@ -323,7 +323,7 @@
       "kind": "Google Form",
       "icon": "form",
       "form": "deliverables",
-      "meta": "Wan submission fi every team: yu project question, di link dem fi yu Hugging Face model an GitHub repository, an every member name, email, GitHub, Hugging Face an LinkedIn.",
+      "meta": "Wan submission fi every team: yu team name, theme song an logo, yu project question, di link dem fi yu Hugging Face model an GitHub repository, an every member name, email, GitHub, Hugging Face an LinkedIn.",
       "capstone": "action",
       "order": 4,
       "due": "Due Friday 2 pm"
@@ -336,6 +336,17 @@
       "capstone": "action",
       "order": 3,
       "due": "Due Friday"
+    },
+    {
+      "day": 5,
+      "title": "CRBDS 2026 evaluation",
+      "kind": "Microsoft Form",
+      "icon": "form",
+      "url": "https://forms.cloud.microsoft/r/atj3DCZTw1",
+      "qr": true,
+      "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
+      "meta": "Every participant fill it out before dem leave pon Friday: tell wi wat did work an wat fi mek betta. Open di link or scan di QR code.",
+      "due": "Before yu leave"
     }
   ]
 }

@@ -323,7 +323,7 @@
       "kind": "Google Forms",
       "icon": "form",
       "form": "deliverables",
-      "meta": "Un envoi par équipe : la question de votre projet, les liens de votre modèle Hugging Face et de votre dépôt GitHub, et le nom, l'e-mail, le GitHub, le Hugging Face et le LinkedIn de chaque membre.",
+      "meta": "Un envoi par équipe : le nom, la chanson et le logo de l'équipe, la question de votre projet, les liens de votre modèle Hugging Face et de votre dépôt GitHub, et le nom, l'e-mail, le GitHub, le Hugging Face et le LinkedIn de chaque membre.",
       "capstone": "action",
       "order": 4,
       "due": "À rendre vendredi à 14 h"
@@ -336,6 +336,17 @@
       "capstone": "action",
       "order": 3,
       "due": "À rendre vendredi"
+    },
+    {
+      "day": 5,
+      "title": "Évaluation CRBDS 2026",
+      "kind": "Formulaire Microsoft",
+      "icon": "form",
+      "url": "https://forms.cloud.microsoft/r/atj3DCZTw1",
+      "qr": true,
+      "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
+      "meta": "Chaque participant la remplit avant de partir vendredi : dites-nous ce qui a bien marché et ce qu'il faut améliorer. Ouvrez le lien ou scannez le code QR.",
+      "due": "Avant de partir"
     }
   ]
 }

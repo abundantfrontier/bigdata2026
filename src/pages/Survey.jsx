@@ -95,11 +95,13 @@ function FormPicker() {
           return (
             <article key={key} className="card survey-card">
               {f.icon && <div className="file-head"><FileIcon kind={f.icon} /></div>}
-              <h3>{title}</h3>
+              <h3>{f.qrImage ? <a href={f.googleFormUrl} target="_blank" rel="noopener noreferrer">{title}</a> : title}</h3>
               <p>{tc(`survey.forms.${key}.intro`, f.intro)}</p>
               <div className="btn-row">
                 <Link className="btn primary" to={`/survey?form=${key}`}>{(f.button && tc(`survey.forms.${key}.button`, f.button)) || t('survey.take')}</Link>
-                <QrButton form={key} title={title} />
+                {f.qrImage
+                  ? <QrButton link={f.googleFormUrl} image={f.qrImage} title={title} />
+                  : <QrButton form={key} title={title} />}
               </div>
               {f.icon && <Share url={`${event.siteUrl}#/survey?form=${key}`} title={title} />}
             </article>

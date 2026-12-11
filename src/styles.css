@@ -238,6 +238,8 @@ a.card:hover { border-color: var(--cyan); color: var(--muted); }
 .qr-dialog .qr-box { background: var(--white); padding: 1rem; border-radius: 12px; display: inline-block; }
 .qr-dialog .qr-box p { color: var(--navy); margin: 2rem; }
 .qr-dialog img { width: min(60vh, 78vw); height: auto; display: block; image-rendering: pixelated; }
+.qr-dialog .qr-box.qr-photo { background: none; padding: 0; }
+.qr-dialog .qr-photo img { image-rendering: auto; border-radius: 12px; }
 .qr-url { color: var(--white); font-weight: 800; font-size: clamp(1rem, 2.2vw, 1.4rem); margin-top: 0.9rem; word-break: break-all; }
 
 /* People photos */
@@ -503,3 +505,4 @@ blockquote.prompt-note { margin: 1rem 0; }
   .proj-art img { transition: transform 0.4s ease; }
   .proj-art:hover img { transform: scale(1.03); }
 }
+.tc-qr { margin: 0.4rem 0 0.2rem 1.9rem; }

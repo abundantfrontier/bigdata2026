@@ -210,6 +210,14 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8SX9SogLyut2JWBRPmQ13i7Ss_Gkwk-f0zSEUbst-AuWDRw/viewform",
       "highlight": true,
       "desc": "Wan submission fi every team: yu team name, theme song an logo, yu project question, di link dem fi yu Hugging Face model an GitHub repository, an every member detail dem. Yu can change yu answer dem lata."
+    },
+    {
+      "id": "evaluation",
+      "title": "Fill out di CRBDS 2026 evaluation",
+      "url": "https://forms.cloud.microsoft/r/atj3DCZTw1",
+      "qr": true,
+      "qrImage": "materials/crbds-2026-evaluation-qr.jpg",
+      "desc": "Every person fill it out fi demself, not wan fi every team. Open di link or scan di QR code wid yu phone."
     }
   ],
   "reminder": {
