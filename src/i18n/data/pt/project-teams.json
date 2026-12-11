@@ -1,5 +1,11 @@
 {
   "breast-cancer-subtype-explainer": {
     "question": "Com apenas o ID de uma paciente, um LLM pequeno com ajuste fino consegue informar fielmente o subtipo PAM50 dessa paciente e explicá-lo com segurança, sem alucinar?"
+  },
+  "text-to-cad": {
+    "question": "O ajuste fino faz o Qwen3 projetar peças CAD melhores do que o modelo original?"
+  },
+  "pasture-alert": {
+    "question": "Um modelo local ajustado com LoRA consegue decidir quando alertar um produtor e explicar por quê?"
   }
 }

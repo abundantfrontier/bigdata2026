@@ -1,5 +1,11 @@
 {
   "breast-cancer-subtype-explainer": {
     "question": "Wid jus a patient ID, can a likkle fine-tuned LLM tell yu di patient PAM50 subtype true-true an explain it safe, widout mek up tings?"
+  },
+  "text-to-cad": {
+    "question": "Fine-tuning mek Qwen3 design betta CAD part dem dan di original model?"
+  },
+  "pasture-alert": {
+    "question": "Can a LoRA-tuned local model decide wen fi alert a farmer an explain why?"
   }
 }

@@ -41,6 +41,97 @@
     ],
     "logoDriveId": "1QyvqhmNV_9IBcGPgMh-dzbC68xxzOgKm",
     "logo": "team-logo-1QyvqhmNV_.webp",
-    "submittedAt": "12/11/2026 12:06:38"
+    "submittedAt": "12/11/2026 12:06:38",
+    "proposers": [
+      "Alisson Dariana Araya Duran"
+    ]
+  },
+  "text-to-cad": {
+    "teamName": "CADejos",
+    "song": {
+      "title": "Cumbia Campirana",
+      "url": "https://www.youtube.com/watch?v=IftfxHGMyI0"
+    },
+    "question": "Does fine-tuning make Qwen3 design better CAD parts than the original model?",
+    "repo": "https://github.com/melivasr/big_data_camp_2026",
+    "model": "https://huggingface.co/CADejos",
+    "members": [
+      {
+        "name": "Aarón Salas Alvarado",
+        "github": "https://github.com/aasalas",
+        "huggingface": "https://huggingface.co/aasalas",
+        "linkedin": "https://www.linkedin.com/in/aar%C3%B3n-salas-alvarado-83271a1b6/"
+      },
+      {
+        "name": "Alejandro Arroyo Valle",
+        "github": "https://github.com/alearroyov98",
+        "huggingface": "https://huggingface.co/craav",
+        "linkedin": "https://www.linkedin.com/in/alejandro-arroyo-valle-0b8b64186/"
+      },
+      {
+        "name": "Dylan Navarro Badilla",
+        "github": "https://github.com/Dylan-NB",
+        "linkedin": "https://www.linkedin.com/in/dylan-navarro-badilla-81a917291/"
+      },
+      {
+        "name": "Marcelo Siles Lobo",
+        "github": "https://github.com/marcesiles",
+        "huggingface": "https://huggingface.co/msiles",
+        "linkedin": "https://www.linkedin.com/in/marcelosilobo/"
+      },
+      {
+        "name": "Ana Melissa Vásquez Rojas",
+        "github": "https://github.com/melivasr",
+        "huggingface": "https://huggingface.co/melivasr",
+        "linkedin": "https://www.linkedin.com/in/melissa-v%C3%A1squez-rojas-785845299"
+      }
+    ],
+    "logoDriveId": "1Ne1nl-2S5K_FB3kUi22WZhplW6nErcQ0",
+    "logo": "team-logo-1Ne1nl-2S5.webp",
+    "submittedAt": "12/11/2026 12:51:10",
+    "proposers": [
+      "Aarón Salas Alvarado"
+    ]
+  },
+  "pasture-alert": {
+    "teamName": "Pixeles con Chonete",
+    "song": {
+      "title": "Interstellar Official Soundtrack",
+      "url": "https://www.youtube.com/watch?v=HV1CMDhemt0"
+    },
+    "question": "Can a LoRA-tuned local model decide when to alert a farmer and explain why?",
+    "repo": "https://github.com/JoMoSa27/BigData2026_PastureAlert",
+    "model": "https://huggingface.co/Arturo3116/PastureAlert-Qwen3-0.6B-en-GGUF",
+    "members": [
+      {
+        "name": "Josue Morera Salas",
+        "github": "https://github.com/JoMoSa27",
+        "linkedin": "https://www.linkedin.com/in/josue-morera-salas-197909358/"
+      },
+      {
+        "name": "Fabian Díaz Sánchez",
+        "github": "https://github.com/fabdiaz03",
+        "linkedin": "https://www.linkedin.com/in/fadiaza03/"
+      },
+      {
+        "name": "Arturo Arrieta",
+        "github": "https://github.com/Arturo3116",
+        "huggingface": "https://huggingface.co/Arturo3116",
+        "linkedin": "https://www.linkedin.com/in/luis-arturo-arrieta-6926691a9/"
+      },
+      {
+        "name": "Elias Alvarado",
+        "github": "https://github.com/eliasalvaradocr",
+        "linkedin": "https://www.linkedin.com/in/eliasalvaradocr/"
+      },
+      {
+        "name": "Allan González",
+        "github": "https://github.com/allanyst",
+        "linkedin": "https://www.linkedin.com/in/calibrallan/"
+      }
+    ],
+    "logoDriveId": "100qNrtxvExz79a1YC3CTbIeyJr56UgbX",
+    "logo": "team-logo-100qNrtxvE.webp",
+    "submittedAt": "12/11/2026 12:53:45"
   }
 }

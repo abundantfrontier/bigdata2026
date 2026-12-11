@@ -1,5 +1,11 @@
 {
   "breast-cancer-subtype-explainer": {
     "question": "À partir du seul identifiant d'une patiente, un petit LLM affiné peut-il indiquer fidèlement son sous-type PAM50 et l'expliquer en toute sécurité, sans halluciner ?"
+  },
+  "text-to-cad": {
+    "question": "Le fine-tuning permet-il à Qwen3 de concevoir de meilleures pièces CAO que le modèle d'origine ?"
+  },
+  "pasture-alert": {
+    "question": "Un modèle local affiné avec LoRA peut-il décider quand alerter un éleveur et expliquer pourquoi ?"
   }
 }

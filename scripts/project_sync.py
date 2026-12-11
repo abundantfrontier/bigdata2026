@@ -86,6 +86,22 @@ def drive_id(value):
     return m.group(1) if m else ''
 
 
+def fold(s):
+    """Lower case without accents, for comparing names."""
+    import unicodedata
+    return ''.join(c for c in unicodedata.normalize('NFD', clean(s).lower()) if unicodedata.category(c) != 'Mn')
+
+
+def full_proposers(proposers, members):
+    """Swap a pitch-day name ("Alisson") for the member's full name when exactly one member matches."""
+    out = []
+    for name in proposers:
+        words = fold(name).split()
+        hits = [m['name'] for m in members if all(w in fold(m['name']).split() for w in words)]
+        out.append(hits[0] if len(hits) == 1 and len(hits[0]) > len(name) else name)
+    return out
+
+
 def parse_time(s):
     for fmt in ('%m/%d/%Y %H:%M:%S', '%d/%m/%Y %H:%M:%S'):
         try:
@@ -107,7 +123,7 @@ def team_from_row(row, col, asset_dir):
             'name': name,
             'github': profile(get(f'Member {n}: GitHub username'), 'github.com'),
             'huggingface': profile(get(f'Member {n}: Hugging Face username'), 'huggingface.co'),
-            'linkedin': https(get(f'Member {n}: LinkedIn profile URL'), ['linkedin.com']),
+            'linkedin': https(get(f'Member {n}: LinkedIn profile URL'), ['linkedin.com']).split('?')[0],
         }.items() if v})
     logo_id = drive_id(get('Team logo'))
     # One file per upload, so a new logo never reuses an old file name.
@@ -159,6 +175,9 @@ def main():
         if p['id'] not in latest:
             continue
         t = team_from_row(latest[p['id']], col, ROOT / 'public/projects' / p['assets'])
+        full = full_proposers(p['proposers'], t.get('members', []))
+        if full != p['proposers']:
+            t['proposers'] = full
         t.update(overrides.get(p['id'], {}))
         if t.get('logoDriveId') and not t.get('logo'):
             need_logo.append((p['id'], p['assets'], t['logoDriveId'], f"team-logo-{t['logoDriveId'][:10]}.webp"))

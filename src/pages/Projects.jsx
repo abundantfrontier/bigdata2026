@@ -138,7 +138,7 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
           <h2 id={h}>{p.title}</h2>
           <p className="proj-summary">{p.summary}</p>
           <dl className="proj-facts">
-            <div><dt>{t('projects.proposedBy')}</dt><dd>{list(p.proposers)}</dd></div>
+            <div><dt>{t('projects.proposedBy')}</dt><dd>{list(team?.proposers || p.proposers)}</dd></div>
             <div><dt>{t('projects.team')}</dt><dd>{team
               ? `${team.teamName ? `${team.teamName} · ` : ''}${t('projects.students', { n: team.members.length })}`
               : <>{t('projects.students', { n: p.teamSize })}{p.teamMembers.length ? `: ${list(p.teamMembers)}` : ''}</>}</dd></div>
