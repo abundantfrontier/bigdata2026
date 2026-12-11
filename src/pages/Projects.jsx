@@ -290,15 +290,15 @@ function Deliverables({ p, team }) {
   return (
     <div className="proj-deliv">
       <h4>{t('projects.deliverables')}</h4>
-      <ul>
-        {data.deliverableTypes.map((d) => (
-          <li key={d.key}>
-            {links[d.key]
-              ? <a href={links[d.key]} target="_blank" rel="noopener noreferrer"><BrandIcon type={DELIV_ICON[d.key] || 'website'} size={18} />{d.label}</a>
-              : <><span><BrandIcon type={DELIV_ICON[d.key] || 'website'} size={18} />{d.label}</span><span className="soon">{t('projects.soon')}</span></>}
-          </li>
-        ))}
-      </ul>
+      <div className="btn-row proj-deliv-btns">
+        {data.deliverableTypes.map((d) => (links[d.key]
+          ? <a key={d.key} className="btn proj-deliv-btn" href={links[d.key]} target="_blank" rel="noopener noreferrer">
+              <BrandIcon type={DELIV_ICON[d.key] || 'website'} size={20} />{d.label}
+            </a>
+          : <span key={d.key} className="btn proj-deliv-btn is-soon" aria-disabled="true">
+              <BrandIcon type={DELIV_ICON[d.key] || 'website'} size={20} />{d.label}<span className="soon">{t('projects.soon')}</span>
+            </span>))}
+      </div>
     </div>
   );
 }

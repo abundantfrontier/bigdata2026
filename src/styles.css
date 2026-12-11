@@ -471,12 +471,13 @@ blockquote.prompt-note { margin: 1rem 0; }
 
 .proj-deliv { margin-top: 1rem; border-top: 1px solid var(--panel-line); padding-top: 0.8rem; }
 .proj-deliv h4 { margin: 0 0 0.4rem; font-size: 0.95rem; color: var(--white); }
-.proj-deliv ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
-.proj-deliv li { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.92rem; }
-.proj-deliv li > a, .proj-deliv li > span:first-child { display: inline-flex; align-items: center; gap: 0.5rem; }
-.proj-deliv li > span:first-child { color: var(--slate); }
-.proj-deliv .brand-icon { flex: none; }
-.proj-deliv .soon { color: var(--slate); font-size: 0.8rem; font-style: italic; }
+.proj-deliv-btns { gap: 0.6rem; }
+.proj-deliv-btn { border-color: var(--accent); }
+.proj-deliv-btn:hover, .proj-deliv-btn:focus-visible { background: var(--accent-soft); border-color: var(--accent-text); }
+.proj-deliv-btn .brand-icon { flex: none; }
+.proj-deliv-btn.is-soon { border-color: var(--panel-line); border-style: dashed; color: var(--slate); cursor: default; }
+.proj-deliv-btn.is-soon:hover { background: transparent; }
+.proj-deliv .soon { color: var(--slate); font-size: 0.78rem; font-style: italic; font-weight: 400; margin-left: 0.2rem; }
 
 .proj-slide { margin: 1.5rem 0 0; }
 .slide-open { all: unset; display: block; cursor: zoom-in; border-radius: 10px; overflow: hidden; border: 1px solid var(--panel-line); }
