@@ -290,7 +290,12 @@
       "theTeam": "A equipe",
       "themeSong": "Música-tema",
       "teamLogo": "Logo de {team}",
-      "onSite": "{name} no {site}"
+      "onSite": "{name} no {site}",
+      "sharedSkills": "Habilidades que todas as equipes usaram",
+      "sharedSkillsNote": "As seis equipes usaram estas habilidades. Cada projeto abaixo mostra as que a equipe usou. Os nomes estão em inglês, como no LinkedIn, para você adicioná-los ao seu perfil.",
+      "skills": "Habilidades utilizadas",
+      "skillsPlus": "Além das {link}.",
+      "skillsPlusLink": "habilidades que todas as equipes usaram"
     }
   },
   "content": {

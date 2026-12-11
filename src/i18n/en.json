@@ -291,7 +291,12 @@
       "theTeam": "The team",
       "themeSong": "Theme song",
       "teamLogo": "{team} logo",
-      "onSite": "{name} on {site}"
+      "onSite": "{name} on {site}",
+      "sharedSkills": "Skills every team used",
+      "sharedSkillsNote": "All six teams used these. Each project below lists the skills that team used. Names follow LinkedIn, so you can add them to your profile.",
+      "skills": "Skills used",
+      "skillsPlus": "Plus the {link}.",
+      "skillsPlusLink": "skills every team used"
     }
   },
   "content": {}

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import projectsData from '../data/projects.json';
 import teamsData from '../data/project-teams.json';
+import skillsData from '../data/project-skills.json';
 import BrandIcon from '../components/BrandIcon';
 import event from '../data/event.json';
 import { useI18n } from '../i18n';
@@ -14,6 +15,7 @@ import { useI18n } from '../i18n';
  * project's link-preview tags and forward to the section here.
  * Team details (name, logo, song, members, links, final question) come from
  * the deliverables form via scripts/project_sync.py → project-teams.json.
+ * Skills are in project-skills.json, in English in every language (LinkedIn's names).
  */
 const BASE = import.meta.env.BASE_URL;
 const asset = (p, file) => `${BASE}projects/${p.assets}/${file}`;
@@ -84,6 +86,12 @@ export default function Projects() {
             <div key={s.label}><dt>{s.label}</dt><dd>{s.value}</dd></div>
           ))}
         </dl>
+      </section>
+
+      <section id="shared-skills" className="proj-shared-skills" aria-labelledby="skills-h">
+        <h2 id="skills-h">{t('projects.sharedSkills')}</h2>
+        <p>{t('projects.sharedSkillsNote')}</p>
+        <SkillList skills={skillsData.shared} />
       </section>
 
       {data.projects.map((p, i) => (
@@ -205,6 +213,8 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
         </div>
       </div>
 
+      <ProjectSkills p={p} />
+
       <PitchSlide p={p} />
 
       <nav className="proj-pager" aria-label={t('projects.more')}>
@@ -213,6 +223,27 @@ function ProjectSection({ p, flip, prev, next, onGo }) {
         {next ? <a href={`#/projects/${next.id}`} onClick={(e) => { e.preventDefault(); onGo(next.id); }}>{next.shortTitle} →</a> : <span />}
       </nav>
     </section>
+  );
+}
+
+function SkillList({ skills }) {
+  return <ul className="skill-list" lang="en">{skills.map((s) => <li key={s}>{s}</li>)}</ul>;
+}
+
+/** The skills this project's team used, with a link up to the ones every team used. */
+function ProjectSkills({ p }) {
+  const { t, tx } = useI18n();
+  const skills = skillsData.projects[p.id];
+  if (!skills?.length) return null;
+  const toShared = (e) => { e.preventDefault(); scrollToId('shared-skills'); };
+  return (
+    <div className="proj-block proj-skills">
+      <h3>{t('projects.skills')}</h3>
+      <SkillList skills={skills} />
+      <p className="proj-skills-plus">
+        {tx('projects.skillsPlus', { link: <a href="#/projects" onClick={toShared}>{t('projects.skillsPlusLink')}</a> })}
+      </p>
+    </div>
   );
 }
 

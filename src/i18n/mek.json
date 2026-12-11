@@ -294,7 +294,12 @@
       "theTeam": "Di team",
       "themeSong": "Theme song",
       "teamLogo": "{team} logo",
-      "onSite": "{name} pon {site}"
+      "onSite": "{name} pon {site}",
+      "sharedSkills": "Skill dem weh every team use",
+      "sharedSkillsNote": "All six team use dem ya. Each project below show di skill dem weh dat team use. Di name dem folla LinkedIn, so yu can add dem to yu profile.",
+      "skills": "Skill dem weh dem use",
+      "skillsPlus": "Plus di {link}.",
+      "skillsPlusLink": "skill dem weh every team use"
     }
   },
   "content": {
